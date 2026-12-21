@@ -86,6 +86,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 |---|---|
 | On the first recap script: "I don't like that" | Dropped. Do not build from it or reuse its lines. |
 | "we're making our own for personal use for my dnd - so I will need some accurate representation to capture my story"; "Some will be recaps of stories from media though, and don't worry about systems and such" | Two kinds of short: the owner's own D&D story, and recaps of media. Both must be true to the source. Story only: no game rules, dice, stats or mechanics. `story-and-format.md`, "Getting the story right" |
+| "I want the kagurabachi recap to start as 'In this town, my dad was a hero'"; it should "simply go through Chihiro and Kunishige daily life up to the assassination", with the world's rule explained in passing | The narrator is a character inside the story, not an outsider. Open on a family moment, keep daily life light, explain the world in two or three plain lines, end at the event. |
+| "Similar faces", drawn over father and son squinting | Relatives share a face: give both the same expression in the same shot. |
+| "Let's get the script made before we worry about the making of the animation." | Nothing is modelled or rendered until the script is approved. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
