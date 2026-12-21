@@ -54,9 +54,8 @@ shoulders) with Gaussian weights, so there is never a step in the silhouette.
 | fit | standard | 1.02 | 1 | 1 | 1 | 1 | 1 | muscle lines level 1 |
 | toned | standard | 1.05 | 1.03 | 1 | 1.01 | 1.04 | 1 | level 2 |
 | muscular | fit | 1.13 | 1.10 | 1.07 | 1.05 | 1.14 | 1.03 | level 3 |
-| thick | standard | 1.04 | 1.04 | 1 | 1.20 | 1.12 | 1.20 | |
+| thick | standard | 1.04 | 1.04 | 1 | 1.20 | 1.12 | 1.20 | men; the woman has her own outline, below |
 | pudgy | soft | 1 | 1.02 | 1.22 | 1.12 | 1.08 | 1.10 | |
-| unfit | heavy | 0.94 | 1 | 1.27 | 1.10 | 1.04 | 1.04 | |
 
 Women use the same words with slimmer arms and shoulders, plus six silhouette types from a body-shape sheet the owner sent:
 
@@ -68,6 +67,26 @@ Women use the same words with slimmer arms and shoulders, plus six silhouette ty
 | rectangle | 0.98 | 0.98 | 1.14 | 0.94 | 0.92 | 0.93 | |
 | athletic | 1.07 | 1.04 | 1.03 | 1.05 | 1.00 | 1.06 | muscle lines level 2 |
 | slender | uses slim, flat chest | | | | | | |
+
+### The thick woman: one outline, not multipliers
+The owner on the first version: "it looks a bit disconnected and doesn't capture the body type you're going for". It was built from
+multipliers: wide hips on a normal waist, then a straight box for each leg. The hips stuck out like a shelf and nothing led into the legs.
+
+The fix is one outline that runs from the ribs to the ankle, as half widths where 1 is the straight block:
+
+| Where | chest | waist | hip | thigh | knee | calf | ankle |
+|---|---|---|---|---|---|---|---|
+| Half width | 0.93 | 0.75 | 1.19 | 1.20 falling to 1.10 | 0.95 | 0.92 | 0.80 |
+
+- The widest point is at the top of the thigh, just **below** the hip joint, so hip and thigh are one curve.
+- Each leg has an outer and an inner edge. The thighs touch; a gap opens only from the knee down.
+- Depth follows the same idea (1.12 at the hip, 0.92 at the waist), so the side view connects too.
+- Legs are 30 percent longer, the torso 6 percent shorter, shoulders 0.95 and arms 0.93. Chest option d.
+- Corners of the table are rounded off by averaging five nearby samples. A sharp waist reads as a dent.
+- Hips and thighs share skin weights across the joint. With a hard joint, the seat stays behind as a lump when she strides.
+- The shirt has to follow the waist and stop at the hip. A straight hem below the hip turns the whole figure into a tent.
+
+It is a silhouette, not an outfit: everyday clothes, neutral poses.
 
 Rules that came from corrections:
 - **Men stay near the straight block.** A waist that curved in was called "too molded" and not R6 enough. Men's torsos are pulled

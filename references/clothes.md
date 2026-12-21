@@ -107,3 +107,7 @@ Lessons:
 - [ ] Matte. No light patches.
 - [ ] Clothes come from the story, not from stock.
 - [ ] Minors are fully dressed; adults are covered as the story's setting would dress them.
+
+## On a body with a drawn waist
+The shirt drops the usual straight-hanging allowance, follows the waist, and ends at the hip line. Three drawn folds are enough: one under
+each side of the chest and one short pull at each side of the waist. Trousers are plain, with no automatic fold marks.
