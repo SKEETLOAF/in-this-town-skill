@@ -59,6 +59,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 |---|---|
 | "I don't like how the shirts look tucked in." | Shirts do not end inside the trousers. |
 | On the loose fix: "you just made the shirt loose, just model it as if you're making UGC, it doesn't need to be actual fabric ... I'll want like capes and coats to be able to be animated, but the normal clothes should most times fit rather than drape or be tucked". | Everyday clothes are fitted solid pieces with real hem, cuffs and collar, just over the waistband. Only capes, coats and the like move. `clothes.md` |
+| "The chest should be variable meaning you can put any chest on any woman" | Chest is independent of body type; tested as a grid. `bodies.md` |
+| "your short sleeves on shirts are too short if these are t shirts. Should be at about a quarter of the arm" | One sleeve length for every body, just over a quarter (30 percent). They had varied from 16 to 29 percent. `clothes.md` |
+| "The shirt fit should stop at the bottom of the torso unless an oversized/undersized shirt" | Regular hem at the bottom of the torso; sizes over and under for the rest. `clothes.md` |
 
 ## Eyes
 | Owner | Rule |

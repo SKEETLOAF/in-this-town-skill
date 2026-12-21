@@ -94,7 +94,7 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] Face: flat eye, level corners, wedge-and-dot nose, shuts fully.
 - [ ] Hair: one mass, cut edge, no strands, identifiable outline.
 - [ ] Body: chosen on purpose; men blocky; heights differ; minors flat and fully dressed.
-- [ ] Clothes: fitted, visible edges, just over the waistband; from the story.
+- [ ] Clothes: fitted, visible edges, hem at the bottom of the torso unless oversized or undersized; from the story.
 - [ ] Attitude: own pose and face; reads at thumbnail size.
 - [ ] Compared side by side with the references and with an approved character.
 

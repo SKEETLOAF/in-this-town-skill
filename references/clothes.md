@@ -2,7 +2,7 @@
 
 ## The rule
 Everyday clothes are **fitted solid pieces modelled like Roblox UGC**: one shell that follows the body, with a real hem, cuffs and
-collar. They sit just over the waistband. They are neither draped nor tucked. The owner's words: "just model it as if you're making
+collar. They end at the bottom of the torso. They are neither draped nor tucked. The owner's words: "just model it as if you're making
 UGC, it doesn't need to be actual fabric".
 
 Only capes, coats, skirts, long hair and similar get moving bones. A tee, trousers, a tank top or a zip-up knit never do.
@@ -41,9 +41,9 @@ Typical offsets from the skin, in studs: tee 0.062, trousers 0.045, tank top 0.0
 ## The fitted tee, as numbers
 | Value | Meaning | Default |
 |---|---|---|
-| sleeve | z where the sleeve ends (arms hang from 4 down to 2) | 2.95 short; about 2.1 long |
-| hem | z of the bottom edge | 1.99 |
-| untuck | how far the hem sits below the waistband line | 0.13 |
+| sleeve | z where the sleeve ends (arms hang from 4 down to 2) | 3.40, just over a quarter of the arm; about 2.1 long |
+| hem | z of the bottom edge; 2.0 is the bottom of the torso | 2.0 |
+| size | regular, over or under; sets hem, sleeve and how straight it hangs | regular |
 | fit | 0 skin close, 1 straight box | 0.38 |
 | off | offset from skin | 0.062 |
 
@@ -101,12 +101,25 @@ Lessons:
 
 ## Checklist: clothes
 - [ ] Each piece has a visible hem, cuff and collar edge with thickness.
-- [ ] The shirt's lower edge sits just over the waistband: not inside it, not hanging off the ribs.
+- [ ] A regular shirt ends exactly at the bottom of the torso. A short sleeve covers just over a quarter of the arm, the same on every body.
 - [ ] No everyday garment has bones. Capes, coat tails, skirts and scarf ends do.
 - [ ] No skin shows through at shoulders, waist or knees in the walk test.
 - [ ] Matte. No light patches.
 - [ ] Clothes come from the story, not from stock.
 - [ ] Minors are fully dressed; adults are covered as the story's setting would dress them.
+
+## Shirt sizes
+The owner: "The shirt fit should stop at the bottom of the torso unless an oversized/undersized shirt", and t-shirt sleeves "should be at
+about a quarter of the arm".
+
+| Size | Hem | Short sleeve ends | Share of the arm | Hangs straight |
+|---|---|---|---|---|
+| regular | 2.00, the bottom of the torso | 3.40 | 30 percent | 0.38 |
+| over | 1.71, onto the thighs | 2.93, about the elbow | 53 percent | 0.62, slightly loose |
+| under | 2.30, at a high waistband, no skin showing | 3.56 | 22 percent | 0.06 |
+
+Pick a size on purpose; a big, careless character suits an oversized tee. Do not set the sleeve per body: muscular bodies once had
+shorter ones and they read as cap sleeves.
 
 ## On a body with a drawn waist
 The shirt keeps the usual length, hem and folds and drops 70 percent of its straight-hanging allowance times the curve, so it closes on the

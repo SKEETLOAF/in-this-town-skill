@@ -103,8 +103,10 @@ The cape was made heavier (from 0.045, 0.885, 0.012) because it floated level be
 point is now kept behind a plane at the back of the chest, in the chest's own space, so a stop carries it up to the shoulders and it falls
 back.
 
-**A fitted hem needs a little of the thigh.** A shirt weighted only to the hips lets a stride push the trouser leg through it. The last
-0.2 studs of the hem take up to 62 percent of the thigh's weight on each side.
+**Hip and thigh bend as one surface.** With shirts ending at the bottom of the torso, a hard hip joint shows as a lump. Around the joint
+(torso height 2.34 down to thigh height 1.46) every point takes a smooth 0 to 100 percent of the thigh's swing, and the seat and the thigh
+use the same curve. The shirt's hem takes 66 percent of it, blended wide between left and right, so it stays one clean edge. Checked on
+several bodies mid stride and sitting.
 
 Wind is a push in studs per frame squared: about 0.01 is a breeze, 0.05 a gale. It can be a function of the frame, for gusts. The river shot used (0.016, 0.010, 0.002) with gust
 0.7; the ridge shot (0.030, 0.012, 0.004) with gust 0.8. Run 20 to 30 frames of pre-roll before the first rendered frame so cloth is

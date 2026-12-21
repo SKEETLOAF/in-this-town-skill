@@ -82,7 +82,7 @@ uses **75 percent** of it, blended back toward the block:
 - The widest point is at the top of the thigh, just **below** the hip joint, so hip and thigh are one curve.
 - Each leg has an outer and an inner edge. The thighs touch; a gap opens only from the knee down.
 - Depth follows the same idea (1.12 at the hip, 0.92 at the waist), so the side view connects too.
-- Legs are 8 percent longer, shoulders and arms 0.98, chest option c.
+- Legs are 8 percent longer, shoulders and arms 0.98. The chest is a separate choice.
 - Corners of the table are rounded off by averaging five nearby samples. A sharp waist reads as a dent.
 - Hips and thighs share skin weights across the joint. With a hard joint, the seat stays behind as a lump when she strides.
 - Same shirt, same hem height and same drawn folds as every other body, only closer at the waist. Its hem takes about two thirds of the
@@ -113,6 +113,9 @@ predates the `tall` option and should be replaced by it.
   Words map onto them: small = a, medium = c, full = d, large and top-heavy = f.
 
 (The kit's own name for the default option is the name of the owner's base body set; it is written as "base" here.)
+
+**Any chest goes on any woman.** Body type and chest are two separate choices: no body type implies a chest, and a number between 0.09 and
+0.56 works as well as a letter. Checked as a grid of flat, a, c, d and f on slim, fit, toned, muscular, thick, average and pudgy.
 
 Shape of the added form, which is what the owner approved ("I like the cups though, keep those"): a long easy slope from the
 collarbone, fullest **below** the middle, a short round underside. The centre drops as depth grows (z = 3.36 - 0.24 x depth). The
