@@ -89,6 +89,12 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "I want the kagurabachi recap to start as 'In this town, my dad was a hero'"; it should "simply go through Chihiro and Kunishige daily life up to the assassination", with the world's rule explained in passing | The narrator is a character inside the story, not an outsider. Open on a family moment, keep daily life light, explain the world in two or three plain lines, end at the event. |
 | "Similar faces", drawn over father and son squinting | Relatives share a face: give both the same expression in the same shot. |
 | "Let's get the script made before we worry about the making of the animation." | Nothing is modelled or rendered until the script is approved. |
+| "Say guess who feeds them and then guess who feeds him too" | A joke lands harder as a pair: say it once, then turn it. |
+| "say it's hard to take him serious when he's wearing his ridiculous shirts though" | The narrator comments, not describes. Give their opinion of the detail, not the detail itself. |
+| "On the barrier thing, it should be informed a bit earlier so the attack transitions smoother" | Plant what the climax needs while life is still calm, so the turn needs no explaining. |
+| "Add they took everything from us that day, from me - before saying all of what they took" | Before listing a loss, say what it meant to the narrator. |
+| "It should end off with that's why... Because next recap will start with every day I wake up with fresh hatred" | A recap in a series ends on an open line that the next part answers, not on a closing joke. |
+| "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
