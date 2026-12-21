@@ -96,6 +96,11 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "It should end off with that's why... Because next recap will start with every day I wake up with fresh hatred" | A recap in a series ends on an open line that the next part answers, not on a closing joke. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
+## Recap characters
+| Owner | Rule |
+|---|---|
+| "Isn't [he] bald?", with the page attached | The drawn page beats any written description, wikis and notes included. Enlarge the panel and list what is really there (hair, hat shape, layers, light and dark areas) before modelling. |
+
 ## Shots
 | Owner | Rule |
 |---|---|
