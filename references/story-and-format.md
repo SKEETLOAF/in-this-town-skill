@@ -44,6 +44,18 @@ Rules for the script file:
 
 Checkpoint: show the owner the script, the estimated length, and the list of characters and places it needs. Build after their yes.
 
+## Getting the story right
+There are two kinds of short: the owner's own D&D campaign, and recaps of media they have read or watched. For both, what is on screen
+must match what happened.
+1. **Take the story from the source.** For the campaign that is the owner, in their own words, in any order. For media, read or watch the
+   part itself; summaries miss details.
+2. **Play it back before writing.** A plain list of what happened, in order, and who was there. The owner corrects that first.
+3. **Mark the gaps.** Anything not told is a question to the owner, never a guess: a look, a place, a motive, a line of dialogue.
+4. **Every script line points to a line of that list.** If it points to nothing, it was invented: cut it.
+5. **Characters by their owner's picture.** A party member looks the way their player sees them. Ask for the picture or token, then
+   write down gaze, posture and signature marks as in `characters.md`.
+6. **Story only.** No rules, dice, levels, stats or spell names unless the owner asks for one.
+
 ## Voice and word times
 The voice is recorded or synthesised first. Everything else reads a word list:
 

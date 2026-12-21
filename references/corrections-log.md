@@ -81,6 +81,12 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 |---|---|
 | "I'd want hair to be able to be animated as well, but not like too much. Just if there's high speed movement or wind, it can have a little effect and weight." | Hair is still in normal motion; it leans with a little weight in fast movement or wind, then settles. **In progress.** `hair.md` |
 
+## Story
+| Owner | Rule |
+|---|---|
+| On the first recap script: "I don't like that" | Dropped. Do not build from it or reuse its lines. |
+| "we're making our own for personal use for my dnd - so I will need some accurate representation to capture my story"; "Some will be recaps of stories from media though, and don't worry about systems and such" | Two kinds of short: the owner's own D&D story, and recaps of media. Both must be true to the source. Story only: no game rules, dice, stats or mechanics. `story-and-format.md`, "Getting the story right" |
+
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
 1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.
