@@ -1,0 +1,136 @@
+# Motion and cloth
+
+The owner's bar: "ensure animations are clean, smooth, and quality". The reference they pointed to was a creator whose clips feel
+smooth and animated; the one thing they disliked there was the fingers. So: full acting, no fingers.
+
+## Poses in plain angles
+A pose is a small dictionary. Angles are degrees and mean what they say: forward is toward the face, out is away from the body.
+
+| Key | Value |
+|---|---|
+| `armL`, `armR`, `legL`, `legR` | (forward, out, twist) |
+| `elbL`, `elbR` | bend, or (bend, turn) |
+| `kneeL`, `kneeR` | bend |
+| `chest`, `head`, `hips` | (pitch, roll, yaw) |
+| `z` | hip drop in studs |
+
+```python
+stand  = dict(armL=(2, 2, 0), armR=(2, 2, 0), elbL=6, elbR=6, legL=(0, 1, 0), legR=(0, 1, 0))
+think  = dict(armR=(62, -8, 0), elbR=(108, 0), armL=(38, -14, 0), elbL=(82, 20), head=(4, 8, 6))
+folded = dict(armR=(66, -18, 0), elbR=(84, -72), armL=(44, -18, 0), elbL=(80, -76))
+```
+
+A solver turns the dictionary into bone quaternions (out, then forward, then twist for limbs). When keying, flip a quaternion's sign if
+it points away from the previous key, or the joint spins the long way round.
+
+Elbow turn: negative swings a forward-bent forearm inward (folded arms). For hands behind the back use a negative bend and a positive
+turn. Stock poses: stand, hips, shrug, cheer, point, wave, think, cower, recoil, facepalm, laugh, hold, offer, sit, reach, trance.
+Stock poses are for background people. A named character always has their own rest pose (`characters.md`).
+
+## Moving between poses: anticipation, overshoot, settle
+Poses can be mixed with a factor below 0 or above 1. That is the whole trick:
+
+```python
+def go(t, target, dur=.22, over=.14, antic=.18):
+    key(t,              current)                          # hold
+    key(t + dur * .4,   mix(current, target, -antic))     # wind up the other way
+    key(t + dur * 1.0,  mix(current, target, 1 + over))   # land past the pose
+    key(t + dur * 1.9,  target)                           # settle
+```
+
+Defaults: 0.22 s move, 18 percent anticipation, 14 percent overshoot, settled by 0.42 s. For a slow, heavy character use a longer
+duration and small values (the river shot uses 0.46 s, 5 percent overshoot, 8 percent anticipation). For a snap, drop the anticipation
+and the overshoot key lands at 70 percent of the duration.
+
+## Never frozen
+- **Idle** is a moving hold: every 0.95 s or so (randomised plus or minus 15 percent) the chest shifts about 1.4 degrees, the head
+  counters it, the arms drift 1 to 1.6 degrees. An amplitude of 0.55 suits a still, guarded character; 1.5 a lively one.
+- **Loop** rocks between two poses at a period (laughing, hammering, waving, sobbing).
+- Start idle before the cut and run it past the end of the shot.
+- Seed the random generator from the character's name so re-renders match.
+
+## Walk
+Step rate comes from leg length and speed, so feet do not skate:
+
+```python
+swing  = min(34, 16 + speed / leg * 9)            # degrees; run: min(44, 16 + speed/leg * 5)
+stride = 4 * leg * sin(radians(swing))            # studs per full cycle
+cycle  = stride / speed                           # seconds; run: x 0.62
+```
+
+Eight keys per cycle. Per key: legs swing opposite, knee bend peaks as the leg passes under (34 degrees walking, 62 running), arms
+counter-swing (30 degrees walking, 58 running, elbows 16 or 80), chest leans 4 degrees (14 running) and twists 6 against the hips'
+7, the body drops as the legs spread and a run adds a small bounce. Amplitude ramps over the first and last three keys so a walk
+starts and stops. The body turns to face along the path. An `upper` pose can override arms and head (carrying something while
+walking).
+
+## Hands without fingers, and props
+- A small iterative solver finds arm angles so the block hand lands on a point in the character's rest space (fist on hip, hand to mouth).
+- A held sword passes **through** the fist: guard tight against the front face of the block hand, pommel coming out behind. Never stuck
+  onto the face of the hand.
+- Keep the blade's dip below about 16 degrees, or the pommel tears out of the cuff. To lower the tip further, swing the arm back.
+- Turn the edge outward so the flat of the blade faces the camera and reads.
+- A sheathed sword sits at the hip with the scabbard running back under the coat, never across the belly.
+- The handle deserves real modelling: clean wrap diamonds, collars at both ends, a readable guard.
+- Render five close-ups of the hand and handle from different sides before calling a grip done.
+
+## Follow-through for capes, coats, skirts and long hair
+Run **after** all acting is keyed. For every frame, each bone in each chain is treated as a point on a stick:
+
+```python
+vel   = vel * damping + wind * (1 + gust_noise) * (1 + i * .5) + (0, 0, -gravity)
+point = point + vel
+point += (rest_tip - point) * stiffness * (1 if i == 0 else .65)   # pull back toward the rest direction
+point  = head + normalize(point - head) * bone_length              # keep the length
+# skirts, tails, capes, aprons: push the point out of two capsules per leg
+# limit the bend to about 109 degrees from rest, then convert to a bone rotation
+```
+
+`i` is the bone's index down the chain, so tips catch more wind. Settings (stiffness, damping, gravity):
+
+| Kind | Stiffness | Damping | Gravity |
+|---|---|---|---|
+| hair | 0.15 | 0.80 | 0.010 |
+| cape | 0.06 | 0.85 | 0.026 |
+| scarf | 0.05 | 0.89 | 0.008 |
+| skirt | 0.17 | 0.77 | 0.010 |
+| coat tails | 0.11 | 0.82 | 0.012 |
+| apron | 0.20 | 0.75 | 0.010 |
+
+The cape was made heavier (from 0.045, 0.885, 0.012) because it floated level behind a plain walk.
+
+**A cape needs a back plane.** Leg capsules are not enough: on a hard stop the cape kept its speed and swung through the body. Each cape
+point is now kept behind a plane at the back of the chest, in the chest's own space, so a stop carries it up to the shoulders and it falls
+back.
+
+**A fitted hem needs a little of the thigh.** A shirt weighted only to the hips lets a stride push the trouser leg through it. The last
+0.2 studs of the hem take up to 62 percent of the thigh's weight on each side.
+
+Wind is a push in studs per frame squared: about 0.01 is a breeze, 0.05 a gale. It can be a function of the frame, for gusts. The river shot used (0.016, 0.010, 0.002) with gust
+0.7; the ridge shot (0.030, 0.012, 0.004) with gust 0.8. Run 20 to 30 frames of pre-roll before the first rendered frame so cloth is
+already hanging. Hide meshes in the viewport during the bake; stepping frames is much faster with nothing to draw.
+
+Leg collision is what keeps a skirt or coat outside the thighs in a walk: each leg is two capsules (hip to knee, knee to ankle) of
+radius about 0.62 of the body's half width plus 0.10.
+
+Short hair uses a different, gated mechanism (`hair.md`).
+
+## What moves and what does not
+| Moves | Stays solid |
+|---|---|
+| capes, coat tails, skirts, aprons, scarf ends, sashes, bows | tees, shirts, trousers, tank tops, knits, jackets' bodies |
+| braids, ponytails, long hair | scalp, short hair in a walk |
+| hair tips in a dash or strong wind | chest (no bounce, ever) |
+
+A motion test exists for exactly this: three figures walk side by side, one in a fitted tee, one in the long coat, one in a cape, with
+a light head wind. It is rendered at a frame step of 12 first for a quick look, then in full.
+
+## Checklist: motion
+- [ ] Every pose change has a wind-up and a settle, sized to the character's weight.
+- [ ] Nothing is frozen for more than a few frames; idle runs through both ends of the shot.
+- [ ] Feet do not slide in the walk (check three frames where a foot is planted).
+- [ ] The shot ends on the approved still.
+- [ ] Cloth was baked last, with pre-roll, and stays outside the legs.
+- [ ] The fitted shirt does not flap. The cape and coat tails do.
+- [ ] Props stay in the fist through the whole move.
+- [ ] Blinks do not land on the same frame for two characters (different seeds).

@@ -1,0 +1,84 @@
+# Corrections log
+
+Every correction the owner gave, in their words, with the rule it became. All entries are from 2026-12-21 and earlier sessions
+summarised that day; the order within a group is the order they were given, as far as the notes show.
+
+How to keep this file: add an entry the same day. Quote the owner, then write the rule in one or two lines, then note where the rule
+lives. If later feedback changes a rule, add a new entry and mark the old one "superseded by"; do not delete it.
+
+## Scope and reuse
+| Owner | Rule |
+|---|---|
+| "keep the roblox style bodies"; a body for each age, gender and build: "kid to old people, boy to girl, fit to unfit" | Block bodies for six ages, both genders, several builds. `bodies.md` |
+| "Don't use the ... Clothes, we can use normal clothes or whatever fits what we're writing." "I mainly wanted you to just try the bodies." | Reuse from the owner's assets only what is named. Clothes come from the story. The mistake here was dressing the cast in stock outfits when only bodies were asked for. |
+| "You can use the hairs if you want but we'd prolly come up with more for characters we're gonna recap." | Stock hair is allowed for background people. Recap characters get their own. `hair.md` |
+| Faces must be "able to be animated, especially for lip syncing and expressions". | Live drawn face on rig properties. Show a talking test before scaling up. `faces-and-eyes.md` |
+| A reference creator's clips: "how smooth and animated these feel", but "the fingers kinda bug me". | Full acting, block hands, no fingers. `motion-and-cloth.md` |
+| "ensure animations are clean, smooth, and quality" | Anticipation, overshoot, settle; moving holds; no frozen figures. |
+| "If you are planning, use [the strongest model]. If you are working, be sure to do it in blender." | Plan and review with the strongest model; build in Blender. |
+
+## The look
+| Owner | Rule |
+|---|---|
+| "I want the same style as the other hairs and also that clean cel shade look with a backlight. Inspired by anime and manhwas for art style and texture." | Flat cel, painted strands, a backlight rim in every shot. `style-guide.md` |
+| On the first character: "Not close to the style I want, fix the clay like feel and those uncanny eyes." | No gradients, soft edges, sculpted folds or noise. Flat TV-anime eyes. |
+| "Nose too." | Nose is one flat wedge and a dot. |
+| "The hair looks like a wet mop, too many loose strands rather than following the method. Also the texture and art style is not clean looking and you have his scar just as some vector symbols rather than paying attention to detail." | Hair is one mass with a cut edge. Surfaces are clean and flat. Scars are drawn as healed skin, tapered and uneven. |
+| "I like it more, but the clothes are a bit too shiny." | Cloth and leather matte: no specular, dim rim. |
+| "This is Cleaner", then: "I meant that's cleaner because of how the clothes aren't just obnoxiously shiny without reason." | Shine needs a reason in the scene. Also: check what praise is about before generalising it. The praise was for matte clothes, not for the framing or sky. |
+| "I like the [first character] concept so far, let's work on keeping this style and translating it to others." | This look is the house style for all recap characters. |
+
+## Likeness and character
+| Owner | Rule |
+|---|---|
+| "You should pay careful attention to how the eyes are, the character's demeanor and personality. Even from the standard pose, your first character resembled [him] slightly but it also didn't feel like [him]." | Write gaze, mouth, head angle, weight and hands before modelling. Own rest pose and rest face. Never the neutral stand. `characters.md` |
+| "Just fix your sword placements and handle work." | A held sword passes through the fist; a sheathed one sits at the hip under the coat. Model the handle properly. |
+| "Just give him one sword." | Do not add gear because one reference shows it. |
+| On the second trial: "I don't need him with gear yet." | Build what was asked. No props unless requested. |
+| "The baby's eyes aren't very baby, these look eerie." | Small children get the child eye: big round dark iris, almost no white, no wing or crease, low and wide, tiny brows. |
+
+## Bodies
+| Owner | Rule |
+|---|---|
+| On trial 3, that the figure's build had been reduced from the reference and "their heights aren't varied". | Do not tone a grown character's build down from the reference. Vary height clearly, through legs, torso and arms; head size stays. |
+| "I want you to be able to have varied proportions and body definitions ... across men and women"; "small/flat chest, medium, and top heavy etc, as well as like slimmer or thicker or pudgy or toned. Muscular or just fit or unfit". | Body types in plain words; pick one per adult character on purpose. `bodies.md` |
+| On a muscle reference: "I dont need them THIS muscular". | Muscle definition is for later use and stays modest. |
+| "References for WHERE muscles could be, and how they can be expressed without turning the avatar into wonky deformations"; women "more feminine ... softer, slimmer". | Muscles are drawn lines and flat shadows; the mesh does not bulge. |
+| "Put less opacity on muscles, especially for those with marginally less definition, it reads funny on the legs especially." | Faint lines; fainter at lower levels; faintest on legs. |
+| "Waist curves in far too much for guys, also it doesn't capture the R6 style enough"; "a bit too molded". | Men stay near the straight block. |
+| Chest: "round ... similar to what's in the [base] body"; "look as if they have a bit of weight ... I don't want jiggle physics but don't have them just pointing out". | One round form, fullest below the middle. Never pointed. No bounce, ever. |
+| "just use the woman body from [the base files] ... and maybe a regular flat chest" | The base body's own chest is the default; flat is an option. |
+| After the lower, weighted options: "you did better on the cup size for the last one"; later "I like the cups though, keep those". | The weighted options a to f are approved and stay as options. |
+| "You can use the [plain] version" of the base body. | Adult women are built from the base body without its built-in wrap garment, so clothes sit flat. Characters stay clothed; minors keep the flat neutral torso. |
+
+## Clothes
+| Owner | Rule |
+|---|---|
+| "I don't like how the shirts look tucked in." | Shirts do not end inside the trousers. |
+| On the loose fix: "you just made the shirt loose, just model it as if you're making UGC, it doesn't need to be actual fabric ... I'll want like capes and coats to be able to be animated, but the normal clothes should most times fit rather than drape or be tucked". | Everyday clothes are fitted solid pieces with real hem, cuffs and collar, just over the waistband. Only capes, coats and the like move. `clothes.md` |
+
+## Eyes
+| Owner | Rule |
+|---|---|
+| "you always make eyes tilt down, some eyes can be neutral or tilt up, some piercing ... and others softer or cute" | Vary eyes per character. |
+| That the tilt was "too extreme" and read as a caricature: "Ease them a bit." | Tilt stays tiny in both directions and is clamped in code. Lids, iris, lashes and brows carry the character. `faces-and-eyes.md` |
+| On drawn lashes: "I was gonna ask if you're able to do that but let's get the body and stuff handled." | Lashes came after bodies. |
+| "various sets of eyes and the ones with detailed kinda anime art lashes. Idk what style I'm looking for exactly, this is just a test run, what we have rn is fine but I'm trying to polish" | Build a range of lid shapes, lashes and pupils; show sheets; let the owner pick. Existing characters keep their eyes until then. |
+| "Try to outline the lash and then fill, I don't want the wispy look on every lash. Nor do I want every eye to feel feminine. There should be eyes, and then optional lash variants." | A lash set is one solid outlined shape with a few broad points. Eyes first, lashes as an add-on, plus a masculine set. |
+| "Feathered, Winged, Bare and Doll look clean, the others are a bit messy in spots"; "Natural is cool too" | Those five are approved as drawn. Manga, full and under were redrawn as solid shapes. |
+| "you made some just look like shapes rather than stylized eyes shapes accustomed to the style we have" | The circle or diamond on a reference sheet is the idea, never the outline. Early peak, long sweep, tall iris under the lid, open inner corner. |
+
+## Hair motion
+| Owner | Rule |
+|---|---|
+| "I'd want hair to be able to be animated as well, but not like too much. Just if there's high speed movement or wind, it can have a little effect and weight." | Hair is still in normal motion; it leans with a little weight in fast movement or wind, then settles. **In progress.** `hair.md` |
+
+## Patterns in the corrections
+Reading the log as a whole, the same few mistakes recur. Check for them first:
+1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.
+2. **Reading a correction too literally**: "not tucked" became "loose" when the owner meant "fitted".
+3. **Copying a diagram instead of what it means**: eyes drawn as literal circles and diamonds.
+4. **Softening the reference**: a build toned down, heights evened out, every eye given the same tilt.
+5. **Realism creeping into a flat style**: gradients, shaded nose, glossy irises, shiny cloth.
+6. **Parts instead of person**: correct hair and coat on a mannequin pose.
+7. **Generalising praise**: one "cleaner" was about matte clothes only.
