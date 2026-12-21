@@ -15,7 +15,8 @@ was timed. **No finished episode has been voiced, assembled or published.** Part
 This is the Blender sibling of the Roblox Studio format described by the third-party skill at
 https://github.com/laSenu/roblox-in-this-town. Ours differs: Blender instead of Studio, recaps of existing media instead of original
 rule stories, and a cel look with drawn faces instead of in-engine rendering. Read that skill for the story format and its measured
-baseline; nothing from it is copied here.
+baseline: an unchanged copy is in `companions/roblox-in-this-town/`, next to the owner's video direction skill. `companions/README.md`
+says which file helps at which stage. Where a companion disagrees with this file, this file wins.
 
 ## Hard rules
 1. **Children and teens always have the flat, neutral body and are fully dressed.** Body-type, chest and muscle options are ignored for

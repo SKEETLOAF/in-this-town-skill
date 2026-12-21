@@ -26,6 +26,8 @@ Start a new Claude Code session. The skill loads when you ask for a recap short 
 ## What is included
 - `SKILL.md`: the end-to-end workflow, hard rules and the state of each area
 - `references/`: one topic per file (format, style, bodies, clothes, faces and eyes, hair, motion, characters, rendering, corrections)
+- `companions/`: unchanged copies of two other skills used while planning: the Roblox Studio version of this format by laSenu (MIT) and the
+  owner's video direction skill. `companions/README.md` says who made each and which file to open at which stage
 
 ## What is not included
 - **The Blender kit.** The owner has not decided whether to publish it. The references contain snippets and values, enough to rebuild
@@ -33,12 +35,14 @@ Start a new Claude Code session. The skill loads when you ask for a recap short 
 - **The owner's base bodies.** The characters are reshaped from the owner's own block-style male and female base body files. Those are
   private. Bring your own block bodies; `references/bodies.md` gives the proportions.
 - **Reference pictures, model sheets, renders, voice files.** None are reproduced. The references describe what was learned from them.
-- Any third-party text. The Roblox Studio version of this format is documented by a separate skill,
-  https://github.com/laSenu/roblox-in-this-town. This one differs (Blender, recaps, cel look) and copies nothing from it.
+- Third-party text inside our own files. The Roblox Studio version of this format is a separate skill by laSenu,
+  https://github.com/laSenu/roblox-in-this-town. An unchanged copy sits in `companions/` with its MIT licence; `SKILL.md` and
+  `references/` here are our own writing.
 
 ## Content rules
 Children and teens always have flat, neutral bodies and are fully dressed. Adult figures are clothed and never sexualised. The works
 and characters named in the examples belong to their owners; the trials were private style tests.
 
 ## Licence
-None chosen yet. Until the owner adds one, all rights are reserved.
+None chosen yet for our own files. Until the owner adds one, all rights are reserved. `companions/roblox-in-this-town/` is under the MIT
+licence in that folder.
