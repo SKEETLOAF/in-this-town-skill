@@ -62,6 +62,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The chest should be variable meaning you can put any chest on any woman" | Chest is independent of body type; tested as a grid. `bodies.md` |
 | "your short sleeves on shirts are too short if these are t shirts. Should be at about a quarter of the arm" | One sleeve length for every body, just over a quarter (30 percent). They had varied from 16 to 29 percent. `clothes.md` |
 | "The shirt fit should stop at the bottom of the torso unless an oversized/undersized shirt" | Regular hem at the bottom of the torso; sizes over and under for the rest. `clothes.md` |
+| "I think we need like a gg cup size or something" | GG added above F, on every adult body. `bodies.md` |
+| "Fix shirt", then "I meant the point at the chest" | Every size from b up is one round curve; four causes of a point listed. Marks and ragged cuff shadows removed too. `bodies.md`, `clothes.md` |
 
 ## Eyes
 | Owner | Rule |

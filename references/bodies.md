@@ -109,13 +109,20 @@ predates the `tall` option and should be replaced by it.
 - **base** (default): the base female body's own chest, untouched. The owner: "just use the woman body" from their base files, "and
   maybe a regular flat chest".
 - **flat**.
-- **a, b, c, d, e, f**: the base chest is taken off and one round form is added. Depths in studs: 0.09, 0.18, 0.30, 0.40, 0.48, 0.56.
+- **a, b, c, d, e, f, gg**: the base chest is taken off and one round form is added. Depths in studs: 0.09, 0.18, 0.30, 0.40, 0.48, 0.56, 0.74.
   Words map onto them: small = a, medium = c, full = d, large and top-heavy = f.
 
 (The kit's own name for the default option is the name of the owner's base body set; it is written as "base" here.)
 
 **Any chest goes on any woman.** Body type and chest are two separate choices: no body type implies a chest, and a number between 0.09 and
-0.56 works as well as a letter. Checked as a grid of flat, a, c, d and f on slim, fit, toned, muscular, thick, average and pudgy.
+0.74 works as well as a letter. Checked as a grid of flat, a, c, d, f and gg on slim, fit, toned, muscular, thick, average and pudgy.
+
+**Never a point.** The owner: "I meant the point at the chest". Two straight slopes meeting at the fullest place read as a point, and it
+gets worse with size. From b up the profile is one curve above and below that place. Four things put a point back, so check the side view:
+- Cloth drawn straight from the fullest place to the hem. Let it follow the round underside instead.
+- A ridge of the base body's own chest left under the new one. Take off slightly more, a little lower.
+- A wide waist setting that stretches the chest too. Scale the body first, then add the chest.
+- A short, deep torso. Reduce the depth on it (the pudgy body uses about 84 percent at the largest sizes) and stop the belly adding to it.
 
 Shape of the added form, which is what the owner approved ("I like the cups though, keep those"): a long easy slope from the
 collarbone, fullest **below** the middle, a short round underside. The centre drops as depth grows (z = 3.36 - 0.24 x depth). The

@@ -121,6 +121,13 @@ about a quarter of the arm".
 Pick a size on purpose; a big, careless character suits an oversized tee. Do not set the sleeve per body: muscular bodies once had
 shorter ones and they read as cap sleeves.
 
+## Keep the cloth plain
+- No seams, pulls or fold wedges painted on shirts, hoodies, knitwear or dresses. A mark placed for a flat front slides off its seam and
+  floats across the chest as soon as the body has one, or turns. Only the collar shadow, hem and cuffs are drawn.
+- Under each short sleeve and shorts leg, put one even strip of the skin's shadow tone, about 0.10 high. The lamp's own shadow there is
+  thin and ragged, and shadow settings do not cure it.
+- Heavy coats keep their few large folds.
+
 ## On a body with a drawn waist
 The shirt keeps the usual length, hem and folds and drops 70 percent of its straight-hanging allowance times the curve, so it closes on the
 waist. A cropped version with its own folds made one body look like it came from another set. Trousers are plain, with no automatic fold marks.
