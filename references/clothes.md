@@ -109,5 +109,5 @@ Lessons:
 - [ ] Minors are fully dressed; adults are covered as the story's setting would dress them.
 
 ## On a body with a drawn waist
-The shirt drops the usual straight-hanging allowance, follows the waist, and ends at the hip line. Three drawn folds are enough: one under
-each side of the chest and one short pull at each side of the waist. Trousers are plain, with no automatic fold marks.
+The shirt keeps the usual length, hem and folds and drops 70 percent of its straight-hanging allowance times the curve, so it closes on the
+waist. A cropped version with its own folds made one body look like it came from another set. Trousers are plain, with no automatic fold marks.

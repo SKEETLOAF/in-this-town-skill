@@ -72,7 +72,8 @@ Women use the same words with slimmer arms and shoulders, plus six silhouette ty
 The owner on the first version: "it looks a bit disconnected and doesn't capture the body type you're going for". It was built from
 multipliers: wide hips on a normal waist, then a straight box for each leg. The hips stuck out like a shelf and nothing led into the legs.
 
-The fix is one outline that runs from the ribs to the ankle, as half widths where 1 is the straight block:
+The fix is one outline that runs from the ribs to the ankle, as half widths where 1 is the straight block. This is the full curve; she
+uses **75 percent** of it, blended back toward the block:
 
 | Where | chest | waist | hip | thigh | knee | calf | ankle |
 |---|---|---|---|---|---|---|---|
@@ -81,10 +82,13 @@ The fix is one outline that runs from the ribs to the ankle, as half widths wher
 - The widest point is at the top of the thigh, just **below** the hip joint, so hip and thigh are one curve.
 - Each leg has an outer and an inner edge. The thighs touch; a gap opens only from the knee down.
 - Depth follows the same idea (1.12 at the hip, 0.92 at the waist), so the side view connects too.
-- Legs are 30 percent longer, the torso 6 percent shorter, shoulders 0.95 and arms 0.93. Chest option d.
+- Legs are 8 percent longer, shoulders and arms 0.98, chest option c.
 - Corners of the table are rounded off by averaging five nearby samples. A sharp waist reads as a dent.
 - Hips and thighs share skin weights across the joint. With a hard joint, the seat stays behind as a lump when she strides.
-- The shirt has to follow the waist and stop at the hip. A straight hem below the hip turns the whole figure into a tent.
+- Same shirt, same hem height and same drawn folds as every other body, only closer at the waist. Its hem takes about two thirds of the
+  thigh's movement, blended wide across the front, or it steps in the middle of a stride.
+- **She has to belong to the set.** At 100 percent, with legs 30 percent longer, a cropped shirt and extra folds, the owner said "it stands
+  out a bit much compared to the other body types". Judge a new body in the full lineup, between its nearest neighbours, never alone.
 
 It is a silhouette, not an outfit: everyday clothes, neutral poses.
 
