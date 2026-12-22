@@ -114,6 +114,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "couldn't we use one of these as a reference to the war rather than the 6 blades in a sundown thing" | Show an event by what happened in it. Objects lined up in front of a sunset are a poster, not a scene. |
 | "a flash to white into the ... panel ... like a bright sunlight that transitions from the fade" | Loud to silent through white: the last blast fills the frame, and the next scene comes out of the same white as sunlight, slower than it went in. |
 | "doesn't look like he's been assassinated, he just looks hostage" | A death must read in one glance: the cut, the fall, stillness, a stain, the killers standing over him. No gore needed. |
+| "try to not have blood in it directly, but you can show the damage or attack happening then his eyes closing" | No blood. The blow, torn cloth, soot, and eyes that close say it. |
+| "The flash appears after the cut occurs"; "the slash is inverted to the damage" | Flash, then stroke, then damage. Draw the stroke from the damage's own position. Front and back of one cut are the same plane. |
+| "it doesn't match the panel reference well, he was facing them not facing away" | With a panel given, first match who faces whom and where each figure stands, then restyle. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
