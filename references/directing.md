@@ -52,6 +52,19 @@ A power's first call is a sequence, not a pose. The page cuts it like film, and 
 4. **The full figure**, arriving with an overshoot.
 One medium shot that tries to hold all four has no size, no secret and no release.
 
+## A killing blow as an ending (*in test*)
+1. Close on the face, nearly black, only the eyes lit. The line begins.
+2. The camera falls back and down in one long move and becomes the victim's eyes: his own lapels at the bottom of the frame.
+3. The blade goes up slowly and hangs while the line ends. Sound drops away for a few frames.
+4. Four frames of strike, straight at the lens. One white line on black.
+5. White on black, from the side, almost stopped: he stands over a flat body with the blade visible between them, and the spray opens like a fan. No
+   colour, no wound. The drops hit the lens and run together until the frame is white.
+6. The white is the next scene's light.
+
+## Memories
+Give each about a second and a half, at normal speed, and let the narration run over them. Enter through something (a pupil), pass from one to the
+next like ripples in water, leave through a matched face. Three-frame flashes only announce that there are memories.
+
 ## Liquid powers
 A spirit is a material first and an animal second.
 - One merged body with round veils; pattern lines only inside the shape. No loose strands, no points.

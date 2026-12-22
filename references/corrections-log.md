@@ -176,6 +176,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "try to make it to where the [last line] will flow into the beginning on loop" | Every short loops, in words and picture. `story-and-format.md` |
 | "said with a cool dark style cinematic thing, maybe having his crimson eye glow ... with the reference to the panel" | A closing line gets its own look: near black, one light, staged from the source's last panel. |
 | "start the beginning with a question ... yet has the watcher provoked"; "make reference to the thing we're recapping so that those who did see the world have bits of homage" | Questions from the source as hooks; a few homages per part. `story-and-format.md`, "Homage" |
+| "We need to transition from every morning to the in this town"; "the memories flash so quickly that there's no time to be mesmerized" | Bridge ideas; give memories time. `story-and-format.md`, `directing.md` |
+| "finish off the guy on the ground ... make use of an inverted ... white on black shot ... from the perspective of the guy on the floor so that the slash to kill him cuts to the transition to a white or black screen" | The killing blow as an ending. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
