@@ -37,8 +37,20 @@ normal colour. Same shot, same camera, so it reads as one event.
 - Swap every material for a flat one at render time. Keep the outline hull in the ground colour, so overlapping figures are separated by a
   thin line. Hide pillars and props.
 - Open a clear gap between the halves quickly, then let gravity take over.
-- Let fallen shapes sink into ink pools. When colour returns, only the hero, the pools and the hanging drops are left.
+- Show **both** halves. The top flies, the lower half stands a moment before it folds. If one half is missing the cut does not read.
+- Never squash bodies flat on the floor; it looks funny. When a half lands it becomes liquid: slumps in a few big merged shapes, throws a few round
+  drops, and is gone in about ten frames. Few big shapes, or it turns to gravel.
+- Give colour a reason to return: the hero flicks the blade clean, and the world comes back on that frame.
 - Use the inverted look rarely: the few heaviest hits of a scene.
+
+## A name and a draw
+A power's first call is a sequence, not a pose. The page cuts it like film, and so should we (*in test*):
+1. **The hilt at the lens.** Low camera, wide lens, face behind it, eyes shut. The hand lands on the grip; the eyes open on that hit.
+2. **A strip.** Black above and below, only collar and mouth. The name. Drops of water cross the black.
+3. **The steel, close.** The seal breaks with a click, the blade creeps, the material of the power wells up off it. A held breath. Then it goes in
+   three frames.
+4. **The full figure**, arriving with an overshoot.
+One medium shot that tries to hold all four has no size, no secret and no release.
 
 ## Liquid powers
 A spirit is a material first and an animal second.

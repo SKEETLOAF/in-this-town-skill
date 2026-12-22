@@ -117,6 +117,8 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] Captions are 1 to 3 words, in the one fixed spot, in sync, and cover no eyes.
 - [ ] The lists in `directing.md` and `sound.md` pass.
 - [ ] No shot repeats another shot's job.
+- [ ] For each key frame, everything the direction promises was named and pointed at (both halves, every man, the prop in the fist).
+- [ ] The speed list has no shaking and no dead holds (`motion-and-cloth.md`, "Flow").
 
 ### After the owner responds
 - [ ] Their words are in `corrections-log.md` today, with the rule they become.

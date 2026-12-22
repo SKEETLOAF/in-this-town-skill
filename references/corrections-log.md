@@ -155,6 +155,15 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "the sounds are a bit rough, maybe not the sword stuff but the [power] and other environment sounds are eh" | Powers sound like their material and have weight. `sound.md` |
 | "be sure to update our in this town skill as we improve and things pass or update and evolve"; "It won't just update with fighting but the scripting, cohesion, the overall process ... without redundancy or staleness" | Guides are revised as a whole, old rules merged or removed. `SKILL.md` hard rule 10, `story-and-format.md` "Keeping it fresh" |
 
+## Third fight review (2026-12-22)
+| Owner | Rule |
+|---|---|
+| "The fight is much better" | The structure stands: one camera per hit, silhouettes, zip and hover. |
+| "the ... call out and the unsheathing there is scuffed and not as cinematic or cool as in manga" | Cut the draw like the page. `directing.md`, "A name and a draw" |
+| "The flat bodies when the black and white happens kinda looks funny" | No pancakes. Halves turn to liquid when they land. `directing.md` |
+| "losses smoothness and gets choppy rather than having burst or elasticity" | One curve through all poses, springs, planted feet, stretch. `motion-and-cloth.md`, "Flow" |
+| "Where did the lower halves go on the bisection thing" | A bug had hidden them for two versions. After every render, name each thing that should be on screen and point at it. `rendering-and-checks.md` |
+
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
 1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.

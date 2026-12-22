@@ -64,6 +64,28 @@ counter-swing (30 degrees walking, 58 running, elbows 16 or 80), chest leans 4 d
 starts and stops. The body turns to face along the path. An `upper` pose can override arms and head (carrying something while
 walking).
 
+## Flow: why code animation looks choppy, and the cure (*in test*)
+Owner, on a fight whose staging they liked: "The way things move around losses smoothness and gets choppy rather than having burst or elasticity".
+Measured on screen, pixels per frame, four causes showed up. Look for them first:
+1. **Easing between every pair of keys.** Each key becomes a full stop. Run one monotone cubic (PCHIP) through all keys instead: it hits every
+   pose on its frame, keeps its speed through poses on the way, and slows only where the direction turns.
+2. **Solver noise.** A step-search arm solver lands a degree or two off, differently each frame. Tighten its last step and smooth the solved
+   angles with a small 1-2-1 filter; let the prop follow the hand.
+3. **Camera shake near the frame rate.** A shake that flips direction every frame reads as stutter. About one swing in five frames, dying fast.
+4. **Everything or nothing.** Thirty still frames, three fast, sixteen still. Holds must drift.
+
+Then add life, in this order:
+- **Shape of a hit**: slow build that is visible, 3 to 4 frame burst, overshoot 2 to 4 frames later, settle, then a slow drift until the next build.
+- **Springs on loose parts**: head, chest and the free arm follow the written pose on a second-order spring (3 to 5 Hz, damping about .5). Never on
+  the striking hand or on planted feet.
+- **Planted feet**: solve each standing leg so the foot stays on its spot from the frame it lands to the frame it leaves.
+- **Stretch and squash of the whole body**: 0.84 in a deep crouch, 1.17 as he leaves the ground, 0.80 two frames after landing, 1.05 on the way back.
+  Keep the volume. Short; it should be felt, not seen.
+- **A smear in the material of the story** (ink, water) behind him on the few frames that are really fast.
+- Characters move on every frame when the camera does. "On twos" only for drawn effects.
+
+Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
+
 ## Arms: treat the block as a forearm (*in test*)
 Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
 track too much." Block characters have no human shoulder. Good block animators let joints travel.
