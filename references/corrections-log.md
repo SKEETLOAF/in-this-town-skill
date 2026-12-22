@@ -120,6 +120,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | On the caption test: "Nice, we just need a better, more human sounding voice" | Manga lettering that pops with the word is approved. A system voice is only a timing guide; never leave it in a final. |
 | "it should not have a comma before too" | Read lines aloud for false pauses; a comma is a pause to a voice model. |
 | "our max time for shorts is 3 mins, so 180 seconds is fine" | 180 seconds is the ceiling, replacing 90. It is room for pauses, not a target length. |
+| "Kunishige had the sword backwards I think" | In a raise behind the shoulder, one fixed edge direction flips the blade. Give the edge its own direction in every key pose: forward and up when raised, leading the motion on the way down. Check the wind-up at high zoom, not only the strike. |
+| "I want the end scene of today Chihiro to come in quicker so that his new voice comes in as he speaks" | When a new voice speaks, its owner is on screen from the first word and mouths the line. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
