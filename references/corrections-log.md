@@ -173,6 +173,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "We could start with every morning I wake up with fresh hatred. In this town, [the gang] ... then go on to him meeting [his friend]" | Hook first, town second, people third. Relaxes "every part opens on the phrase". `story-and-format.md` |
 | "I don't like the yeah I count part, and 38 months should be made in reference early on as a passage of time" | A time jump is stated plainly in the first lines. No cute aside on a grief line. `story-and-format.md` |
 | "skip the telling him the scar can be removed unless we make [it] the every day we wake up with fresh hatred"; "the beginning 5 seconds has a good hook" | Details feed the main idea or go. The hook is planned separately. `story-and-format.md`, "The first five seconds" |
+| "try to make it to where the [last line] will flow into the beginning on loop" | Every short loops, in words and picture. `story-and-format.md` |
+| "said with a cool dark style cinematic thing, maybe having his crimson eye glow ... with the reference to the panel" | A closing line gets its own look: near black, one light, staged from the source's last panel. |
+| "start the beginning with a question ... yet has the watcher provoked"; "make reference to the thing we're recapping so that those who did see the world have bits of homage" | Questions from the source as hooks; a few homages per part. `story-and-format.md`, "Homage" |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

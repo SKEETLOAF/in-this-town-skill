@@ -36,6 +36,10 @@ D&D campaign and media they have read. Both must be true to the source.
 - The first line is a statement only this person could make. The second one twists it.
 - By second five there is a question the viewer has and nobody has answered.
 - State a time jump right after the hook, plainly, counted from the event the viewer knows.
+- A provoking question works, best when it is a line the character really says in the source: fans recognise it, newcomers are challenged, and it
+  pays off when the scene arrives.
+- **Loop it.** The last line and picture lead into the first. Example: his eye goes out in the dark on the last word; the same eye, same size,
+  same place, opens on the first.
 A detail that does not feed the hook or its scene's main idea is cut, however good the joke.
 
 **Who speaks**
@@ -82,6 +86,11 @@ staleness". Check before the script goes to the owner, and again on the edit:
 - **Threads, not repeats.** One object or sound that changes meaning each time it comes back holds a part together better than any
   transition. (Orbs of water: first wonder, then what the cuts leave behind, then one drifting out of a dark door.)
 - **Compare with the last part.** Name one thing this part does that the last could not.
+
+## Homage
+People who know the work should feel seen; people who do not should lose nothing. Put a few real things in every part: a line the character says, a
+panel's composition, an object (a fish on a stick, a hilt over a shoulder, a certain hat). Re-read the pages before staging each place; memory
+turned a bridge into a gate once.
 
 ## Cohesion
 - Each cut hands over something: a direction of movement, a shape, a colour, a sound or a question.
