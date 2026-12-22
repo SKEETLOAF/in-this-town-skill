@@ -101,7 +101,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "polished, smooth and well directed"; "2d things into 3d like smears" (on a fight) | Direct a fight as key poses with holds, map each shot to a panel, put drawn smears and ink over the 3D, and spend the most animation on one beat. |
 | "characters can have their own voice that flows with [the] narration" | Write the script as labelled voices. A character says their own key lines and can finish the narrator's sentence; the narrator sums up only when that is faster or funnier. |
 | "I still need the in this town style narration" | The phrase is the style, not only the first line. State the place as rules in a flat voice and bring the phrase back as a refrain. Asides to the viewer and in-story lines sit between them. |
-| "explain ... the ability while it's in use during the combat" | Explain a power over the action that shows it. Leave the biggest hits without voice. |
+| First "explain ... the ability while it's in use", then "we don't have to explain and we just elaborate when it's elaborated on" | Show a power now; explain it in the part where the source explains it. |
+| "at the end you made it like a scene rather than keeping narration" | The narrator carries the story to the last line. Other voices drop in; they never take over the ending. |
+| "only use a name when someone different than the protagonist is speaking" | In a script, lines with no name are the narrator's. |
 | "We don't need to have blood everywhere, but we can have it"; "white screen with black silhouettes being cut" | Replaces the earlier no-blood rule: sparing blood is fine. The hardest cut plays as black shapes on white, quickly. Still no gore. |
 | "reference the panels where possible without needing to try and go panel by panel" | Pick the few panels that carry the scene, match those, and invent the links between them. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
