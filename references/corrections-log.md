@@ -107,6 +107,10 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 |---|---|
 | "young chihiro with the scar with his head down ... then it'll transition into the older Chihiro raising his head ... into a low tilt as a warehouse door opens" | Time jumps are match cuts: same head position, size and angle on both sides of the cut, eyes closed across it. Place the camera from the head bone, not by eye. |
 | "Completely dark space???", drawn on the page with the lit doorway | Dark means pure black with nothing in it. One slit of light, a small figure wholly inside it, light spilling on the floor. |
+| "fix the way you swing the sword ... swinging the hammer down" | A swing needs a stance, a raise, a hang, a fast drop and a long still finish, both hands on the grip the whole way. Solve the arms every frame from the tool, never pose the tool after the arms. |
+| "Polish the VFX" | Impacts are drawn on twos: white star, thick spikes, thin spikes, falling dots. Fire changes shape from drawing to drawing instead of scaling. |
+| "Better attention to detail please" (on props) | Props get the same care as faces: raised rims, carved lines, wrap folds, compared with enlarged source pictures before showing. |
+| "The voice we have speaks a lot faster than I'd like ... up to 90 seconds if it comes to it" | About three words a second including silences. Write for the voice: short sentences, a mood note and a silence length for every line. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
