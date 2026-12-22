@@ -178,6 +178,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "start the beginning with a question ... yet has the watcher provoked"; "make reference to the thing we're recapping so that those who did see the world have bits of homage" | Questions from the source as hooks; a few homages per part. `story-and-format.md`, "Homage" |
 | "We need to transition from every morning to the in this town"; "the memories flash so quickly that there's no time to be mesmerized" | Bridge ideas; give memories time. `story-and-format.md`, `directing.md` |
 | "finish off the guy on the ground ... make use of an inverted ... white on black shot ... from the perspective of the guy on the floor so that the slash to kill him cuts to the transition to a white or black screen" | The killing blow as an ending. `directing.md` |
+| "the killing slash should be like a sweeping arc to try and decapitate the guy, rather than a stab" | The finishing cut is a wide arc with a coil and a long follow-through. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
