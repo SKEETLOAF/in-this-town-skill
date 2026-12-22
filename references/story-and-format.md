@@ -9,7 +9,7 @@ viewer should feel a person is talking to them the whole way, with pictures that
 D&D campaign and media they have read. Both must be true to the source.
 
 **The style is the voice, not the first line.** "In this town" states the place as rules, flatly:
-- It is in the first line of every part, sequels included, folded into the hook.
+- It is in the first or second line of every part. A sequel may open by finishing the last part's open line, and then state the town's rule.
 - It comes back as a refrain where the world shows its teeth ("In this town, nobody prints flyers anymore."). Two to four times in three
   minutes; each one says something new about the place. A refrain that only repeats the premise is filler.
 - Between the rules sit asides to the viewer and lines said inside the story.
@@ -24,8 +24,8 @@ D&D campaign and media they have read. Both must be true to the source.
 
 ## The script
 **Shape that worked for a part**
-1. The town's rule and the hook in one line.
-2. The person, through one concrete habit.
+1. The hook, then the town's rule. In a sequel the hook answers the last part's final line.
+2. What the rule costs people, so the lead has a reason to go there. Then the person beside them, through one concrete habit.
 3. Ordinary life, light, with the world explained in passing in two or three plain lines.
 4. The thing the climax needs, planted while life is still calm.
 5. The turn. What it meant to the narrator, then what it cost.
@@ -108,7 +108,7 @@ Key a pose just before frame 1 and let idle run past the end, so nothing opens o
 list says which scene frame each film frame shows.
 
 ## Checklist: story stage
-- [ ] The town's rule opens it, and the refrain returns with something new.
+- [ ] The town's rule is in the first two lines, and the refrain returns with something new.
 - [ ] Every event is in the source; every invented opinion is marked.
 - [ ] The narrator has the last line, and it is open.
 - [ ] The freshness list above was run, and something was cut because of it.

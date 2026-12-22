@@ -170,6 +170,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "This passes enough, there's always room for polish but I think this can do enough for now" | Fourth version of the fight is the reference for action. Move on; polish later. |
 | "more like the submitted version in the first video, I think you have the others talking too much rather than using the in this town narration and actually trying to recap the story with our style" | One narrator, other people reported, one or two borrowed voices. Narrows the earlier rule about labelled voices. `story-and-format.md`, "Who speaks" |
 | "maybe even subtle nudges to analysis or possible things to be noticed in narrative" | A few passing remarks that reward attention. `story-and-format.md`, "Nudges" |
+| "We could start with every morning I wake up with fresh hatred. In this town, [the gang] ... then go on to him meeting [his friend]" | Hook first, town second, people third. Relaxes "every part opens on the phrase". `story-and-format.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
