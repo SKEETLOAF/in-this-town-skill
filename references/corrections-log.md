@@ -123,6 +123,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "Kunishige had the sword backwards I think" | In a raise behind the shoulder, one fixed edge direction flips the blade. Give the edge its own direction in every key pose: forward and up when raised, leading the motion on the way down. Check the wind-up at high zoom, not only the strike. |
 | "I want the end scene of today Chihiro to come in quicker so that his new voice comes in as he speaks" | When a new voice speaks, its owner is on screen from the first word and mouths the line. |
 | "He should bring it from the other shoulder, the choreography needs a touch of polish" | Raise at the shoulder nearest the camera so the face and both hands read. Guard, lift, held beat, passing step, one stroke, settle, stillness, and only then the cut thing falls. The finished blade rests clear of what it cut. |
+| "The captions can stay as long as they are at the centered and uniform position, you don't want people having their eyes moving around" | One fixed, centred caption spot for the whole film. If a caption covers eyes or a prop, reframe the shot, never move the words. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
