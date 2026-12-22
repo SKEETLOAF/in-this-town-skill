@@ -1,6 +1,6 @@
 ---
 name: in-this-town-recaps
-description: Workflow, style rules and measured values for making "In this town..." vertical story shorts (9:16, narrated) that recap manga, manhwa, novels and other media, animated in Blender with Roblox-style block bodies and a flat anime cel look. Use when the user wants to make or continue one of these recap shorts in Blender, build a recap character from reference pictures (body type, fitted clothes, drawn face and eyes, sheet hair), set up the cel shader, animate acting, lip sync, capes or hair, render stills and clips quickly, or check work against the owner's logged corrections. Not for the Roblox Studio version of the format.
+description: Workflow, style rules and measured values for making "In this town..." vertical story shorts (9:16, narrated) that recap manga, manhwa, novels and other media, animated in Blender with Roblox-style block bodies and a flat anime cel look. Use when the user wants to make or continue one of these recap shorts in Blender, build a recap character from reference pictures (body type, fitted clothes, drawn face and eyes, sheet hair), set up the cel shader, write or tighten a recap script, direct and criticise a scene or fight, animate acting, lip sync, capes or hair, place sound, render stills and clips quickly, or check work against the owner's logged corrections. Not for the Roblox Studio version of the format.
 ---
 
 # "In this town..." recap shorts in Blender
@@ -9,8 +9,9 @@ Narrated vertical shorts that recap a story the owner has read. Characters are R
 look, built and animated entirely by Python in Blender. This skill records the approach, the values that were tuned, and every
 correction the owner gave, so the next session starts where the last one stopped.
 
-Status, stated plainly: the look is approved on four trial characters, one 3.4 s test clip and a walk test exist, and a test narration
-was timed. **No finished episode has been voiced, assembled or published.** Parts marked *in progress* are not approved.
+Status, stated plainly: the look is approved, and one full part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second
+part is in script, with its main fight in its third version. Nothing has been published from this repository. Parts marked *in test* or
+*in progress* are not approved.
 
 This is the Blender sibling of the Roblox Studio format described by the third-party skill at
 https://github.com/laSenu/roblox-in-this-town. Ours differs: Blender instead of Studio, recaps of existing media instead of original
@@ -27,9 +28,12 @@ says which file helps at which stage. Where a companion disagrees with this file
 4. **Likeness is attitude, not parts.** Write down gaze, posture and signature marks before modelling. Never show a character in the
    neutral stand.
 5. **No fingers.** Block hands; props run through the fist.
-6. **Approval order: script, then stills, then render.** Do not animate a shot whose still was not approved.
+6. **Approval order: script, then stills or a short test, then render.** Do not build an episode on an unapproved script.
 7. **Log every correction the same day** in `references/corrections-log.md`, as the owner's words plus the rule it becomes.
 8. **Never work in the owner's open Blender window.** Start separate background Blender processes.
+9. **Never patch a rejected clip into a new cut.** Build the shot that was asked for.
+10. **Keep this skill alive.** When something passes or changes, update the guide it belongs to the same day: merge, replace or delete the old
+    rule instead of adding a second one. That covers script, cohesion and process as much as animation.
 
 ## What is settled and what is not
 | Area | State |
@@ -40,8 +44,12 @@ says which file helps at which stage. Where a companion disagrees with this file
 | Lower, weighted chest options for adult women | approved as options; the base body's own chest stays the default |
 | Fitted "UGC-style" everyday clothes | direction given by the owner; first version built, not yet signed off |
 | Eye library (lid shapes, lashes, pupils) | test run; bare, natural, winged, doll and feather lashes approved, the rest waiting for the owner |
-| Hair motion (only in fast movement or wind) | built and tested in one clip, not signed off |
-| Captions, music, loudness, final voice, first recap script | not started; numbers in `references/story-and-format.md` are targets |
+| Hair motion (only in fast movement or wind) | in use in the finished part |
+| Captions (fixed, centred, popping with the word) | approved |
+| Script shape, narrator, refrain, voices | from the owner's notes on two scripts, `references/story-and-format.md` |
+| Directing a scene, splits in black and white, liquid powers | owner's rules, third version in test, `references/directing.md` |
+| Arms that slide off the shoulder | asked for by the owner, in test, `references/motion-and-cloth.md` |
+| Sword sounds | approved; sounds for powers and places in test, `references/sound.md` |
 
 ## Workflow
 
@@ -71,15 +79,17 @@ Read `references/characters.md`. In short:
 ### Per episode
 | # | Step | Gate | Read |
 |---|---|---|---|
-| 1 | Pick the work and the arc to recap; write the script, one sentence per line | **owner approves the script** | `story-and-format.md` |
-| 2 | Record or synthesise the voice; get a start and end time for every word | voice is the clock from here on | `story-and-format.md` |
-| 3 | List the characters and places the script needs; build what is missing | sheets checked against references | `characters.md` |
-| 4 | Plan shots against word times; one file per shot with a duration and a build function | median shot about 1.4 s | `story-and-format.md` |
-| 5 | Render one still per shot at half size; check faces, framing, safe box | **owner approves the stills** | `rendering-and-checks.md` |
-| 6 | Animate so each shot ends on its approved still; bake cloth and hair last | motion check at a frame step | `motion-and-cloth.md` |
-| 7 | Render in split processes, encode, add glow, captions and sound | **owner approves the render** | `rendering-and-checks.md` |
+| 1 | Read the source part, list what happened, mark gaps | owner corrects the list | `story-and-format.md` |
+| 2 | Write the script; run the freshness and cohesion checks; cut something | **owner approves the script** | `story-and-format.md` |
+| 3 | Voice recorded; a start and end for every word. The recording is now the script | voice is the clock | `story-and-format.md` |
+| 4 | List characters and places; build what is missing | checked against enlarged pages | `characters.md` |
+| 5 | Write the direction, shot by shot; a second reader attacks it; revise | every shot has one sentence | `directing.md` |
+| 6 | Block: two dozen small frames per shot on one sheet; fix staging | contacts and faces readable | `directing.md`, `motion-and-cloth.md` |
+| 7 | Show stills or a short test of the hardest scene | **owner judges direction and quality** | `rendering-and-checks.md` |
+| 8 | Full render in split processes, drawn layer, captions, sound | watched once at speed, once frame by frame | `directing.md`, `sound.md` |
+| 9 | Show it; log the reply; update the guides | **owner approves the render** | `corrections-log.md` |
 
-Steps 4 to 7 as a whole chain have not been run yet. Steps 5 and 6 were run for single test shots.
+Spend the most animation on one beat per part, and keep the rest simple and clean.
 
 ## Checklist before showing anything
 - Flat tones, razor shadow edges, no gradient or noise anywhere on the figure.
@@ -106,13 +116,15 @@ The full per-stage checklists are in `references/rendering-and-checks.md`.
   When a taste is undecided, show a sheet of options and let them pick.
 
 ## References
-- [references/story-and-format.md](references/story-and-format.md) - format numbers, script shape for a recap, voice timing, shot files
+- [references/story-and-format.md](references/story-and-format.md) - what a recap is, script, freshness, cohesion, format numbers, voice
+- [references/directing.md](references/directing.md) - planning and criticising a scene, action, black and white splits, liquid powers, cuts
+- [references/sound.md](references/sound.md) - placing and mixing effects, giving a power its own acoustic
 - [references/style-guide.md](references/style-guide.md) - the cel shader, ink outline, rim, what "clay" and "uncanny" meant
 - [references/bodies.md](references/bodies.md) - ages, builds, body types, heights, chest options, drawn muscles, the rig
 - [references/clothes.md](references/clothes.md) - fitted pieces cut from the body, folds as drawn shapes, which garments get bones
 - [references/faces-and-eyes.md](references/faces-and-eyes.md) - the live drawn face, expressions, mouth shapes, the eye library
 - [references/hair.md](references/hair.md) - sheet hair, the house method, hair motion
-- [references/motion-and-cloth.md](references/motion-and-cloth.md) - poses, acting timing, walk, speech, cape and coat follow-through
+- [references/motion-and-cloth.md](references/motion-and-cloth.md) - poses, acting timing, walk, speech, sliding arms, cape and coat follow-through
 - [references/characters.md](references/characters.md) - turning references into a character; the four trials as worked lessons
 - [references/rendering-and-checks.md](references/rendering-and-checks.md) - scripts, speed tricks, review checklists, open list
 - [references/corrections-log.md](references/corrections-log.md) - dated owner corrections and the rule each became

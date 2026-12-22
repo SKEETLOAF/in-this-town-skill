@@ -4,8 +4,8 @@ A Claude Code skill that records how one creator ("the owner") makes "In this to
 have read, animated in Blender with Roblox-style block bodies and a flat anime cel look.
 
 It is a working notebook turned into a skill: the workflow, the tuned values, short code snippets that explain each technique, a
-checklist per stage, and a dated log of the owner's corrections. It is honest about its state: four trial characters and two short
-test clips exist; no finished episode has been voiced or published.
+checklist per stage, and a dated log of the owner's corrections. It is honest about its state: one part has been
+voiced and finished, a second is in work, and anything not yet approved is marked.
 
 ## Install
 Copy or clone this repository into your Claude Code skills folder so that `SKILL.md` sits at
@@ -25,7 +25,7 @@ Start a new Claude Code session. The skill loads when you ask for a recap short 
 
 ## What is included
 - `SKILL.md`: the end-to-end workflow, hard rules and the state of each area
-- `references/`: one topic per file (format, style, bodies, clothes, faces and eyes, hair, motion, characters, rendering, corrections)
+- `references/`: one topic per file (story, directing, sound, style, bodies, clothes, faces and eyes, hair, motion, characters, rendering, corrections)
 - `companions/`: unchanged copies of two other skills used while planning: the Roblox Studio version of this format by laSenu (MIT) and the
   owner's video direction skill. `companions/README.md` says who made each and which file to open at which stage
 

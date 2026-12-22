@@ -1,7 +1,6 @@
 # Corrections log
 
-Every correction the owner gave, in their words, with the rule it became. All entries are from 2026-12-21 and earlier sessions
-summarised that day; the order within a group is the order they were given, as far as the notes show.
+Every correction the owner gave, in their words, with the rule it became. Entries run from 2026-12-21 on; the order within a group is the order they were given, as far as the notes show.
 
 How to keep this file: add an entry the same day. Quote the owner, then write the rule in one or two lines, then note where the rule
 lives. If later feedback changes a rule, add a new entry and mark the old one "superseded by"; do not delete it.
@@ -112,7 +111,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "rush in towards the camera and transition to outside" | Let a movement carry the cut: the body fills the lens and the next place comes out of it. |
 | "you tried to reuse clips that originally didn't follow what I wanted" | A rejected or older clip is never patched into a new cut. Build the shot that was asked for. |
 | "the impact frame should have transitioned from that shot into the bodies splitting in that same shot" | A hit and what it does stay in one shot, from one camera. |
-| "The flip ... was supposed to have cut down more enemies and it feels like he's just floating by" | Every flashy move needs a target, a contact and a result. Hang time is short; the fall is fast. |
+| "The flip ... was supposed to have cut down more enemies and it feels like he's just floating by" | Every flashy move needs a target, a contact and a result. Hang time is short; the fall is fast. *(Hang time: superseded, see 2026-12-22.)* |
 | "isn't just all over the place for the sake of being cool" | Write the direction first and have it criticized: what is the shot for, where is everyone, what changed by the end of it. |
 | "too stringy without that liquid feel"; "static/sharp"; "Some things are too spiky" | Liquid is rounded: bodies, orbs, droplets, smooth sheets. A few strands, no points everywhere. It never stops moving. |
 | "make the hairs follow a similar principle [to the hero's]: a silhouette and fill and strands outlined where needed" | Side characters get the same hair care as the hero: one clean mass, then a few drawn strands. |
@@ -136,7 +135,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "couldn't we use one of these as a reference to the war rather than the 6 blades in a sundown thing" | Show an event by what happened in it. Objects lined up in front of a sunset are a poster, not a scene. |
 | "a flash to white into the ... panel ... like a bright sunlight that transitions from the fade" | Loud to silent through white: the last blast fills the frame, and the next scene comes out of the same white as sunlight, slower than it went in. |
 | "doesn't look like he's been assassinated, he just looks hostage" | A death must read in one glance: the cut, the fall, stillness, a stain, the killers standing over him. No gore needed. |
-| "try to not have blood in it directly, but you can show the damage or attack happening then his eyes closing" | No blood. The blow, torn cloth, soot, and eyes that close say it. |
+| "try to not have blood in it directly, but you can show the damage or attack happening then his eyes closing" | No blood. The blow, torn cloth, soot, and eyes that close say it. *(Superseded: sparing blood is fine.)* |
 | "The flash appears after the cut occurs"; "the slash is inverted to the damage" | Flash, then stroke, then damage. Draw the stroke from the damage's own position. Front and back of one cut are the same plane. |
 | "it doesn't match the panel reference well, he was facing them not facing away" | With a panel given, first match who faces whom and where each figure stands, then restyle. |
 | On the caption test: "Nice, we just need a better, more human sounding voice" | Manga lettering that pops with the word is approved. A system voice is only a timing guide; never leave it in a final. |
@@ -147,24 +146,14 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "He should bring it from the other shoulder, the choreography needs a touch of polish" | Raise at the shoulder nearest the camera so the face and both hands read. Guard, lift, held beat, passing step, one stroke, settle, stillness, and only then the cut thing falls. The finished blade rests clear of what it cut. |
 | "The captions can stay as long as they are at the centered and uniform position, you don't want people having their eyes moving around" | One fixed, centred caption spot for the whole film. If a caption covers eyes or a prop, reframe the shot, never move the words. |
 
-## Drawn effects over 3D: what worked
-- Render the 3D shot, export where the blade, hands and props sit on screen for every frame, then draw on top from those points.
-- Draw effects as shapes: circles that melt into liquid, a brush made of many bristles, fins with rays. New drawing every second frame, camera on every frame.
-- Black ink over dark clothes needs a thin light edge.
-- For the hardest cut, drop the set completely: white screen, black cut-outs, one line, two inverted frames, a held breath, then the halves part with a clear white gap.
-- Line the cut up with the blade by measuring the blade on screen.
-- Keep splashes smaller than the thing they come from, or they hide it.
-
-## Fights as one run: what worked
-- Keep an edit list that says which scene frame each film frame shows. A hit stop is the same number repeated, with the drawn layer and the shake still moving.
-- Order of a big cut: coil, three-frame stroke, freeze, two or three frames of intact silhouettes, then the inverted impact frames on the split.
-- During the freeze, wash everyone but the hero toward white. Black ink on dark suits cannot be read.
-- Give a liquid creature its own path and let every strand trail along it. A path that starts or ends on the blade makes it pour out of the steel or into it.
-- Root strands on the moving blade and draw them where it was a few frames ago. The swing then makes its own smear.
-- In a side-on fight the camera leads the hero, so the next man is in frame before he is cut.
-- Alternate loud and quiet: crowd, spin, silent hang, landing.
-- To leave a place, send the hero through the lens and wipe with strokes in the colours of his power.
-- **A split stays graphic.** Owner: "Leave it in the black and white though for the slash impact, like when the silhouettes split rather than showing them normal and in split". Hold the silhouette look from the impact until the bodies are gone; cut bodies never appear in normal colour. Keep it in the same shot and camera.
+## The second fight review and after (2026-12-22)
+| Owner | Rule |
+|---|---|
+| "Leave it in the black and white though for the slash impact, like when the silhouettes split rather than showing them normal and in split" | Silhouettes from the impact until the bodies are gone. `directing.md` |
+| "He like zips through, and springs into the air to perform a slash down onto them from above, before landing ... So he should kind of hover as he does the downward slash" | A hover is right when the cut happens during it. Replaces "hang time is short". `directing.md` |
+| "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms" | Arms slide off the socket. `motion-and-cloth.md` |
+| "the sounds are a bit rough, maybe not the sword stuff but the [power] and other environment sounds are eh" | Powers sound like their material and have weight. `sound.md` |
+| "be sure to update our in this town skill as we improve and things pass or update and evolve"; "It won't just update with fighting but the scripting, cohesion, the overall process ... without redundancy or staleness" | Guides are revised as a whole, old rules merged or removed. `SKILL.md` hard rule 10, `story-and-format.md` "Keeping it fresh" |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
@@ -175,3 +164,5 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 5. **Realism creeping into a flat style**: gradients, shaded nose, glossy irises, shiny cloth.
 6. **Parts instead of person**: correct hair and coat on a mannequin pose.
 7. **Generalising praise**: one "cleaner" was about matte clothes only.
+8. **Cleverness over the ask**: a planned move that was ingenious and not what the owner described.
+9. **Adding instead of replacing**: a second leap, a second rule, an old clip in a new cut.

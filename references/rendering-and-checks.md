@@ -114,8 +114,9 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] Lip sync checked on three words; mouth closed on m, b, p.
 - [ ] No purple cast (glow blended in planar RGB).
 - [ ] Shot changes fall on word starts.
-- [ ] Captions (when they exist) are 1 to 3 words, about 68 to 69 percent down, inside the safe box, in sync.
-- [ ] Loudness (when a mix exists) is about -15 LUFS.
+- [ ] Captions are 1 to 3 words, in the one fixed spot, in sync, and cover no eyes.
+- [ ] The lists in `directing.md` and `sound.md` pass.
+- [ ] No shot repeats another shot's job.
 
 ### After the owner responds
 - [ ] Their words are in `corrections-log.md` today, with the rule they become.
@@ -123,19 +124,9 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] The same frame is shown again after the fix.
 
 ## Open / not settled yet
-- **Eye library**: test run. Bare, natural, winged, doll and feather lashes are approved; the redrawn lashes, the lid shapes, the
-  masculine set and the pupils have not been signed off. Existing characters keep their eyes until the owner picks.
-- **Hair motion**: works in one test clip (sprint, stop, gust); not signed off.
-- **Fitted clothes**: direction given, first version built, not signed off.
-- **Cape follow-through settings**: retuned with a back plane and tested in one clip; not signed off.
-- **Field of view**: target 55 to 70, test shots use 38 and 46. Needs an owner decision.
-- **Shot length**: target median about 1.4 s; nothing has been cut to that rhythm yet.
-- **Captions, safe-box check, loudness, music, sound effects**: no code exists.
-- **Voice**: only a synthetic timing test. The final voice and how word times will be obtained are not chosen.
-- **First recap story**: not chosen. No script has been through the approval gate.
-- **Stock background cast and the talking-face test**: made before the flat cel style was approved; not re-rendered in it.
-- **Drawn nose types**: a nose-type sheet was sent by the owner; only the wedge-and-dot and one grown man's nose exist.
-- **Uniform scale on two trial characters**: should be replaced by the height option that keeps the head size.
-- **Muscle definition**: built for future use; the owner said muscles are not the focus.
-- **Whether the Blender kit is published**: undecided.
-- **Licence for this repository**: not chosen.
+- **Eye library**: bare, natural, winged, doll and feather lashes are approved; lid shapes, the masculine set and the pupils are not.
+- **Fitted clothes** and **cape follow-through settings**: in use, never formally signed off.
+- **Sliding arms, liquid creatures, the water acoustic**: in test in the second part's fight.
+- **Supporting cast's hair**: rebuilt to the hero's method after a rejection; waiting for the owner.
+- **Voices of the supporting cast**: described, not recorded.
+- **Whether the Blender kit is published**, and a **licence** for this repository: undecided.

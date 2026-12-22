@@ -1,0 +1,69 @@
+# Directing: from pages to shots
+
+How a scene is planned, criticised and staged. Built on three versions of one hall fight; the third is *in test*. The first two failed for
+the reasons given here.
+
+## The process
+1. **Study the panels.** For each: who faces whom, where the camera is, what the one idea is. Pick the few that carry the scene and invent the links.
+   Do not go panel by panel.
+2. **Say why the last version failed**, if there was one, before writing the next. Never patch an old or rejected clip into a new cut.
+3. **Write the direction** with the strongest model at high effort. Per shot: purpose in one sentence, staging with positions, one camera
+   move, a table of frames, each contact (who, where, frame), what hands over to the next shot, sound.
+4. **Have a second reader attack it**, one who did not write it. Ask for arithmetic: field of view against positions, what hides what, speeds,
+   which beats are too short to read, where a viewer swipes away. Ask for at most twelve changes with exact numbers.
+5. **The owner's word beats both.** A plan that is clever and not what they described is wrong.
+6. **Block before polish.** Render two dozen small frames per shot on one sheet. Fix staging there; it costs a minute.
+7. **Then full size**, drawn layer, sound, frame-by-frame check.
+
+Test each shot with: *what does the viewer say?* One sentence. If it takes two, it is two shots; if none, delete it.
+
+## Action that lands
+- **Every flashy move has a target, a contact and a result.** Without a hit, hang time is floating. With one, it is the best moment of the scene.
+- **A hit and what it does stay in one shot, from one camera.**
+- **Five parts to a big cut**: ready, contact, freeze, part, fall. Proven lengths at 30 fps: coil 24 frames, stroke 3, freeze 7 to 16,
+  parting 10, falling 20, stillness 10. The impact frames fall on the *parting*, not on the swing.
+- **Point the camera along the cut.** Halves that separate toward and away from the lens cannot be seen to separate.
+- **The line comes first, then the force.** A thin line through each target during the freeze tells the eye what is about to happen.
+- **Weight is preparation and recovery.** A crouch before the spring, boards that dip on landing, a body that stays down a moment.
+- Give targets room. Overlapping men read as one shape, and the nearest one hides the rest.
+- After the action, one still beat. Nobody else standing.
+
+Example that came straight from the owner's description: he zips through the group before they have swung, plants, springs, hangs upside down
+over them while one downward slash passes through all of them, everything holds, they part, he drops and lands.
+
+## The split is black and white
+From the impact until the bodies are gone the picture is flat silhouettes: two frames white on black, then black on white. Cut bodies never appear in
+normal colour. Same shot, same camera, so it reads as one event.
+- Swap every material for a flat one at render time. Keep the outline hull in the ground colour, so overlapping figures are separated by a
+  thin line. Hide pillars and props.
+- Open a clear gap between the halves quickly, then let gravity take over.
+- Let fallen shapes sink into ink pools. When colour returns, only the hero, the pools and the hanging drops are left.
+- Use the inverted look rarely: the few heaviest hits of a scene.
+
+## Liquid powers
+A spirit is a material first and an animal second.
+- One merged body with round veils; pattern lines only inside the shape. No loose strands, no points.
+- It swims by kick and glide and never stops moving.
+- It stays behind the action. One liquid shape touches the hero at a time, and nothing crosses the face.
+- A clear white gap round the hero's head keeps the picture from looking jammed.
+- A cut leaves a curved sheet that thins and becomes a few orbs hanging on the same curve. They can fall later and become something.
+- Build: metaballs re-meshed every frame for bodies and drops; soft sheets with rounded, lobed hems for veils; a dragged rope for the veil's path.
+- The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
+
+## Cuts and places
+- Let movement or material carry the cut: water covers the lens and tears open on the next shot; a drop of ink goes to black and runs down
+  off the next one; the hero runs through the lens and his colours slide away on a quiet sky.
+- One drawn wipe per cut, made of the same stuff as the scene.
+- Time jumps are match cuts: same head, size and angle.
+- After violence, cut to something that does not care: birds on a wire.
+
+## Drawn layer
+Export where blade, hands and props sit on screen for each frame, then draw from those points. Draw only what the camera cannot film: a band
+of ink across a hall, a line, a wipe, captions. New drawing every second frame, camera on every frame. No stars, speed lines or glints as decoration.
+
+## Checklist: direction
+- [ ] Each shot has one sentence, one camera move, and hands something over.
+- [ ] Every contact names who, where and which frame, and on that frame nothing hides it.
+- [ ] Key poses are recognisable as black shapes at thumbnail size.
+- [ ] Someone other than the writer attacked it, and it changed.
+- [ ] Nothing in it repeats a trick already used in this part.

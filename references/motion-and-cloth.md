@@ -64,6 +64,16 @@ counter-swing (30 degrees walking, 58 running, elbows 16 or 80), chest leans 4 d
 starts and stops. The body turns to face along the path. An `upper` pose can override arms and head (carrying something while
 walking).
 
+## Arms: treat the block as a forearm (*in test*)
+Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
+track too much." Block characters have no human shoulder. Good block animators let joints travel.
+- Keep where the hand is and how the forearm lies. Take about two thirds of the bend out of the elbow and turn the whole arm that much instead.
+- Slide the arm's top end off the socket so the hand still lands where it was. Limit the slide to about 0.8 stud, so it still reads as attached.
+- A raised or reaching arm leads out of the socket by about a quarter of a stud along its own direction.
+- What the angles cannot reach, the slide can: a sword hand gets up to 0.45 stud of extra reach.
+- Do this in one place, where a pose is applied. Every old pose and every solved hand then gains it for free.
+- Judge the silhouette, not the anatomy: one line of action, limbs clear of the body, a 2 to 4 frame snap, an overshoot, a hold that still moves.
+
 ## Hands without fingers, and props
 - A small iterative solver finds arm angles so the block hand lands on a point in the character's rest space (fist on hip, hand to mouth).
 - A held sword passes **through** the fist: guard tight against the front face of the block hand, pommel coming out behind. Never stuck
