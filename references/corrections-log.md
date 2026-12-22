@@ -100,6 +100,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | Owner | Rule |
 |---|---|
 | "Isn't [he] bald?", with the page attached | The drawn page beats any written description, wikis and notes included. Enlarge the panel and list what is really there (hair, hat shape, layers, light and dark areas) before modelling. |
+| "Put more attention to detail on the ... mark" | Emblems, tattoos and shirt prints are traced from an enlargement as one outline, then checked beside the source: shape, which way it points on the body, size. |
 
 ## Shots
 | Owner | Rule |
