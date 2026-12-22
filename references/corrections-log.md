@@ -111,6 +111,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "Polish the VFX" | Impacts are drawn on twos: white star, thick spikes, thin spikes, falling dots. Fire changes shape from drawing to drawing instead of scaling. |
 | "Better attention to detail please" (on props) | Props get the same care as faces: raised rims, carved lines, wrap folds, compared with enlarged source pictures before showing. |
 | "The voice we have speaks a lot faster than I'd like ... up to 90 seconds if it comes to it" | About three words a second including silences. Write for the voice: short sentences, a mood note and a silence length for every line. |
+| "couldn't we use one of these as a reference to the war rather than the 6 blades in a sundown thing" | Show an event by what happened in it. Objects lined up in front of a sunset are a poster, not a scene. |
+| "a flash to white into the ... panel ... like a bright sunlight that transitions from the fade" | Loud to silent through white: the last blast fills the frame, and the next scene comes out of the same white as sunlight, slower than it went in. |
+| "doesn't look like he's been assassinated, he just looks hostage" | A death must read in one glance: the cut, the fall, stillness, a stain, the killers standing over him. No gore needed. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
