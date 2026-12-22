@@ -110,6 +110,12 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "make the fish less directly like fish so that they carry that liquid energy type feel" | A spirit or power is a material first and an animal second. Flowing strands and blobs that suggest the creature, no clean model of it. |
 | "The sword slash should happen and do the hit stop but the part where they actually split off ... should be the impact frame" | Stroke, hit stop, then the impact frames on the moment things come apart. The impact belongs to the force, not to the swing. |
 | "rush in towards the camera and transition to outside" | Let a movement carry the cut: the body fills the lens and the next place comes out of it. |
+| "you tried to reuse clips that originally didn't follow what I wanted" | A rejected or older clip is never patched into a new cut. Build the shot that was asked for. |
+| "the impact frame should have transitioned from that shot into the bodies splitting in that same shot" | A hit and what it does stay in one shot, from one camera. |
+| "The flip ... was supposed to have cut down more enemies and it feels like he's just floating by" | Every flashy move needs a target, a contact and a result. Hang time is short; the fall is fast. |
+| "isn't just all over the place for the sake of being cool" | Write the direction first and have it criticized: what is the shot for, where is everyone, what changed by the end of it. |
+| "too stringy without that liquid feel"; "static/sharp"; "Some things are too spiky" | Liquid is rounded: bodies, orbs, droplets, smooth sheets. A few strands, no points everywhere. It never stops moving. |
+| "make the hairs follow a similar principle [to the hero's]: a silhouette and fill and strands outlined where needed" | Side characters get the same hair care as the hero: one clean mass, then a few drawn strands. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Recap characters
