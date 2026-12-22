@@ -164,6 +164,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 - In a side-on fight the camera leads the hero, so the next man is in frame before he is cut.
 - Alternate loud and quiet: crowd, spin, silent hang, landing.
 - To leave a place, send the hero through the lens and wipe with strokes in the colours of his power.
+- **A split stays graphic.** Owner: "Leave it in the black and white though for the slash impact, like when the silhouettes split rather than showing them normal and in split". Hold the silhouette look from the impact until the bodies are gone; cut bodies never appear in normal colour. Keep it in the same shot and camera.
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
