@@ -95,6 +95,10 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "Add they took everything from us that day, from me - before saying all of what they took" | Before listing a loss, say what it meant to the narrator. |
 | "It should end off with that's why... Because next recap will start with every day I wake up with fresh hatred" | A recap in a series ends on an open line that the next part answers, not on a closing joke. |
 | "You gotta say in this town or in this world or something still" (on a part 2) | Every part opens on the format's phrase, sequels too. Fold the hook into that first line instead of saving the phrase for later. |
+| "we should kind of introduce Shiba" | A new person gets who they are to the narrator and one habit before they do anything in the plot. |
+| "each recap could handle a chapter, but I do not want to rush it so let's just get what we can" | Time the silent action as well as the words. If the chapter does not fit under the ceiling at an unhurried pace, split it. |
+| "We do want to be accurate, but a bit of flavor and analysis won't hurt" | Facts come from the source; the narrator may still joke, judge and draw conclusions. Mark which lines are ours. |
+| "polished, smooth and well directed"; "2d things into 3d like smears" (on a fight) | Direct a fight as key poses with holds, map each shot to a panel, put drawn smears and ink over the 3D, and spend the most animation on one beat. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Recap characters
