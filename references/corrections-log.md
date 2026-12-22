@@ -117,6 +117,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "try to not have blood in it directly, but you can show the damage or attack happening then his eyes closing" | No blood. The blow, torn cloth, soot, and eyes that close say it. |
 | "The flash appears after the cut occurs"; "the slash is inverted to the damage" | Flash, then stroke, then damage. Draw the stroke from the damage's own position. Front and back of one cut are the same plane. |
 | "it doesn't match the panel reference well, he was facing them not facing away" | With a panel given, first match who faces whom and where each figure stands, then restyle. |
+| On the caption test: "Nice, we just need a better, more human sounding voice" | Manga lettering that pops with the word is approved. A system voice is only a timing guide; never leave it in a final. |
+| "it should not have a comma before too" | Read lines aloud for false pauses; a comma is a pause to a voice model. |
+| "our max time for shorts is 3 mins, so 180 seconds is fine" | 180 seconds is the ceiling, replacing 90. It is room for pauses, not a target length. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
