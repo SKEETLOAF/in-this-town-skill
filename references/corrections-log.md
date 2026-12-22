@@ -99,6 +99,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "each recap could handle a chapter, but I do not want to rush it so let's just get what we can" | Time the silent action as well as the words. If the chapter does not fit under the ceiling at an unhurried pace, split it. |
 | "We do want to be accurate, but a bit of flavor and analysis won't hurt" | Facts come from the source; the narrator may still joke, judge and draw conclusions. Mark which lines are ours. |
 | "polished, smooth and well directed"; "2d things into 3d like smears" (on a fight) | Direct a fight as key poses with holds, map each shot to a panel, put drawn smears and ink over the 3D, and spend the most animation on one beat. |
+| "characters can have their own voice that flows with [the] narration" | Write the script as labelled voices. A character says their own key lines and can finish the narrator's sentence; the narrator sums up only when that is faster or funnier. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Recap characters
