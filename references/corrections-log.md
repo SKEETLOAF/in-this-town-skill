@@ -94,6 +94,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "On the barrier thing, it should be informed a bit earlier so the attack transitions smoother" | Plant what the climax needs while life is still calm, so the turn needs no explaining. |
 | "Add they took everything from us that day, from me - before saying all of what they took" | Before listing a loss, say what it meant to the narrator. |
 | "It should end off with that's why... Because next recap will start with every day I wake up with fresh hatred" | A recap in a series ends on an open line that the next part answers, not on a closing joke. |
+| "You gotta say in this town or in this world or something still" (on a part 2) | Every part opens on the format's phrase, sequels too. Fold the hook into that first line instead of saving the phrase for later. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Recap characters
