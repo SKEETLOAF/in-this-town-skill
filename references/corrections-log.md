@@ -122,6 +122,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "our max time for shorts is 3 mins, so 180 seconds is fine" | 180 seconds is the ceiling, replacing 90. It is room for pauses, not a target length. |
 | "Kunishige had the sword backwards I think" | In a raise behind the shoulder, one fixed edge direction flips the blade. Give the edge its own direction in every key pose: forward and up when raised, leading the motion on the way down. Check the wind-up at high zoom, not only the strike. |
 | "I want the end scene of today Chihiro to come in quicker so that his new voice comes in as he speaks" | When a new voice speaks, its owner is on screen from the first word and mouths the line. |
+| "He should bring it from the other shoulder, the choreography needs a touch of polish" | Raise at the shoulder nearest the camera so the face and both hands read. Guard, lift, held beat, passing step, one stroke, settle, stillness, and only then the cut thing falls. The finished blade rests clear of what it cut. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
