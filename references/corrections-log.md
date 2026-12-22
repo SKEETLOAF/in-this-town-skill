@@ -106,6 +106,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "only use a name when someone different than the protagonist is speaking" | In a script, lines with no name are the narrator's. |
 | "We don't need to have blood everywhere, but we can have it"; "white screen with black silhouettes being cut" | Replaces the earlier no-blood rule: sparing blood is fine. The hardest cut plays as black shapes on white, quickly. Still no gore. |
 | "reference the panels where possible without needing to try and go panel by panel" | Pick the few panels that carry the scene, match those, and invent the links between them. |
+| A villain "has a long braid", after a bald version was built from one page | One page can hide a feature. Check a character in every chapter they appear in before building the head. |
 | "The crafting process is a few months" | The owner's facts win over my reading of the source. |
 
 ## Recap characters
@@ -136,6 +137,14 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "I want the end scene of today Chihiro to come in quicker so that his new voice comes in as he speaks" | When a new voice speaks, its owner is on screen from the first word and mouths the line. |
 | "He should bring it from the other shoulder, the choreography needs a touch of polish" | Raise at the shoulder nearest the camera so the face and both hands read. Guard, lift, held beat, passing step, one stroke, settle, stillness, and only then the cut thing falls. The finished blade rests clear of what it cut. |
 | "The captions can stay as long as they are at the centered and uniform position, you don't want people having their eyes moving around" | One fixed, centred caption spot for the whole film. If a caption covers eyes or a prop, reframe the shot, never move the words. |
+
+## Drawn effects over 3D: what worked
+- Render the 3D shot, export where the blade, hands and props sit on screen for every frame, then draw on top from those points.
+- Draw effects as shapes: circles that melt into liquid, a brush made of many bristles, fins with rays. New drawing every second frame, camera on every frame.
+- Black ink over dark clothes needs a thin light edge.
+- For the hardest cut, drop the set completely: white screen, black cut-outs, one line, two inverted frames, a held breath, then the halves part with a clear white gap.
+- Line the cut up with the blade by measuring the blade on screen.
+- Keep splashes smaller than the thing they come from, or they hide it.
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
