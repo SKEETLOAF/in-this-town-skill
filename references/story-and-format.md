@@ -31,6 +31,13 @@ D&D campaign and media they have read. Both must be true to the source.
 5. The turn. What it meant to the narrator, then what it cost.
 6. An open line that the next part answers. Not a closing joke.
 
+**The first five seconds** are planned on their own, words and picture together, before the rest:
+- Something moves on the first frame, and a face or eye fills the screen.
+- The first line is a statement only this person could make. The second one twists it.
+- By second five there is a question the viewer has and nobody has answered.
+- State a time jump right after the hook, plainly, counted from the event the viewer knows.
+A detail that does not feed the hook or its scene's main idea is cut, however good the joke.
+
 **Who speaks**
 - The narrator is that part's lead and carries it to the last line. The ending is never handed to a stretch of dialogue.
 - **Other people are reported.** "He asked if I could live with that. I said I didn't know." The narrator passes on what was said and adds what
@@ -110,6 +117,7 @@ list says which scene frame each film frame shows.
 ## Checklist: story stage
 - [ ] The town's rule is in the first two lines, and the refrain returns with something new.
 - [ ] Every event is in the source; every invented opinion is marked.
+- [ ] The first five seconds have their own plan: movement, a face, an open question.
 - [ ] The narrator has the last line, and it is open.
 - [ ] The freshness list above was run, and something was cut because of it.
 - [ ] The estimated length includes the silent action and is under 180 s.
