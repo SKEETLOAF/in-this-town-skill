@@ -149,6 +149,16 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 - Line the cut up with the blade by measuring the blade on screen.
 - Keep splashes smaller than the thing they come from, or they hide it.
 
+## Fights as one run: what worked
+- Keep an edit list that says which scene frame each film frame shows. A hit stop is the same number repeated, with the drawn layer and the shake still moving.
+- Order of a big cut: coil, three-frame stroke, freeze, two or three frames of intact silhouettes, then the inverted impact frames on the split.
+- During the freeze, wash everyone but the hero toward white. Black ink on dark suits cannot be read.
+- Give a liquid creature its own path and let every strand trail along it. A path that starts or ends on the blade makes it pour out of the steel or into it.
+- Root strands on the moving blade and draw them where it was a few frames ago. The swing then makes its own smear.
+- In a side-on fight the camera leads the hero, so the next man is in frame before he is cut.
+- Alternate loud and quiet: crowd, spin, silent hang, landing.
+- To leave a place, send the hero through the lens and wipe with strokes in the colours of his power.
+
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
 1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.
