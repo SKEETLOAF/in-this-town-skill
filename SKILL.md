@@ -10,7 +10,7 @@ look, built and animated entirely by Python in Blender. This skill records the a
 correction the owner gave, so the next session starts where the last one stopped.
 
 Status, stated plainly: the look is approved, and one full part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second
-part is in script, with its main fight in its third version. Nothing has been published from this repository. Parts marked *in test* or
+part has its main fight approved and its script in revision. Nothing has been published from this repository. Parts marked *in test* or
 *in progress* are not approved.
 
 This is the Blender sibling of the Roblox Studio format described by the third-party skill at
@@ -47,9 +47,9 @@ says which file helps at which stage. Where a companion disagrees with this file
 | Hair motion (only in fast movement or wind) | in use in the finished part |
 | Captions (fixed, centred, popping with the word) | approved |
 | Script shape, narrator, refrain, voices | from the owner's notes on two scripts, `references/story-and-format.md` |
-| Directing a scene, splits in black and white, liquid powers | owner's rules, third version in test, `references/directing.md` |
-| Arms that slide off the shoulder | asked for by the owner, in test, `references/motion-and-cloth.md` |
-| Sword sounds | approved; sounds for powers and places in test, `references/sound.md` |
+| Directing a scene, splits in black and white, liquid powers, the draw | approved for now on the fourth version of one fight ("always room for polish"), `references/directing.md` |
+| Arms that slide off the shoulder, flowing motion, planted feet | in the approved fight, `references/motion-and-cloth.md` |
+| Sword sounds | approved; sounds for powers and places in the approved fight, `references/sound.md` |
 
 ## Workflow
 

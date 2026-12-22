@@ -98,7 +98,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "each recap could handle a chapter, but I do not want to rush it so let's just get what we can" | Time the silent action as well as the words. If the chapter does not fit under the ceiling at an unhurried pace, split it. |
 | "We do want to be accurate, but a bit of flavor and analysis won't hurt" | Facts come from the source; the narrator may still joke, judge and draw conclusions. Mark which lines are ours. |
 | "polished, smooth and well directed"; "2d things into 3d like smears" (on a fight) | Direct a fight as key poses with holds, map each shot to a panel, put drawn smears and ink over the 3D, and spend the most animation on one beat. |
-| "characters can have their own voice that flows with [the] narration" | Write the script as labelled voices. A character says their own key lines and can finish the narrator's sentence; the narrator sums up only when that is faster or funnier. |
+| "characters can have their own voice that flows with [the] narration" | Write the script as labelled voices. A character says their own key lines and can finish the narrator's sentence; the narrator sums up only when that is faster or funnier. *(Narrowed 2026-12-22: one or two such lines per part.)* |
 | "I still need the in this town style narration" | The phrase is the style, not only the first line. State the place as rules in a flat voice and bring the phrase back as a refrain. Asides to the viewer and in-story lines sit between them. |
 | First "explain ... the ability while it's in use", then "we don't have to explain and we just elaborate when it's elaborated on" | Show a power now; explain it in the part where the source explains it. |
 | "at the end you made it like a scene rather than keeping narration" | The narrator carries the story to the last line. Other voices drop in; they never take over the ending. |
@@ -163,6 +163,13 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The flat bodies when the black and white happens kinda looks funny" | No pancakes. Halves turn to liquid when they land. `directing.md` |
 | "losses smoothness and gets choppy rather than having burst or elasticity" | One curve through all poses, springs, planted feet, stretch. `motion-and-cloth.md`, "Flow" |
 | "Where did the lower halves go on the bisection thing" | A bug had hidden them for two versions. After every render, name each thing that should be on screen and point at it. `rendering-and-checks.md` |
+
+## Fight passed, script sent back (2026-12-22)
+| Owner | Rule |
+|---|---|
+| "This passes enough, there's always room for polish but I think this can do enough for now" | Fourth version of the fight is the reference for action. Move on; polish later. |
+| "more like the submitted version in the first video, I think you have the others talking too much rather than using the in this town narration and actually trying to recap the story with our style" | One narrator, other people reported, one or two borrowed voices. Narrows the earlier rule about labelled voices. `story-and-format.md`, "Who speaks" |
+| "maybe even subtle nudges to analysis or possible things to be noticed in narrative" | A few passing remarks that reward attention. `story-and-format.md`, "Nudges" |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

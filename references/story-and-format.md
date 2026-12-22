@@ -1,6 +1,6 @@
 # Story, script and format
 
-One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second is in script. What follows is what those two taught.
+One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second has its main fight finished and approved, and its script in revision. What follows is what those two taught.
 Lines marked *in test* have not been judged by the owner yet.
 
 ## What a recap is here
@@ -33,16 +33,29 @@ D&D campaign and media they have read. Both must be true to the source.
 
 **Who speaks**
 - The narrator is that part's lead and carries it to the last line. The ending is never handed to a stretch of dialogue.
-- Other characters have their own voices. They say their own key lines and can finish the narrator's sentence. The narrator sums up only
-  when that is faster or funnier.
+- **Other people are reported.** "He asked if I could live with that. I said I didn't know." The narrator passes on what was said and adds what
+  he thinks of it. That is what makes it a recap and not a scene with subtitles.
+- A second voice drops in once or twice in a part, one line each, where hearing it is worth more than being told. The approved first part had one
+  voice; a second script with four voices and 52 lines was sent back.
+- The narrator speaks inside the scene only for lines that are events themselves: calling a sword's name, a dry word on entering.
 - In the script file, lines with no name are the narrator's. Name only the others.
 - A new person gets who they are to the narrator and one habit before they do anything in the plot.
 - When a voice is new, its owner is on screen from the first word.
+
+**Nudges: let the viewer catch something**
+Two to five small remarks per part that reward attention. The narrator says them in passing and moves on; nobody explains.
+- *A detail*: "You've seen that hat before."
+- *A reading of a person*: "He jokes around a lot. So when he stops, you notice."
+- *A contradiction he admits*: he repeats his father's rule about swords, then, "And yeah, I know what I was holding."
+- *A callback that has turned*: "guess who feeds them" as a joke in one part, "guess who feeds them now" after a fight in the next.
+- *A look*: "They're monsters," says the boss. "He was looking right at me when he said it."
+Rules: true to the source, one sentence, opinion marked as ours in the source list, and never a theory the story has not earned.
 
 **Line by line**
 - One sentence per line; something to look at for each. If nothing can be seen, rewrite it.
 - The narrator comments, not describes. The picture already shows the shirt; the line is what they think of the shirt.
 - A joke lands harder as a pair: say it once, then turn it.
+- Check every "it", "he" and "they" against the line before. Moving a sentence often breaks one.
 - Read aloud. A comma is a pause to a voice; numbers are words.
 
 **Length.** 180 seconds is the ceiling, not a target. About three words a second with silences. Time the silent action too. If it does not

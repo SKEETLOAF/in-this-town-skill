@@ -14,7 +14,7 @@ The owner's own library comes first. Every effect is tied to a shot and a frame 
 - **Repeats vary**: several takes, small changes of pitch, level and side.
 - **A click, a drop, a name.** The quietest moment can be the most important one.
 
-## A power needs its own acoustic (*in test*)
+## A power needs its own acoustic
 The owner approved the sword sounds and called the power's and the environment's sounds "eh". What was wrong: page flips, bells, shimmers and splashes. They
 were decoration and had no weight. What replaced them, for a water power:
 - **Mass, not splash**: recorded waves slowed to about 0.4 speed and cut above 500 Hz become a large body of water being pushed. One per kick of the tail.

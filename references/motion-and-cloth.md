@@ -64,7 +64,7 @@ counter-swing (30 degrees walking, 58 running, elbows 16 or 80), chest leans 4 d
 starts and stops. The body turns to face along the path. An `upper` pose can override arms and head (carrying something while
 walking).
 
-## Flow: why code animation looks choppy, and the cure (*in test*)
+## Flow: why code animation looks choppy, and the cure
 Owner, on a fight whose staging they liked: "The way things move around losses smoothness and gets choppy rather than having burst or elasticity".
 Measured on screen, pixels per frame, four causes showed up. Look for them first:
 1. **Easing between every pair of keys.** Each key becomes a full stop. Run one monotone cubic (PCHIP) through all keys instead: it hits every
@@ -86,7 +86,7 @@ Then add life, in this order:
 
 Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
 
-## Arms: treat the block as a forearm (*in test*)
+## Arms: treat the block as a forearm
 Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
 track too much." Block characters have no human shoulder. Good block animators let joints travel.
 - Keep where the hand is and how the forearm lies. Take about two thirds of the bend out of the elbow and turn the whole arm that much instead.

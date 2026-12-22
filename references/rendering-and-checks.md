@@ -128,7 +128,7 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 ## Open / not settled yet
 - **Eye library**: bare, natural, winged, doll and feather lashes are approved; lid shapes, the masculine set and the pupils are not.
 - **Fitted clothes** and **cape follow-through settings**: in use, never formally signed off.
-- **Sliding arms, liquid creatures, the water acoustic**: in test in the second part's fight.
+- **Sliding arms, liquid creatures, the water acoustic**: in the approved fight, not yet used elsewhere.
 - **Supporting cast's hair**: rebuilt to the hero's method after a rejection; waiting for the owner.
 - **Voices of the supporting cast**: described, not recorded.
 - **Whether the Blender kit is published**, and a **licence** for this repository: undecided.

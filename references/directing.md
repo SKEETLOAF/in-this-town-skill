@@ -1,7 +1,7 @@
 # Directing: from pages to shots
 
-How a scene is planned, criticised and staged. Built on three versions of one hall fight; the third is *in test*. The first two failed for
-the reasons given here.
+How a scene is planned, criticised and staged. Built on four versions of one hall fight. The owner passed the fourth: "there's always room for
+polish but I think this can do enough for now". The earlier ones failed for the reasons given here.
 
 ## The process
 1. **Study the panels.** For each: who faces whom, where the camera is, what the one idea is. Pick the few that carry the scene and invent the links.
@@ -44,7 +44,7 @@ normal colour. Same shot, same camera, so it reads as one event.
 - Use the inverted look rarely: the few heaviest hits of a scene.
 
 ## A name and a draw
-A power's first call is a sequence, not a pose. The page cuts it like film, and so should we (*in test*):
+A power's first call is a sequence, not a pose. The page cuts it like film, and so should we:
 1. **The hilt at the lens.** Low camera, wide lens, face behind it, eyes shut. The hand lands on the grip; the eyes open on that hit.
 2. **A strip.** Black above and below, only collar and mouth. The name. Drops of water cross the black.
 3. **The steel, close.** The seal breaks with a click, the blade creeps, the material of the power wells up off it. A held breath. Then it goes in
