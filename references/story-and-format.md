@@ -32,9 +32,11 @@ D&D campaign and media they have read. Both must be true to the source.
 6. An open line that the next part answers. Not a closing joke.
 
 **The first five seconds** are planned on their own, words and picture together, before the rest:
-- Something moves on the first frame, and a face or eye fills the screen.
+- **The very first frame already shows the thing going wrong**, clear and moving. No white, no black, no calm moment before it. A fade that joins the
+  loop belongs to the end of the film. A face or eye fills the screen within 1.5 s.
 - The first line is a statement only this person could make. The second one twists it.
 - By second five there is a question the viewer has and nobody has answered.
+- *In test:* a first line that puts the viewer inside ("you"), instead of one that starts with a stranger's name or facts.
 - State a time jump right after the hook, plainly, counted from the event the viewer knows.
 - A provoking question works, best when it is a line the character really says in the source: fans recognise it, newcomers are challenged, and it
   pays off when the scene arrives.
@@ -130,7 +132,9 @@ list says which scene frame each film frame shows.
 ## Checklist: story stage
 - [ ] The town's rule is in the first two lines, and the refrain returns with something new.
 - [ ] Every event is in the source; every invented opinion is marked.
-- [ ] The first five seconds have their own plan: movement, a face, an open question.
+- [ ] The first five seconds have their own plan: movement, a face, an open question. Frame 1, looked at alone, shows trouble.
+- [ ] Every sentence brings something new to see that happens on screen; no shot only explains.
+- [ ] The last line is part of the story, never a question to collect comments.
 - [ ] The narrator has the last line, and it is open.
 - [ ] The freshness list above was run, and something was cut because of it.
 - [ ] The estimated length includes the silent action and is under 180 s.

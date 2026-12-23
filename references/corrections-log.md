@@ -186,6 +186,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "the slash VFX when it's still in perspective should follow the blade, even if it goes off screen" | Marks are swept from the real blade. `directing.md` |
 | "agents to animate each scene ... I only want this to be done when I am ready to, you may ask" | Stills, then ask, then one agent per scene. `rendering-and-checks.md` |
 | A door that "sounds like a fart" (kept on purpose) | No creak pitched far down. `sound.md` |
+| Notes from a video on why shorts stall (open on the problem, first line about the viewer, keep it moving, one lane); "I feel we have 4 already, since we are recap focused" | One lane is settled: recaps. First frame, new picture per sentence, no closing question. The numbers come from one maker's small sample, so they are leads, not laws. `story-and-format.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
