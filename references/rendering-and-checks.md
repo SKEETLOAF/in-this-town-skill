@@ -29,8 +29,12 @@ Never use the owner's open Blender session. All work runs in background processe
    jobs that all try to build the same character waste the gain.
 3. **Split frames across processes.** Three processes for a clip, four for sheets. Each builds the same scene and renders its own
    frame range.
+   **Several scenes at once.** When the stills are approved, one planner writes a shot list (frames, line, movement, still) and one brief; one agent
+   animates each scene in its own file; the planner reviews, polishes and joins. Start this only on the owner's yes, asked for each job. All
+   agents together stay under the machine's limit of render processes.
 4. **Stills at half size.** A 50 percent still answers framing and pose questions.
 5. **Frame step for motion checks.** Render every 12th frame first; render everything only when that looks right.
+   Flat things lying on each other (print on paper) need a clear height difference, or they flicker once the camera moves; look at them in single frames.
 6. **Filter the log.** Pipe Blender's output through a filter that keeps errors and your own marker lines.
 7. **Give every process a timeout** (about 100 s for a still, longer for clips), so a hung build cannot block the batch.
 8. **Preview outside Blender** whenever the maths can run in numpy (eye cards, muscle maps, shirt prints).

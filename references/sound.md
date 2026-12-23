@@ -11,6 +11,7 @@ The owner's own library comes first. Every effect is tied to a shot and a frame 
 ## What worked
 - **Silence is part of a hit.** Cut everything to almost nothing during the freeze; bring the boom on the parting.
 - **Bodies fall one by one**, each a little quieter. Never one thud.
+- **Doors slide and knock at their natural pitch.** A creak pitched far down sounds like a body noise.
 - **Repeats vary**: several takes, small changes of pitch, level and side.
 - **A click, a drop, a name.** The quietest moment can be the most important one.
 

@@ -10,8 +10,8 @@ D&D campaign and media they have read. Both must be true to the source.
 
 **The style is the voice, not the first line.** "In this town" states the place as rules, flatly:
 - It is in the first or second line of every part. A sequel may open by finishing the last part's open line, and then state the town's rule.
-- It comes back as a refrain where the world shows its teeth ("In this town, nobody prints flyers anymore."). Two to four times in three
-  minutes; each one says something new about the place. A refrain that only repeats the premise is filler.
+- It comes back rarely: about once near the start and once near the end of three minutes, each time with a new rule. Never twice in the same scene.
+  When a second rule would follow the first, show it and say nothing: "Some people printed flyers about it.", then a shoe comes down on one.
 - Between the rules sit asides to the viewer and lines said inside the story.
 
 ## Getting the story right

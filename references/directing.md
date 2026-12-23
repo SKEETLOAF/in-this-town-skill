@@ -52,12 +52,14 @@ A power's first call is a sequence, not a pose. The page cuts it like film, and 
 4. **The full figure**, arriving with an overshoot.
 One medium shot that tries to hold all four has no size, no secret and no release.
 
-## A killing blow as an ending (*in test*)
+## A killing blow as an ending
 1. Close on the face, nearly black, only the eyes lit. The line begins.
 2. The camera falls back and down in one long move and becomes the victim's eyes: his own lapels at the bottom of the frame.
 3. The blade goes up slowly, then he coils and carries it out to the side while the line ends. Sound drops away for a few frames.
-4. Four frames of strike: one wide flat sweep at neck height, across the victim's eyes. **A finishing cut is an arc, not a stab.** Draw it as a single
-   crescent, thin at both ends and fattest where it is nearest. The same crescent stays for three frames on black.
+4. Four frames of strike: one wide flat sweep at neck height, across the victim's eyes. **A finishing cut is an arc, not a stab.**
+   The mark is swept from the real blade: take points along the steel on every frame, join them in the space in front of the lens, and only then
+   project. It starts at the guard, leaves the frame where the blade does, and the same path stays for three thinning frames on black. A crescent
+   drawn by hand on top never matches the hand that swings.
 5. White on black, from the side, almost stopped. The arc still hangs in the air, the head leaves along it, he holds the long follow-through, and the
    spray opens like a fan. Shapes only: no colour, no wound. The drops hit the lens and run together until the frame is white. Keep the camera's orbit
    short, or the body in front hides him.
@@ -65,7 +67,9 @@ One medium shot that tries to hold all four has no size, no secret and no releas
 
 ## Memories
 Give each about a second and a half, at normal speed, and let the narration run over them. Pass from one to the next like ripples in water. Enter and
-leave through something that matches: white light that turns out to be fire, closed eyes that open older, a pupil. A memory can also return inside the
+leave through something that matches: white light that turns out to be fire, a pupil, a mark on the skin.
+**From a face to the same face older:** do not dissolve two whole faces, it gives two heads at once. Go in on the one thing both share (here the cut on
+the cheek) until it nearly fills the frame, dissolve there with that thing in the same spot at the same size, then pull back from the older face. A memory can also return inside the
 present: the burning house fills the mirror behind him while his own face stays in front of it. Three-frame flashes only announce that there are memories.
 
 ## From a person to a place

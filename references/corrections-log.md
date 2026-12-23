@@ -181,6 +181,11 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "the killing slash should be like a sweeping arc to try and decapitate the guy, rather than a stab" | The finishing cut is a wide arc with a coil and a long follow-through. `directing.md` |
 | "38 months since that day ... rather than the day they took my dad from me"; the scar "to constantly remind him of that day" | Hint at the loss first, name it later; the scar is the bridge. `story-and-format.md` |
 | "pan out to the town or have the camera move from the train to the streets as it goes to in this town" | One camera move from the person to the place. `directing.md` |
+| "I don't like the in this town happening twice" (two lines apart) | The phrase returns rarely, never in the same scene. `story-and-format.md` |
+| "That transition into it left me with this scar is a bit rough" | Older-face dissolves happen inside the shared mark. `directing.md` |
+| "the slash VFX when it's still in perspective should follow the blade, even if it goes off screen" | Marks are swept from the real blade. `directing.md` |
+| "agents to animate each scene ... I only want this to be done when I am ready to, you may ask" | Stills, then ask, then one agent per scene. `rendering-and-checks.md` |
+| A door that "sounds like a fart" (kept on purpose) | No creak pitched far down. `sound.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
