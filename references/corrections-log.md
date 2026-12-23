@@ -192,6 +192,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "ensure that things flow without stale moments or dry exposition" | Explaining lines ride on action. `story-and-format.md` |
 | A line of the owner's was called unconfirmed; the source page had it word for word | Check the owner's own copy of the source before doubting them. Web summaries are second best. |
 | "The slashes should cut the people, maybe make a black splurt x wound type deal at the area they get cut" | A gash that stays plus black streaks on the hit frame. `directing.md` |
+| "cool for the fight but it moves too awkward for swordplay"; "the arm kinda just flails" | Hips and chest drive the cut; fewer, bigger cuts; one stride each. `motion-and-cloth.md`, Swordplay |
+| "I don't think we need the mirror to change because so many transitions happen during that sequence that it kinda becomes overwhelming" | Count transitions in a row; after two devices use plain cuts. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

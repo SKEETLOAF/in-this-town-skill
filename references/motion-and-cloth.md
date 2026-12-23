@@ -86,6 +86,20 @@ Then add life, in this order:
 
 Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
 
+## Swordplay: the body cuts, the arm holds on
+Owner, on a chain of cuts: "it moves too awkward for swordplay", "the arm kinda just flails". The arm had been keyed as an angle round the shoulder, in one flat
+plane, while the legs ran their own cycle. What fixed it:
+- **Write the fist and the blade in the frame of the turned chest**, not in the world. Then hips and chest carry the sword and the arm only opens and folds.
+- **Turn about 90 degrees per cut**, hips and chest together: sword side back before it, sword side through after it. Free arm goes the other way.
+- **Order**: foot, hips, chest, fist, tip. Before contact the blade trails behind the fist; it passes the fist at contact and runs on after it.
+- **Cut on a slant**, near side low to far side high or the reverse. A circle in one plane is a windmill.
+- **Time**: real continuous cutting is about .3 s of load, .2 of cut, .2 of hold. At 30 fps: 6 frames loaded, 4 of cut, 3 to 8 held. The held frames are what the eye reads.
+- **One long stride per cut**: push off, pass, land in a lunge, stay in it. No running cycle under a cut.
+- **The edge faces the way the blade travels.** Compute it from the tip's path, read backwards in time, so the wrist has turned before the cut starts.
+- **In the air**: tucked he spins fast, opened he hangs. The blade is cocked over the shoulder before it comes down.
+- **A held finish keeps the blade in profile.** Pointed at the lens it disappears.
+- **Block it bare first**: one body, one sword, flat shading, every frame. Under a minute, and all of the above shows. Men, ink and light come after it moves right.
+
 ## Arms: treat the block as a forearm
 Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
 track too much." Block characters have no human shoulder. Good block animators let joints travel.

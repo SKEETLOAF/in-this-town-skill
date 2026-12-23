@@ -25,10 +25,11 @@ Test each shot with: *what does the viewer say?* One sentence. If it takes two, 
 - **Point the camera along the cut.** Halves that separate toward and away from the lens cannot be seen to separate.
 - **The line comes first, then the force.** A thin line through each target during the freeze tells the eye what is about to happen.
 - **Weight is preparation and recovery.** A crouch before the spring, boards that dip on landing, a body that stays down a moment.
-- **Every move starts from the end of the one before.** Write a fight as one line of swings: down, up, down, and the last follow-through is the
+- **Every move starts from the end of the one before.** Write a fight as one line of swings, a figure of eight: up, down, up. Where one cut ends is already the
   wind-up for the next. A flip is never a jump of its own: it is a rising cut that landed on somebody and kept going.
-- **Nobody walks between two cuts.** He explodes off the last pose and the travel has hits inside it. Proven at 30 fps: load 3 frames, gone in
-  8; about 2 units a frame past a tracking camera; one cut every 6 frames; two men per cut, one near and one far; 5 frames of wind-up; rise.
+- **Nobody walks between two cuts.** He explodes off the last pose and the travel has hits inside it. He surges and cuts, surges and cuts: about 3 units
+  a frame between cuts, half that while the blade is in somebody. One cut every 8 frames at 30 fps, three men to a cut (near, middle, far). A cut every 6 frames
+  from a man running at a constant speed looks like flailing. How the body does it: `motion-and-cloth.md`, Swordplay.
 - **Thrown men leave the way he came.** Give them little forward speed, or they ride along with the camera and hide him. Never toward the lens
   during a wind-up. Marks made at speed are thin and gone in 3 frames.
 - Give targets room. Overlapping men read as one shape, and the nearest one hides the rest.
@@ -83,7 +84,8 @@ Give each about a second and a half, at normal speed, and let the narration run 
 leave through something that matches: white light that turns out to be fire, a pupil, a mark on the skin.
 **From a face to the same face older:** do not dissolve two whole faces, it gives two heads at once. Go in on the one thing both share (here the cut on
 the cheek) until it nearly fills the frame, dissolve there with that thing in the same spot at the same size, then pull back from the older face. A memory can also return inside the
-present: the burning house fills the mirror behind him while his own face stays in front of it. Three-frame flashes only announce that there are memories.
+present: one change, once. **Count the transitions in a row.** Memories, then a face growing older, is already a lot;
+after that the mirror is only a mirror and the next scene is a plain cut, best on the same pose. Three-frame flashes only announce that there are memories.
 
 ## From a person to a place
 Do not cut from a face to a town. Start on the face, slip to the other side of the glass while the framing stays the same, pull straight back until the
