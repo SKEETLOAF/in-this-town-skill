@@ -179,6 +179,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "We need to transition from every morning to the in this town"; "the memories flash so quickly that there's no time to be mesmerized" | Bridge ideas; give memories time. `story-and-format.md`, `directing.md` |
 | "finish off the guy on the ground ... make use of an inverted ... white on black shot ... from the perspective of the guy on the floor so that the slash to kill him cuts to the transition to a white or black screen" | The killing blow as an ending. `directing.md` |
 | "the killing slash should be like a sweeping arc to try and decapitate the guy, rather than a stab" | The finishing cut is a wide arc with a coil and a long follow-through. `directing.md` |
+| "38 months since that day ... rather than the day they took my dad from me"; the scar "to constantly remind him of that day" | Hint at the loss first, name it later; the scar is the bridge. `story-and-format.md` |
+| "pan out to the town or have the camera move from the train to the streets as it goes to in this town" | One camera move from the person to the place. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

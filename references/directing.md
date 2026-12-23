@@ -64,8 +64,14 @@ One medium shot that tries to hold all four has no size, no secret and no releas
 6. The white is the next scene's light.
 
 ## Memories
-Give each about a second and a half, at normal speed, and let the narration run over them. Enter through something (a pupil), pass from one to the
-next like ripples in water, leave through a matched face. Three-frame flashes only announce that there are memories.
+Give each about a second and a half, at normal speed, and let the narration run over them. Pass from one to the next like ripples in water. Enter and
+leave through something that matches: white light that turns out to be fire, closed eyes that open older, a pupil. A memory can also return inside the
+present: the burning house fills the mirror behind him while his own face stays in front of it. Three-frame flashes only announce that there are memories.
+
+## From a person to a place
+Do not cut from a face to a town. Start on the face, slip to the other side of the glass while the framing stays the same, pull straight back until the
+train is small on its bridge, and sink into the street as "In this town" is said. The people the line is about walk in from below. Let an object from the
+next line (a flyer) fly into the lens and fall away in the next shot.
 
 ## Liquid powers
 A spirit is a material first and an animal second.

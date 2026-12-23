@@ -93,8 +93,10 @@ panel's composition, an object (a fish on a stick, a hilt over a shoulder, a cer
 turned a bridge into a gate once.
 
 ## Cohesion
-- Every jump between ideas gets a bridge in words **and** picture. "Every morning..." to "In this town..." needed "This morning, I finally had a
-  lead", while his face in the mirror became his face in a train window with the town behind it.
+- Every jump between ideas gets a bridge in words **and** picture. A chain that works: "thirty-eight months since that day" over the memory, "it left me
+  this scar" as the young face becomes the older one, the mirror, "so every morning", he turns away, a train window, "this morning, I finally had a
+  lead", and the camera leaves the train and comes down into the street on "In this town".
+- Open on what was lost, but do not name it. "That day" and "I lost everything" make a new viewer ask and a reader remember. Name it a few lines later.
 - Each cut hands over something: a direction of movement, a shape, a colour, a sound or a question.
 - One map per place. Decide where the door, the hero and the others are, and keep the camera on one side of that line.
 - The way a place sounds changes when the story does. A room can go under water when a power opens, and come back dry when we leave.
