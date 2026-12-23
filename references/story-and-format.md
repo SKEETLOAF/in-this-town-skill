@@ -20,6 +20,8 @@ D&D campaign and media they have read. Both must be true to the source.
 3. **Mark gaps** as questions to the owner. Never fill them by guessing.
 4. **Every script line points to the list.** A joke, an opinion or a conclusion may be ours; mark it as ours. Events may not.
 5. **Explain a power where the source explains it.** Until then, show it working and let the viewer wonder.
+   An explaining line (who the father was, what the swords are) plays over a movement that began in the shot before: the falling sword
+   becomes the falling hammer. When the script changes, check the finished shots against it again.
 6. **Story only.** No rules, dice, levels or stats.
 
 ## The script

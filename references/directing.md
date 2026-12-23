@@ -25,11 +25,17 @@ Test each shot with: *what does the viewer say?* One sentence. If it takes two, 
 - **Point the camera along the cut.** Halves that separate toward and away from the lens cannot be seen to separate.
 - **The line comes first, then the force.** A thin line through each target during the freeze tells the eye what is about to happen.
 - **Weight is preparation and recovery.** A crouch before the spring, boards that dip on landing, a body that stays down a moment.
+- **Every move starts from the end of the one before.** Write a fight as one line of swings: down, up, down, and the last follow-through is the
+  wind-up for the next. A flip is never a jump of its own: it is a rising cut that landed on somebody and kept going.
+- **Nobody walks between two cuts.** He explodes off the last pose and the travel has hits inside it. Proven at 30 fps: load 3 frames, gone in
+  8; about 2 units a frame past a tracking camera; one cut every 6 frames; two men per cut, one near and one far; 5 frames of wind-up; rise.
+- **Thrown men leave the way he came.** Give them little forward speed, or they ride along with the camera and hide him. Never toward the lens
+  during a wind-up. Marks made at speed are thin and gone in 3 frames.
 - Give targets room. Overlapping men read as one shape, and the nearest one hides the rest.
 - After the action, one still beat. Nobody else standing.
 
-Example that came straight from the owner's description: he zips through the group before they have swung, plants, springs, hangs upside down
-over them while one downward slash passes through all of them, everything holds, they part, he drops and lands.
+Example that came straight from the owner's description: he bursts through the crowd cutting, slides in low, cuts one man open from below,
+and that swing carries him up and over. He hangs upside down while one downward slash passes through all of them, everything holds, they part, he drops and lands.
 
 ## The split is black and white
 From the impact until the bodies are gone the picture is flat silhouettes: two frames white on black, then black on white. Cut bodies never appear in

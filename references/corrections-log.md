@@ -187,6 +187,10 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "agents to animate each scene ... I only want this to be done when I am ready to, you may ask" | Stills, then ask, then one agent per scene. `rendering-and-checks.md` |
 | A door that "sounds like a fart" (kept on purpose) | No creak pitched far down. `sound.md` |
 | Notes from a video on why shorts stall (open on the problem, first line about the viewer, keep it moving, one lane); "I feel we have 4 already, since we are recap focused" | One lane is settled: recaps. First frame, new picture per sentence, no closing question. The numbers come from one maker's small sample, so they are leads, not laws. `story-and-format.md` |
+| "when he did the flip, he actually flowed into it from an upward slash against one of the dudes" | The page before the flip shows him deep in the crowd, cutting. Moves chain. `directing.md` |
+| "fix the part where he walks up to the people rather than bursting off at high speeds and mowing people down into the flip" | No walking between cuts. `directing.md` |
+| "ensure that things flow without stale moments or dry exposition" | Explaining lines ride on action. `story-and-format.md` |
+| A line of the owner's was called unconfirmed; the source page had it word for word | Check the owner's own copy of the source before doubting them. Web summaries are second best. |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
