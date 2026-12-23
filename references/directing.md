@@ -37,6 +37,13 @@ Test each shot with: *what does the viewer say?* One sentence. If it takes two, 
 Example that came straight from the owner's description: he bursts through the crowd cutting, slides in low, cuts one man open from below,
 and that swing carries him up and over. He hangs upside down while one downward slash passes through all of them, everything holds, they part, he drops and lands.
 
+## A hit in colour leaves a mark
+A blade that passes and a body that flies is only half a hit. In normal colour every man the blade touches gets both, on the same frame:
+- **A gash.** Flat black, tapered, along the blade's own path across the clothes. It is fixed to the body and stays on it.
+- **A spurt.** Five to ten solid tapered streaks out of that gash, already long on the hit frame, thrown the way the blade was going, with a few drops off the
+  tips. They let go of him and close up in about half a second. Loose dots or streams that build up slowly read as dust.
+Black ink only, no red, no flesh. The body stays whole; parting belongs to the silhouettes below. A man thrown by a wave and not by the blade gets neither.
+
 ## The split is black and white
 From the impact until the bodies are gone the picture is flat silhouettes: two frames white on black, then black on white. Cut bodies never appear in
 normal colour. Same shot, same camera, so it reads as one event.

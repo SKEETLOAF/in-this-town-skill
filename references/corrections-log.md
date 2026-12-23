@@ -191,6 +191,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "fix the part where he walks up to the people rather than bursting off at high speeds and mowing people down into the flip" | No walking between cuts. `directing.md` |
 | "ensure that things flow without stale moments or dry exposition" | Explaining lines ride on action. `story-and-format.md` |
 | A line of the owner's was called unconfirmed; the source page had it word for word | Check the owner's own copy of the source before doubting them. Web summaries are second best. |
+| "The slashes should cut the people, maybe make a black splurt x wound type deal at the area they get cut" | A gash that stays plus black streaks on the hit frame. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
