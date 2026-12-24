@@ -29,7 +29,8 @@ Worked example, the narrator of the current film: reserved, blunt, controlled. T
 - **Tag a change, not a line.** If the mood holds, add nothing. More tags than changes makes a restrained person sound like an actor.
 - **A tag is read more strongly than it is meant.** Say it aloud as an instruction to an over-eager actor, and imagine the worst take. If the worst take is
   funny or weepy, use a plainer word.
-- **Full voice by default.** A sad or tense line is still spoken, not whispered.
+- **Quiet is a choice for a spot, not a rule.** A quiet person may narrate quietly. Check the moment: right after a sword is called, a hushed line sounds like a
+  whisper and loses the scene, so that one is spoken.
 - **`low` is his weight**: use it where he opens, threatens, calls a name or makes a vow. Leave it off plain information and the light lines, or it stops meaning anything.
 
 | Wanted | Write | Avoid, and why |
@@ -37,7 +38,7 @@ Worked example, the narrator of the current film: reserved, blunt, controlled. T
 | his normal telling | `serious`, `matter-of-fact` | `calm, low` on the opening: sleepy |
 | weight, threat, a vow | `low` with `commanding`, `determined` or `controlled anger` | `cold`: flat. `low-pitched`: the owner prefers plain `low` |
 | anger held in | `controlled anger` | `bitter`, `disgusted`: turn into a performance |
-| grief or regret, still spoken | `slight sadness, full voice`, `slight regret` | `quietly`, `softly`, `gently`: become a whisper. `heartfelt`: weepy |
+| grief or regret in a big moment | `slight sadness, full voice`, `slight regret` | `quietly`, `softly`, `gently` there: may become a whisper. `heartfelt`: weepy |
 | a familiar friend | `matter-of-fact, relaxed` | `fond`, `warmly`: sound smiling and out of character |
 | a dry line | `matter-of-fact, dry`, after a pause | `amused`, `playful`: point at the joke |
 | a sword's name | `low, commanding`, the same for each; the last a little `more intense` | a different tone per name: they stop sounding like one power |
@@ -67,5 +68,5 @@ to last end. A system voice is a timing guide only and never stays in a final.
 - [ ] The words match the approved script exactly; cut lines are gone from the voice script and from the captions.
 - [ ] A name at every change of voice, and nowhere else.
 - [ ] Each tag marks a change, starts from a plain base, and fits the two sentences about the person.
-- [ ] No tag that can turn into a whisper, a sob or a joke.
+- [ ] No tag that turns into a whisper, a sob or a joke where the moment does not want one.
 - [ ] The riskiest lines are named to the owner, with what to delete if they go wrong.

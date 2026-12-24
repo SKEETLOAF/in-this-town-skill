@@ -199,7 +199,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | Owner | Rule |
 |---|---|
 | "say who else is speaking but don't do it for every line if they're uninterrupted" | A name once per change of voice, everyone in one script. Replaces "only use a name when someone different than the protagonist is speaking". `voice-acting.md` |
-| "the quietly after [the sword's name] might be a whisper and I'd rather it be a voice ... considering the situation and narration and emotion" | Full voice by default; no volume tags on emotional lines. `voice-acting.md` |
+| "the quietly after [the sword's name] might be a whisper and I'd rather it be a voice ... considering the situation and narration and emotion" | That line is spoken, not whispered. `voice-acting.md` |
+| "I didn't say I didn't want [him] quiet, I said quietly was weird in that spot" | The note had been widened into a ban on quiet. A note about one line stays about that line. |
 | "These might come off funny at times, look like at fond or bitter ... a slight tone will be alright but it might interpret it a bit strongly, also consider [him] as a character" | Plain base tone, one slight colour, chosen from who the person is. `voice-acting.md` |
 | "Don't do low pitched, just say low, but do this throughout, but don't force it unnecessarily" | `low` is the narrator's weight: openings, threats, called names, vows. `voice-acting.md` |
 | Cut the dry line after the last sword's name | Nothing after a peak explains or jokes about it. `story-and-format.md`, "Tightening a draft" |
@@ -212,7 +213,7 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 4. **Softening the reference**: a build toned down, heights evened out, every eye given the same tilt.
 5. **Realism creeping into a flat style**: gradients, shaded nose, glossy irises, shiny cloth.
 6. **Parts instead of person**: correct hair and coat on a mannequin pose.
-7. **Generalising praise**: one "cleaner" was about matte clothes only.
+7. **Generalising a note**: one "cleaner" was about matte clothes only; one "quietly" was about a single line.
 8. **Cleverness over the ask**: a planned move that was ingenious and not what the owner described.
 9. **Adding instead of replacing**: a second leap, a second rule, an old clip in a new cut.
 10. **Inventing a prop for the effect**: a black pool under a landing that the source never had. Reopen the pages of every key moment and list its beats before staging it.
