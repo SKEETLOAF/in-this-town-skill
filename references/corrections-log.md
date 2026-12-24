@@ -205,6 +205,13 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "Don't do low pitched, just say low, but do this throughout, but don't force it unnecessarily" | `low` is the narrator's weight: openings, threats, called names, vows. `voice-acting.md` |
 | Cut the dry line after the last sword's name | Nothing after a peak explains or jokes about it. `story-and-format.md`, "Tightening a draft" |
 
+## Film with the voice in (2026-12-24)
+| Owner | Rule |
+|---|---|
+| "The close up on the mouth was supposed to be where he says EN-ten ... draw out the en part just a little" | A close-up of a mouth belongs to the word it was made for. When the voice moves, check that pair first. `voice-acting.md` |
+| "you need to have the camera a bit more dynamically placed, with a slight transition and fade" | A big raise gets a camera that moves with it. `directing.md` |
+| "On the slash down it could transition to a flash of [white] and transition to the sparks and light from the hammer" | The cut becomes light, the light becomes the next scene's first action. `directing.md`, "A step back in time in the middle of a fight" |
+
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
 1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.

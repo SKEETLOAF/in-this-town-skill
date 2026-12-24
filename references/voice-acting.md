@@ -78,6 +78,9 @@ How it was done for the second film, offline:
 Averaging each vibration of the voice with its neighbours removes hiss; matching the tone to the clean voice removes the radio; laying the vibrations out
 again slows it or lifts it slightly. General pitch and stretch tools smeared the vowels and made it worse. Change the pitch by less than a tenth. The owner judges by ear.
 
+**Drawing out one syllable** ("EN-ten") works the same way: find the vibrations of the vowel and its hum, lay each one down twice, leave the hard consonant
+after it untouched. About 0.2 s extra reads as "a little". Show the mouth on that word, and time the lips to the longer sound.
+
 ## Checklist
 - [ ] The words match the approved script exactly; cut lines are gone from the voice script and from the captions.
 - [ ] A name at every change of voice, and nowhere else.

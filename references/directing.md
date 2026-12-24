@@ -92,7 +92,12 @@ present: one change, once. **Count the transitions in a row.** Memories, then a 
 after that the mirror is only a mirror and the next scene is a plain cut, best on the same pose. Three-frame flashes only announce that there are memories.
 
 ## A step back in time in the middle of a fight
-Leave and come back on the same grip. The blade comes down and the next frame is the father's hammer coming down in the same arc. He lifts the finished
+Leave and come back on the same grip. The blade comes down and its cut turns the picture
+white (one frame of line, one of wide light, two of plain white); sparks burst out of the white, and the light shrinks back to the father's hammer on the
+steel, about a quarter of a second, so the white *is* the strike. Then he keeps hammering. The strike's sound lands on the first white frame, the narration
+a few frames later. A plain cut here was too flat, and a soft fade was only a fade.
+Lead into it with the camera: it runs in low under the raised sword while the sword goes up, tilts, and comes down with the blade. Stage the blade so it
+stays in the frame at the top of the raise; pointed straight back, away from the lens, it vanishes. He lifts the finished
 sword out of the water, steam shuts the picture, and it opens on the son holding his sword in the same hands at the same slant, sliding it home. No
 caption has to say "years later". A list (six famous swords) gets one device, repeated: a blade passes the lens, the next sword is behind it, about
 half a second each, each with its own colour. The last one passed is the one in his hand.
