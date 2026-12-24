@@ -98,6 +98,10 @@ plane, while the legs ran their own cycle. What fixed it:
 - **The edge faces the way the blade travels.** Compute it from the tip's path, read backwards in time, so the wrist has turned before the cut starts.
 - **In the air**: tucked he spins fast, opened he hangs. The blade is cocked over the shoulder before it comes down.
 - **A held finish keeps the blade in profile.** Pointed at the lens it disappears.
+- **Film it from the sword side, throw the bodies away from the lens.** From the front, the people he cuts stand between him and the camera; from his
+  sword side they come from the far side and leave the frame. Swing round to the front only for the last pose.
+- **Dark figures in a dark room need a light band behind them**: paper screens, a doorway. Add it to the set before touching the lights.
+- **A hit-stop is three repeated frames on the contact**, added in the edit, so the shot itself never has to be rendered again.
 - **Block it bare first**: one body, one sword, flat shading, every frame. Under a minute, and all of the above shows. Men, ink and light come after it moves right.
 
 ## Arms: treat the block as a forearm

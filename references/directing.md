@@ -87,6 +87,12 @@ the cheek) until it nearly fills the frame, dissolve there with that thing in th
 present: one change, once. **Count the transitions in a row.** Memories, then a face growing older, is already a lot;
 after that the mirror is only a mirror and the next scene is a plain cut, best on the same pose. Three-frame flashes only announce that there are memories.
 
+## A step back in time in the middle of a fight
+Leave and come back on the same grip. The blade comes down and the next frame is the father's hammer coming down in the same arc. He lifts the finished
+sword out of the water, steam shuts the picture, and it opens on the son holding his sword in the same hands at the same slant, sliding it home. No
+caption has to say "years later". A list (six famous swords) gets one device, repeated: a blade passes the lens, the next sword is behind it, about
+half a second each, each with its own colour. The last one passed is the one in his hand.
+
 ## From a person to a place
 Do not cut from a face to a town. Start on the face, slip to the other side of the glass while the framing stays the same, pull straight back until the
 train is small on its bridge, and sink into the street as "In this town" is said. The people the line is about walk in from below. Let an object from the
