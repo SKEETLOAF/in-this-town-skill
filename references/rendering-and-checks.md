@@ -124,6 +124,13 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] For each key frame, everything the direction promises was named and pointed at (both halves, every man, the prop in the fist).
 - [ ] The speed list has no shaking and no dead holds (`motion-and-cloth.md`, "Flow").
 
+### Before the owner sees a whole film
+- [ ] One edit list names every frame of the film; it reports how many are missing (must be none) and the exact length.
+- [ ] Every caption is really drawn: compare a frame in the middle of each line with the same frame before captions. Frames made before a fix keep
+      the old fault, so remake every shot the fix touches.
+- [ ] No freeze, no black gap that was not planned, no single-frame flash. Each big jump inside a shot was looked at and is a move, not a fault.
+- [ ] One contact sheet of the whole film, a picture about every two seconds, read from start to end without sound: the story is clear.
+
 ### After the owner responds
 - [ ] Their words are in `corrections-log.md` today, with the rule they become.
 - [ ] Only what they named was changed. Praise was checked for what it was actually about.
