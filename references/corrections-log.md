@@ -211,6 +211,8 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The close up on the mouth was supposed to be where he says EN-ten ... draw out the en part just a little" | A close-up of a mouth belongs to the word it was made for. When the voice moves, check that pair first. `voice-acting.md` |
 | "you need to have the camera a bit more dynamically placed, with a slight transition and fade" | A big raise gets a camera that moves with it. `directing.md` |
 | "On the slash down it could transition to a flash of [white] and transition to the sparks and light from the hammer" | The cut becomes light, the light becomes the next scene's first action. `directing.md`, "A step back in time in the middle of a fight" |
+| "it's just a bit too long and has a slight gap between it and ten that makes it awkward" | Stretching a syllable also means closing the stop after it. `voice-acting.md` |
+| "The kid ... is super deep for no reason" | Check the pitch of every word, the last one first. `voice-acting.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

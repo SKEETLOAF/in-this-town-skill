@@ -77,9 +77,12 @@ How it was done for the second film, offline:
 "Static, like a radio" is two measurable faults: hiss between and inside the words, and missing highs and body next to the clean voice in the same take.
 Averaging each vibration of the voice with its neighbours removes hiss; matching the tone to the clean voice removes the radio; laying the vibrations out
 again slows it or lifts it slightly. General pitch and stretch tools smeared the vowels and made it worse. Change the pitch by less than a tenth. The owner judges by ear.
+**One word far too deep** is usually a croak: the voice drops to about 60 vibrations a second at the end of a line. Measure the pitch word by word, down to
+50 Hz, or the tool will skip it. Lay the same vibrations closer together so the word sits just under the one before it.
 
-**Drawing out one syllable** ("EN-ten") works the same way: find the vibrations of the vowel and its hum, lay each one down twice, leave the hard consonant
-after it untouched. About 0.2 s extra reads as "a little". Show the mouth on that word, and time the lips to the longer sound.
+**Drawing out one syllable** ("EN-ten") works the same way: find the vibrations of the vowel and its hum, lay them down about one and a half times, leave the hard
+consonant itself untouched. About 0.1 s extra reads as "a little"; 0.2 s was too long. Then cut the silence before the consonant from about 50 ms to 15:
+a long hum followed by the normal stop sounds like two words. Show the mouth on that word, and time the lips to the longer sound.
 
 ## Checklist
 - [ ] The words match the approved script exactly; cut lines are gone from the voice script and from the captions.
