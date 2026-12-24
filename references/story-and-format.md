@@ -1,6 +1,7 @@
 # Story, script and format
 
-One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second has its main fight finished and approved, and its script in revision. What follows is what those two taught.
+One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second is scripted by the owner and cut as a whole film without a voice
+yet. What follows is what those two taught. Turning the approved words into a voice is in `voice-acting.md`.
 Lines marked *in test* have not been judged by the owner yet.
 
 ## What a recap is here
@@ -53,7 +54,7 @@ A detail that does not feed the hook or its scene's main idea is cut, however go
 - A second voice drops in once or twice in a part, one line each, where hearing it is worth more than being told. The approved first part had one
   voice; a second script with four voices and 52 lines was sent back.
 - The narrator speaks inside the scene only for lines that are events themselves: calling a sword's name, a dry word on entering.
-- In the script file, lines with no name are the narrator's. Name only the others.
+- In the script file, name a speaker once when the voice changes, and the narrator again when they return. No name on every line.
 - A new person gets who they are to the narrator and one habit before they do anything in the plot.
 - When a voice is new, its owner is on screen from the first word.
 
@@ -72,6 +73,15 @@ Rules: true to the source, one sentence, opinion marked as ours in the source li
 - A joke lands harder as a pair: say it once, then turn it.
 - Check every "it", "he" and "they" against the line before. Moving a sentence often breaks one.
 - Read aloud. A comma is a pause to a voice; numbers are words.
+
+**Tightening a draft.** Done on the owner's own draft, line by line, keeping their words and order:
+- **Say what was seen, not how it felt.** "I saw something truly disturbing" became "saw what happens to people who complain". The second one is worse to
+  hear, and it calls back to the town's rule.
+- **Join a cause to its result.** "So when they didn't back down, neither did I." replaced two sentences that explained the same choice.
+- **Drop the filler that softens**: even, only, mostly, just because, decided to, granted special powers.
+- **Give the short line its own breath.** "So I just asked where they live." stands alone after the long one.
+- **Name people by what they are to the story.** "A strange man" became "their sorcerer", because the viewer has been told about one.
+- **Nothing after a peak explains or jokes about it.** A dry line about lucky goldfish followed the last sword's name; the owner cut it. The quiet picture does that job.
 
 **Length.** 180 seconds is the ceiling, not a target. About three words a second with silences. Time the silent action too. If it does not
 fit unhurried, split the part; do not speed the reading up.
@@ -119,12 +129,6 @@ turned a bridge into a gate once.
 | Safe box | faces and key props inside x 120 to 900, y 240 to 1260 | used |
 
 If a caption covers eyes or a prop, reframe the shot. The words never move.
-
-## Voice and word times
-The owner records or generates the voice. **The recording is the script**: where it differs from the page, follow the recording. Get a start
-and end for every word and hang everything on that list: shot boundaries on word starts, a pose change on the stressed word (its wind-up
-about 0.1 s earlier), mouth shapes across the word, captions from first start to last end. A system voice is a timing guide only and never
-stays in a final. Give each line a mood note and a silence length.
 
 ## Shot files
 One function per shot: it receives the scene and a clip, places people, keys them and sets the camera. Frames are local and start at 1.

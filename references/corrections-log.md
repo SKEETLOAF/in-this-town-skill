@@ -102,7 +102,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "I still need the in this town style narration" | The phrase is the style, not only the first line. State the place as rules in a flat voice and bring the phrase back as a refrain. Asides to the viewer and in-story lines sit between them. |
 | First "explain ... the ability while it's in use", then "we don't have to explain and we just elaborate when it's elaborated on" | Show a power now; explain it in the part where the source explains it. |
 | "at the end you made it like a scene rather than keeping narration" | The narrator carries the story to the last line. Other voices drop in; they never take over the ending. |
-| "only use a name when someone different than the protagonist is speaking" | In a script, lines with no name are the narrator's. |
+| "only use a name when someone different than the protagonist is speaking" | In a script, lines with no name are the narrator's. *(Superseded: a name at every change of voice.)* |
 | "We don't need to have blood everywhere, but we can have it"; "white screen with black silhouettes being cut" | Replaces the earlier no-blood rule: sparing blood is fine. The hardest cut plays as black shapes on white, quickly. Still no gore. |
 | "reference the panels where possible without needing to try and go panel by panel" | Pick the few panels that carry the scene, match those, and invent the links between them. |
 | A villain "has a long braid", after a bald version was built from one page | One page can hide a feature. Check a character in every chapter they appear in before building the head. |
@@ -195,6 +195,15 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "cool for the fight but it moves too awkward for swordplay"; "the arm kinda just flails" | Hips and chest drive the cut; fewer, bigger cuts; one stride each. `motion-and-cloth.md`, Swordplay |
 | "I don't think we need the mirror to change because so many transitions happen during that sequence that it kinda becomes overwhelming" | Count transitions in a row; after two devices use plain cuts. `directing.md` |
 
+## Voice script (2026-12-24)
+| Owner | Rule |
+|---|---|
+| "say who else is speaking but don't do it for every line if they're uninterrupted" | A name once per change of voice, everyone in one script. Replaces "only use a name when someone different than the protagonist is speaking". `voice-acting.md` |
+| "the quietly after [the sword's name] might be a whisper and I'd rather it be a voice ... considering the situation and narration and emotion" | Full voice by default; no volume tags on emotional lines. `voice-acting.md` |
+| "These might come off funny at times, look like at fond or bitter ... a slight tone will be alright but it might interpret it a bit strongly, also consider [him] as a character" | Plain base tone, one slight colour, chosen from who the person is. `voice-acting.md` |
+| "Don't do low pitched, just say low, but do this throughout, but don't force it unnecessarily" | `low` is the narrator's weight: openings, threats, called names, vows. `voice-acting.md` |
+| Cut the dry line after the last sword's name | Nothing after a peak explains or jokes about it. `story-and-format.md`, "Tightening a draft" |
+
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
 1. **Doing more than was asked**: stock outfits, a second sword, gear on a character who needed none.
@@ -207,3 +216,4 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 8. **Cleverness over the ask**: a planned move that was ingenious and not what the owner described.
 9. **Adding instead of replacing**: a second leap, a second rule, an old clip in a new cut.
 10. **Inventing a prop for the effect**: a black pool under a landing that the source never had. Reopen the pages of every key moment and list its beats before staging it.
+11. **Turning everything up**: a restrained person given a new emotion on every line. Set one base, then mark only the changes.

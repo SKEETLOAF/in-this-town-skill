@@ -1,6 +1,6 @@
 ---
 name: in-this-town-recaps
-description: Workflow, style rules and measured values for making "In this town..." vertical story shorts (9:16, narrated) that recap manga, manhwa, novels and other media, animated in Blender with Roblox-style block bodies and a flat anime cel look. Use when the user wants to make or continue one of these recap shorts in Blender, build a recap character from reference pictures (body type, fitted clothes, drawn face and eyes, sheet hair), set up the cel shader, write or tighten a recap script, direct and criticise a scene or fight, animate acting, lip sync, capes or hair, place sound, render stills and clips quickly, or check work against the owner's logged corrections. Not for the Roblox Studio version of the format.
+description: Workflow, style rules and measured values for making "In this town..." vertical story shorts (9:16, narrated) that recap manga, manhwa, novels and other media, animated in Blender with Roblox-style block bodies and a flat anime cel look. Use when the user wants to make or continue one of these recap shorts in Blender, build a recap character from reference pictures (body type, fitted clothes, drawn face and eyes, sheet hair), set up the cel shader, write or tighten a recap script, prepare it for an AI voice (tone tags, speakers, pauses), direct and criticise a scene or fight, animate acting, lip sync, capes or hair, place sound, render stills and clips quickly, or check work against the owner's logged corrections. Not for the Roblox Studio version of the format.
 ---
 
 # "In this town..." recap shorts in Blender
@@ -10,7 +10,7 @@ look, built and animated entirely by Python in Blender. This skill records the a
 correction the owner gave, so the next session starts where the last one stopped.
 
 Status, stated plainly: the look is approved, and one full part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second
-part has its main fight approved and its script in revision. Nothing has been published from this repository. Parts marked *in test* or
+part has its main fight approved and is cut as a whole film, waiting for its voice and the owner's verdict. Nothing has been published from this repository. Parts marked *in test* or
 *in progress* are not approved.
 
 This is the Blender sibling of the Roblox Studio format described by the third-party skill at
@@ -46,7 +46,8 @@ says which file helps at which stage. Where a companion disagrees with this file
 | Eye library (lid shapes, lashes, pupils) | test run; bare, natural, winged, doll and feather lashes approved, the rest waiting for the owner |
 | Hair motion (only in fast movement or wind) | in use in the finished part |
 | Captions (fixed, centred, popping with the word) | approved |
-| Script shape, narrator, refrain, voices | from the owner's notes on two scripts, `references/story-and-format.md` |
+| Script shape, narrator, refrain | from the owner's notes on two scripts, `references/story-and-format.md` |
+| Voice script layout, how the narrator speaks | from the owner's notes; tone tags *in test* until a take is judged, `references/voice-acting.md` |
 | Directing a scene, splits in black and white, liquid powers, the draw | approved for now on the fourth version of one fight ("always room for polish"), `references/directing.md` |
 | Arms that slide off the shoulder, flowing motion, planted feet | in the approved fight, `references/motion-and-cloth.md` |
 | Sword sounds | approved; sounds for powers and places in the approved fight, `references/sound.md` |
@@ -81,7 +82,7 @@ Read `references/characters.md`. In short:
 |---|---|---|---|
 | 1 | Read the source part, list what happened, mark gaps | owner corrects the list | `story-and-format.md` |
 | 2 | Write the script; run the freshness and cohesion checks; cut something | **owner approves the script** | `story-and-format.md` |
-| 3 | Voice recorded; a start and end for every word. The recording is now the script | voice is the clock | `story-and-format.md` |
+| 3 | Voice script with tone tags; voice recorded; a start and end for every word. The recording is now the script | owner likes the take; voice is the clock | `voice-acting.md` |
 | 4 | List characters and places; build what is missing | checked against enlarged pages | `characters.md` |
 | 5 | Write the direction, shot by shot; a second reader attacks it; revise | every shot has one sentence | `directing.md` |
 | 6 | Block: two dozen small frames per shot on one sheet; fix staging | contacts and faces readable | `directing.md`, `motion-and-cloth.md` |
@@ -116,7 +117,8 @@ The full per-stage checklists are in `references/rendering-and-checks.md`.
   When a taste is undecided, show a sheet of options and let them pick.
 
 ## References
-- [references/story-and-format.md](references/story-and-format.md) - what a recap is, script, freshness, cohesion, format numbers, voice
+- [references/story-and-format.md](references/story-and-format.md) - what a recap is, script, freshness, cohesion, format numbers
+- [references/voice-acting.md](references/voice-acting.md) - laying out a script for an AI voice, directing tone, testing takes, word times
 - [references/directing.md](references/directing.md) - planning and criticising a scene, action, black and white splits, liquid powers, cuts
 - [references/sound.md](references/sound.md) - placing and mixing effects, giving a power its own acoustic
 - [references/style-guide.md](references/style-guide.md) - the cel shader, ink outline, rim, what "clay" and "uncanny" meant

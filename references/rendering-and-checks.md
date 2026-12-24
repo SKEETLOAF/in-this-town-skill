@@ -69,7 +69,8 @@ ffmpeg -framerate 30 -i frames/%04d.jpg -frames:v $N -filter_complex \
 The curve keeps only what is brighter than 0.62, the blur spreads it, the screen blend adds it back at 45 percent. **Convert to `gbrp`
 before the blend.** Blending in YUV shifts the chroma planes and the whole clip turns purple.
 
-Audio (voice, music, effects at about -15 LUFS) and captions are added after this. Neither step exists yet.
+Audio (voice, music, effects at about -15 LUFS) and captions are added after this: `sound.md`, `voice-acting.md`, and
+"Captions" in `story-and-format.md`, "Format numbers".
 
 ## Sheets
 A sheet is several small renders pasted together with Pillow, with a plain label under each figure. Keep the clothes, light and camera
@@ -141,5 +142,5 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - **Fitted clothes** and **cape follow-through settings**: in use, never formally signed off.
 - **Sliding arms, liquid creatures, the water acoustic**: in the approved fight, not yet used elsewhere.
 - **Supporting cast's hair**: rebuilt to the hero's method after a rejection; waiting for the owner.
-- **Voices of the supporting cast**: described, not recorded.
+- **Voices of the second film**: the voice script is written (`voice-acting.md`); no take has been judged yet.
 - **Whether the Blender kit is published**, and a **licence** for this repository: undecided.
