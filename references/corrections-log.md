@@ -206,3 +206,4 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 7. **Generalising praise**: one "cleaner" was about matte clothes only.
 8. **Cleverness over the ask**: a planned move that was ingenious and not what the owner described.
 9. **Adding instead of replacing**: a second leap, a second rule, an old clip in a new cut.
+10. **Inventing a prop for the effect**: a black pool under a landing that the source never had. Reopen the pages of every key moment and list its beats before staging it.

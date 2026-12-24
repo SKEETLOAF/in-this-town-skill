@@ -32,6 +32,10 @@ Test each shot with: *what does the viewer say?* One sentence. If it takes two, 
   from a man running at a constant speed looks like flailing. How the body does it: `motion-and-cloth.md`, Swordplay.
 - **Thrown men leave the way he came.** Give them little forward speed, or they ride along with the camera and hide him. Never toward the lens
   during a wind-up. Marks made at speed are thin and gone in 3 frames.
+- **A burst of speed is over before the eye catches it**: a held coil, then gone in 2 to 4 frames, with only his trail and the men already hit left to see.
+  A slow leap at the lens is not speed.
+- **A power that wraps a body keeps moving**: it whirls round him and gathers until he goes. Standing still inside it looks stale.
+- **The way out of a big moment is caused by the character**: a push into the eyes, or the coat and the power's trail sweeping the picture. Not a cut to black.
 - Give targets room. Overlapping men read as one shape, and the nearest one hides the rest.
 - After the action, one still beat. Nobody else standing.
 
