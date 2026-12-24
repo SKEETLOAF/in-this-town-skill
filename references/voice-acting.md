@@ -64,6 +64,20 @@ From the maker's prompting guide, read on 2026-12-24. It changes often: check it
 shot boundaries on word starts, a pose change on the stressed word (its wind-up about 0.1 s earlier), mouth shapes across the word, captions from first start
 to last end. A system voice is a timing guide only and never stays in a final.
 
+How it was done for the second film, offline:
+1. Split the take at its silences (0.3 s and longer). Line each piece up with a system voice reading the same words, whose word times are known (time warping on
+   the sound's shape). Check with a second way: the built-in speech recogniser with the script's line as its only grammar. Both agreed within about 0.05 s.
+2. Where take and page may differ, score each possible wording against the piece and keep the closest.
+3. Keep the pictures in a version **without captions**. Give each piece a shot and a start frame, then print the silences: under a second inside a scene,
+   longer only on a scene change or a move. Only shots with a visible mouth need new renders.
+4. Captions come last, from the word times, so a new take changes a list and not the film.
+5. Bring lines most of the way to one loudness, not all the way: a yell stays bigger. The other sounds drop about 10 dB under speech and return between lines.
+
+## Repairing a line when no new take is possible
+"Static, like a radio" is two measurable faults: hiss between and inside the words, and missing highs and body next to the clean voice in the same take.
+Averaging each vibration of the voice with its neighbours removes hiss; matching the tone to the clean voice removes the radio; laying the vibrations out
+again slows it or lifts it slightly. General pitch and stretch tools smeared the vowels and made it worse. Change the pitch by less than a tenth. The owner judges by ear.
+
 ## Checklist
 - [ ] The words match the approved script exactly; cut lines are gone from the voice script and from the captions.
 - [ ] A name at every change of voice, and nowhere else.

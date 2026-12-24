@@ -142,5 +142,5 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - **Fitted clothes** and **cape follow-through settings**: in use, never formally signed off.
 - **Sliding arms, liquid creatures, the water acoustic**: in the approved fight, not yet used elsewhere.
 - **Supporting cast's hair**: rebuilt to the hero's method after a rejection; waiting for the owner.
-- **Voices of the second film**: the voice script is written (`voice-acting.md`); no take has been judged yet.
+- **Voices of the second film**: one take is laid over the whole film (`voice-acting.md`, "Word times"). The owner likes every voice except the friend's, which was repaired; that repair has not been judged yet.
 - **Whether the Blender kit is published**, and a **licence** for this repository: undecided.
