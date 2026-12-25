@@ -80,9 +80,11 @@ again slows it or lifts it slightly. General pitch and stretch tools smeared the
 **One word far too deep** is usually a croak: the voice drops to about 60 vibrations a second at the end of a line. Measure the pitch word by word, down to
 50 Hz, or the tool will skip it. Lay the same vibrations closer together so the word sits just under the one before it.
 
-**Drawing out one syllable** ("EN-ten") works the same way: find the vibrations of the vowel and its hum, lay them down about one and a half times, leave the hard
-consonant itself untouched. About 0.1 s extra reads as "a little"; 0.2 s was too long. Then cut the silence before the consonant from about 50 ms to 15:
-a long hum followed by the normal stop sounds like two words. Show the mouth on that word, and time the lips to the longer sound.
+**Drawing out one syllable** ("EN-ten"): hold the hum of the n, never the vowel; a held vowel turns "en" into "eh". Keep the vowel as short as it was
+spoken, lay the hum's vibrations down about one and a half times, and keep a short natural stop (about 25 ms) before the consonant. Closing the stop
+completely, or leaving the consonant's burst louder than the hum, makes two words: ease the burst by about 5 dB. "A pinch lower" is the whole word slowed by
+five in a hundred, throat and all, not only the pitch. Show the mouth on that word, and time the lips to it. When you cannot hear the result, send two or
+three labelled versions of the one word instead of one guess.
 
 ## Checklist
 - [ ] The words match the approved script exactly; cut lines are gone from the voice script and from the captions.
