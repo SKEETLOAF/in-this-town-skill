@@ -85,6 +85,7 @@ Read `references/characters.md`. In short:
 | 3 | Voice script with tone tags; voice recorded; a start and end for every word. The recording is now the script | owner likes the take; voice is the clock | `voice-acting.md` |
 | 4 | List characters and places; build what is missing | checked against enlarged pages | `characters.md` |
 | 5 | Write the direction, shot by shot; a second reader attacks it; revise | every shot has one sentence | `directing.md` |
+| 5b | Rate every beat 0 to 5 and give it one whole row of the table | no peak with a resting face | `intensity.md` |
 | 6 | Block: two dozen small frames per shot on one sheet; fix staging | contacts and faces readable | `directing.md`, `motion-and-cloth.md` |
 | 7 | Show stills or a short test of the hardest scene | **owner judges direction and quality** | `rendering-and-checks.md` |
 | 8 | Full render in split processes, drawn layer, captions, sound | watched once at speed, once frame by frame | `directing.md`, `sound.md` |
@@ -126,6 +127,7 @@ The full per-stage checklists are in `references/rendering-and-checks.md`.
 - [references/clothes.md](references/clothes.md) - fitted pieces cut from the body, folds as drawn shapes, which garments get bones
 - [references/faces-and-eyes.md](references/faces-and-eyes.md) - the live drawn face, expressions, mouth shapes, the eye library
 - [references/hair.md](references/hair.md) - sheet hair, the house method, hair motion
+- [references/intensity.md](references/intensity.md) - read before animating a beat: which face, smear, camera, timing and effect its intensity asks for
 - [references/motion-and-cloth.md](references/motion-and-cloth.md) - poses, acting timing, walk, speech, sliding arms, cape and coat follow-through
 - [references/characters.md](references/characters.md) - turning references into a character; the four trials as worked lessons
 - [references/rendering-and-checks.md](references/rendering-and-checks.md) - scripts, speed tricks, review checklists, open list
