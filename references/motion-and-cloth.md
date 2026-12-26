@@ -82,6 +82,11 @@ Then add life, in this order:
 - **Stretch and squash of the whole body**: 0.84 in a deep crouch, 1.17 as he leaves the ground, 0.80 two frames after landing, 1.05 on the way back.
   Keep the volume. Short; it should be felt, not seen.
 - **A smear in the material of the story** (ink, water) behind him on the few frames that are really fast.
+- **A drawn smear that replaces the limb** (measured from a clip the owner sent, block body, 30 frames a second): three frames in all. One frame before, the limb is still
+  solid but its trailing edge turns ragged. Then one frame where the moving limbs are gone and flat brush strokes stand in for them, while the head and body stay solid.
+  Then the limb is back in its new pose, sometimes with one ragged edge left. The strokes are flat, unlit, without an outline, in the limb's own colours (sleeve and hand
+  stay separate), torn at the ends, and bent along the arc: curved for a run, straight for a punch. The run holds each pose for four or five slow frames
+  between smears, and that contrast is what makes it feel fast. Never two full smear frames in a row.
 - Characters move on every frame when the camera does. "On twos" only for drawn effects.
 
 Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
