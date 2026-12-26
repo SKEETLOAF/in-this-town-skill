@@ -215,6 +215,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The beginning of en sounds like eh instead of in or end and isn't as low as I'd like, just a pinch ... sounds like two words" | Hold the n, not the vowel; a natural short stop; a softer t. Approved, picked from three labelled versions. `voice-acting.md` |
 | "The kid ... is super deep for no reason" | Check the pitch of every word, the last one first. `voice-acting.md` |
 | "Just use the [original] speech and we'll replace it later" | Three repairs of one line is the limit. Put the recording back untouched and wait for a new take. |
+| "One thing to note, [the lead] is left handed" (after posting) | Check the sword hand and the sheath's hip on the source panels before posing anyone. `characters.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

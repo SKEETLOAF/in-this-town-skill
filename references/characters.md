@@ -18,6 +18,7 @@ is a costume on a mannequin.
    - Head: dipped or lifted, turned or square.
    - Weight: which leg, how the hips and chest counter each other.
    - Hands: what each one is doing.
+   - Weapon hand: which hand holds it and which hip carries it, read from at least three source panels, never assumed right-handed.
    - Signature marks: the two or three things a fan would draw first (a scar, a fringe notch, a shirt slogan, an earring).
    - One sentence on who they are, written above the pose in the character file. It decides every later choice.
 3. **Choose the body on purpose** (`bodies.md`): age, body type, height against the other characters, chest option for adult women.
