@@ -252,3 +252,4 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 | "the damage dealt to the enemy doesn't really show since nothing happens to them" | The blow drives, spins and marks him, then he comes apart. `motion-and-cloth.md`, `directing.md` |
 | "after action motions and character things ... the sheathing of his sword, the brandishing or repositioning" | The swordsman finishes: hold, flick, step up, sheathe, breathe. `motion-and-cloth.md` |
 | "What if the camera sort of followed the motion of the swing ... for the short burst of engagement" | For the blow only, the camera rides round with the blade. `directing.md` |
+| The owner's own change before posting part two: the last line and its hit moved to the front | A cold open that is the end of the last sentence. `story-and-format.md` |

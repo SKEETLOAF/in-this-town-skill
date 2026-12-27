@@ -1,7 +1,6 @@
 # Story, script and format
 
-One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second is scripted by the owner and cut as a whole film without a voice
-yet. What follows is what those two taught. Turning the approved words into a voice is in `voice-acting.md`.
+Two parts are finished (106.5 s and 173 s); the second is posted, and the owner's own cut of it is `examples/recap-02-posted.mp4`. What follows is what those two taught. Turning the approved words into a voice is in `voice-acting.md`.
 Lines marked *in test* have not been judged by the owner yet.
 
 ## What a recap is here
@@ -44,16 +43,17 @@ D&D campaign and media they have read. Both must be true to the source.
 6. An open line that the next part answers. Not a closing joke.
 
 **The first five seconds** are planned on their own, words and picture together, before the rest:
-- **The very first frame already shows the thing going wrong**, clear and moving. No white, no black, no calm moment before it. A fade that joins the
-  loop belongs to the end of the film. A face or eye fills the screen within 1.5 s.
+- **The very first frame already shows the thing going wrong**, clear and moving. No empty white or black, no calm moment before it. A dark frame is
+  fine when his lit eyes are the picture. A face or eye fills the screen within 1.5 s.
 - The first line is a statement only this person could make. The second one twists it.
 - By second five there is a question the viewer has and nobody has answered.
 - *In test:* a first line that puts the viewer inside ("you"), instead of one that starts with a stranger's name or facts.
 - State a time jump right after the hook, plainly, counted from the event the viewer knows.
 - A provoking question works, best when it is a line the character really says in the source: fans recognise it, newcomers are challenged, and it
   pays off when the scene arrives.
-- **Loop it.** The last line and picture lead into the first. Example: his eye goes out in the dark on the last word; the same eye, same size,
-  same place, opens on the first.
+- **Loop it by cutting the last sentence in two.** The owner's final edit of part two: the film ends on "But I don't care what they are." and its
+  closing half, "I have to cut them down.", with the blow and its ink frames, is moved to the very front. New viewers get a threat and a hit in the
+  first four seconds; on replay the sentence finishes itself. Only then the date and the quiet telling. Write the last line so it can be split this way.
 A detail that does not feed the hook or its scene's main idea is cut, however good the joke.
 
 **Who speaks**
