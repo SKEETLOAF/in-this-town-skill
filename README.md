@@ -4,8 +4,8 @@ A Claude Code skill that records how one creator ("the owner") makes "In this to
 have read, animated in Blender with Roblox-style block bodies and a flat anime cel look.
 
 It is a working notebook turned into a skill: the workflow, the tuned values, short code snippets that explain each technique, a
-checklist per stage, and a dated log of the owner's corrections. It is honest about its state: one part has been
-voiced and finished, a second is in work, and anything not yet approved is marked.
+checklist per stage, and a dated log of the owner's corrections. It is honest about its state: two parts are finished,
+the second is posted and sits in `examples/`, and anything not yet approved is marked.
 
 ## Install
 Copy or clone this repository into your Claude Code skills folder so that `SKILL.md` sits at
@@ -26,6 +26,7 @@ Start a new Claude Code session. The skill loads when you ask for a recap short 
 ## What is included
 - `SKILL.md`: the end-to-end workflow, hard rules and the state of each area
 - `references/`: one topic per file (story, directing, sound, style, bodies, clothes, faces and eyes, hair, motion, characters, rendering, corrections)
+- `examples/recap-02-posted.mp4`: the second recap exactly as the owner posted it (2 min 53 s, vertical, 27 MB). Judge a new part against it
 - `companions/`: unchanged copies of two other skills used while planning: the Roblox Studio version of this format by laSenu (MIT) and the
   owner's video direction skill. `companions/README.md` says who made each and which file to open at which stage
 
@@ -34,7 +35,7 @@ Start a new Claude Code session. The skill loads when you ask for a recap short 
   the approach, not the code itself.
 - **The owner's base bodies.** The characters are reshaped from the owner's own block-style male and female base body files. Those are
   private. Bring your own block bodies; `references/bodies.md` gives the proportions.
-- **Reference pictures, model sheets, renders, voice files.** None are reproduced. The references describe what was learned from them.
+- **Reference pictures, model sheets, working renders, voice files.** None are reproduced; the one finished film is in `examples/`. The references describe what was learned from them.
 - Third-party text inside our own files. The Roblox Studio version of this format is a separate skill by laSenu,
   https://github.com/laSenu/roblox-in-this-town. An unchanged copy sits in `companions/` with its MIT licence; `SKILL.md` and
   `references/` here are our own writing.
