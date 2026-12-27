@@ -226,7 +226,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "that static freeze feel" | The hit keeps moving through its ink frames. `intensity.md` |
 | "Why'd he Mario jump lol" | Low, forward leap with both hands on the hilt. `motion-and-cloth.md` |
 | "the script doesn't work, we need to make an analysis of the chapter" | Analysis first, then the script. `story-and-format.md` |
-| "the camera work could be better for cinematography and immersion", then "jumps WAYY too much ... motion sick" | A better spot, not more moves: one calm view per action. `directing.md` |
+| "the camera work could be better for cinematography and immersion", then "jumps WAYY too much ... motion sick" | Few cuts, and no camera flying about on its own. `directing.md` |
+| "perspective that really follows his movement so that he looks like he's moving fast, long strides ... he's using sorcery" | The still camera was wrong too: ride with him, leap instead of run, let the magic drive it. `directing.md`, `motion-and-cloth.md` |
+| "You can use multiple angles ... you had so many cuts that it looked like a soap opera" | Angles are fine, cuts are rationed: about two in four seconds, each for a reason. `directing.md` |
 | "[the phrase] doesn't need to be said twice and should have a good hook" | Once, as the hook. `story-and-format.md` |
 | "reference the manga in the storyboard and still have creative insights" | Page, keep, add, for every shot. `directing.md` |
 | "a bit of redundancy and feels repetitive of the other recaps" | Compare with posted scripts; find whose chapter it is. `story-and-format.md` |

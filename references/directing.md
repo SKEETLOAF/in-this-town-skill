@@ -119,14 +119,16 @@ A spirit is a material first and an animal second.
 - The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
 
 ## The camera in a fight
-The body carries the energy. The camera is where the viewer stands, and a viewer thrown from angle to angle feels sick, however well each cut is hidden.
-- One idea per action: a still camera, or one slow turn onto the place where they meet. No cuts inside a blow. Finished sword exchanges were measured at nine hits in two seconds from one nearly still view.
-- Size comes from the fighter. Let him run out of the depth toward the lens instead of flying the lens to him.
-- Choose the spot by the contact frame: both people, both faces if possible, the sword arm open from wind-up to finish, blades crossing against empty background. Render that frame from three spots and compare.
-- About 45 degrees off his line keeps both depth and a clear side view. Straight behind the target hides the blow; square from the side goes flat.
-- Turn on one continuous curve that keeps the runner at one side of the frame and leaves the space ahead of him open. Never start, stop and start again.
-- One small knock when something breaks. No roll, no zoom, no handheld drift.
-- Change the angle when the story turns, not when the picture needs energy.
+Two failures mark the edges. A new angle every half second makes viewers sick and looks like a soap opera; one still camera leaves a fast fighter tiny and slow. Between them: few angles, and a camera that rides with him.
+- **Ride along.** The camera travels his way, close (about 1.5 body lengths), below hip height, with a wide lens (about 70 degrees on the tall side). He stays nearly still in the frame, 40 to 50 % of its height, and the world rushes past. That reads as speed and is easy on the eye.
+- **Let him beat it.** Give the camera his path with the jolts smoothed out. When he surges he gains on the lens and grows; when he brakes it comes to him. Never reverse it, roll it, or zoom.
+- **Leave room behind him** for what he drags along (coat, blade, magic). A runner pressed against the back edge loses his trail.
+- **Two cuts are plenty for four seconds.** Each new angle must show what the last could not: the ride (speed), low past his sword hip (the loaded blade, the target at the end of the line), the hit (both people, then what is left). Cut on an action: the coil finished, the blow landing.
+- **Keep each person on the same side of the frame** across the cuts.
+- **The strip of his eyes** lies over the coil, when his body hides his face, and leaves with the cut.
+- Hit and result in one angle. One small knock when something breaks.
+- **Blur the place, not the people.** Render the set alone with motion blur and lay sharp figures over it.
+- **Test the ride as numbers first:** print turn per frame, his size and his place in the frame. Under about 2 degrees a frame feels calm; only the blow itself may go faster.
 
 ## Cuts and places
 - Let movement or material carry the cut: water covers the lens and tears open on the next shot; a drop of ink goes to black and runs down
