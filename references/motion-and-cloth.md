@@ -134,7 +134,7 @@ Owner, first: "treat the arms more like forearms". Then, on a rig that slid ever
 - **Loosen it only for a wide swing or two hands on one hilt**, and then by a leaning-in shoulder, under .4 stud. Never a gap between arm and body.
 - **Never half of each.** One global "slide the arm" setting changes every pose in the film. Make it a choice per shot.
 - **Both arms work.** The free arm pumps in a run, joins the hilt for a heavy cut, and lets go late in the recovery.
-- **One grip per cut.** Choose how the blade sits in the fist and keep it from raise to finish; only the wrist turns. An edge recomputed on every frame twists the sword in the hand (measured: 75 degrees in one frame).
+- **One grip per cut.** Choose how the blade sits in the fist and keep it from raise to finish; only the wrist turns. An edge recomputed on every frame twists the sword in the hand (measured: 75 degrees in one frame). Carry the edge from one frame to the next outward from the contact. Measuring every frame against the contact pose flips it (107 degrees in one frame) when the blade points back over the shoulder. Print the turn per frame after any change to the path.
 - Judge the silhouette: one line of action, limbs clear of the body, a hold that still moves.
 
 ## Hands without fingers, and props

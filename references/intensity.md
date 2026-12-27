@@ -28,6 +28,15 @@ Read this before animating any beat. Nobody should have to ask for a smear, a cl
 
 **An impact is a burst, not a freeze.** Owner, on repeated still frames: "that static freeze feel". During the ink frames the bodies keep moving, the camera is thrown back, and black and white swap. Order that works: flash, two ink frames, a dark struggle with sparks, one black frame with a crack of light, then the break with the biggest shapes, then colour with the target already flying.
 
+**What a finished fight looks like.** Measured frame by frame (24 a second) on a professional trailer of the same source, sent by the owner:
+- **Two ink frames per hit, no more**: one black, then one white, one frame each. The white or black is a spray thrown out of the contact point, with only a broken outline of the person. Not two filled figures.
+- **About five nearly still frames of lean come right before it.** The hold is before the hit, never after.
+- **After it, colour at once**: two soft see-through rings opening over four or five frames, stones in the air, and dust rising late.
+- **In a dash the person stays clean.** The background becomes flat horizontal streaks, the coat and the power trail behind, and nothing on the body is smeared.
+- **The camera is close.** Cuts are shot from the waist up, the blade passes across the lens, and the next picture opens behind it. Shots last .4 to 1 second.
+- **A leap is shot from the ground looking up**, one leg straight down at the target, the other tucked, arms wide.
+- **It ends on an arm held straight out and the sword level**, for about .7 second.
+
 **How the smear works.** Every point of the body may lag behind along the path it really travelled; the trailing side lags most, in torn strands. It is geometry in the scene, so what is behind
 the body stays behind it. Never paint a smear on the finished frame: paint cannot know what is hidden. Strength is the lag in frames: about 0.8 a frayed edge, 1.6 a limb, 3 limb and coat,
 4 and up the whole body. For a run the camera follows, measure limbs against the body; for a dash, through the world. At the peak every dark cloth becomes one flat black with a few white slits along the flow.
