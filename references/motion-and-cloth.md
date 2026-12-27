@@ -92,6 +92,19 @@ Then add life, in this order:
 
 Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
 
+## Run, leap, strike: one chain
+Owner, on a run into a strike whose look they loved: "The steps are small and feel like they cover not much distance", "the sword doesn't actually hit the target", the impact "feels like you added it just for wow factor".
+- **Drive the run by a step count, not by frames.** A foot lands at every whole number; distance, legs, arms and height all read from it. Slow motion or a longer last leap then cannot slide a foot.
+- **Stride:** measured sprinters cover about 2.4 leg lengths a step, about .09 s down and .12 s in the air. For short block legs draw 4 leg lengths, 8 frames a step, 2 of them on the floor. Hips lowest just after landing, highest mid-air.
+- **Film it from the side or three-quarter, with things to pass** (pillars, floor lines) and a contact shadow. Head-on, or with the camera locked to them, a sprint is a treadmill.
+- **No dead stop before the blow.** Put the wind-up inside the movement: the hand finds the hilt on the last steps, the draw happens in the last leap, time slows there, and the landing is the cut.
+- **Show the target before the blow**, then keep attacker, blade and target in one frame on contact.
+- **Place the target from the blade.** Read where the blade is on the contact frame, stand the target there, and part it along the blade's own path. Check the distance as a number: under the target's radius, or it is a miss.
+- **Effects need a cause.** Ink frames only on real contact; the target is shoved on the very next frame, then slides, tips and falls late.
+- **Review with every effect off first.** If it does not work bare, no smear will save it.
+
+*In test:* the owner has not judged the rebuilt move yet.
+
 ## Swordplay: the body cuts, the arm holds on
 Owner, on a chain of cuts: "it moves too awkward for swordplay", "the arm kinda just flails". The arm had been keyed as an angle round the shoulder, in one flat
 plane, while the legs ran their own cycle. What fixed it:
