@@ -29,14 +29,14 @@ be written as ordinary expressions that build the node tree. Add the drivers **l
 Mirror once: work with `ax = abs(x)` and a sign, and pick left or right values with a mask, so both eyes come from one description.
 
 ## The controls
-Twenty-five properties, each with a default and a range:
+Twenty-six properties, each with a default and a range:
 
 | Group | Properties |
 |---|---|
 | Lids | `open_L`, `open_R` (0 shut to 1.25 wide), `cheek` (lower lid pushed up by a smile), `lid_slant` |
 | Eyes | `eye_size`, `pupil`, `look_x`, `look_y` |
 | Brows | `brow_L`, `brow_R` (height), `brow_ang`, `brow_arch` |
-| Mouth | `mouth_w`, `mouth_open`, `smile`, `skew`, `mouth_x`, `teeth`, `grit`, `tongue` |
+| Mouth | `mouth_w`, `mouth_open`, `smile`, `skew`, `mouth_x`, `teeth`, `grit`, `clench`, `tongue` |
 | Marks | `blush`, `tear`, `sweat`, `gloom`, `glow` |
 
 Expressions are just dictionaries of these (neutral, smile, happy, laugh, smug, bored, sad, cry, angry, furious, shock, scared,
@@ -49,6 +49,16 @@ shock = dict(open_L=1.25, open_R=1.25, eye_size=1.22, pupil=.38, brow_L=.85, bro
 
 A stock list is a starting point. Each recap character gets its own rest face and three or four named faces of its own
 (`characters.md`).
+
+## Anger that belongs to him
+A stock "furious" (round eyes, a small oval of ruled teeth) was sent back as not fitting the character. Look up how the author draws this
+person angry before using any strong face. For a restrained fighter that meant `clench`:
+- **Eyes narrower, not wider.** Lids pressed flat onto small irises (`open` .56 to .70, `pupil` .55 to .64), brows thick, steep and almost
+  touching the lids, two or three short creases between the inner brow ends, not on the forehead.
+- **Mouth**: a wide, squared slit, barely parted, a little lopsided. One plain band of upper teeth, a slightly darker band below, dark
+  corners. No lines between teeth: they read as piano keys at phone size.
+- **Chin down**, so he glares from under the brow. A low camera already lifts the chin; take about 10 degrees off the head.
+- **Play it**: widest on the hit, jaw set about four frames later, held for eight, then calm over seven. Calm faces must switch `clench` off.
 
 ## The approved flat features
 - **Eye**: black lid stroke, flat white with one flat lid shadow, iris cut off by the lid, two flat iris tones, one small highlight (or

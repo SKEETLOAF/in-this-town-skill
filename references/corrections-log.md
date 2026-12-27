@@ -228,6 +228,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "the script doesn't work, we need to make an analysis of the chapter" | Analysis first, then the script. `story-and-format.md` |
 | "the camera work could be better for cinematography and immersion", then "jumps WAYY too much ... motion sick" | Few cuts, and no camera flying about on its own. `directing.md` |
 | "perspective that really follows his movement so that he looks like he's moving fast, long strides ... he's using sorcery" | The still camera was wrong too: ride with him, leap instead of run, let the magic drive it. `directing.md`, `motion-and-cloth.md` |
+| "his gritting teeth angry face just needs some polish, and to be more fitting of Chihiro" | Take a strong face from the author's own panels of that person, not from the stock list. `faces-and-eyes.md` |
 | "You can use multiple angles ... you had so many cuts that it looked like a soap opera" | Angles are fine, cuts are rationed: about two in four seconds, each for a reason. `directing.md` |
 | "[the phrase] doesn't need to be said twice and should have a good hook" | Once, as the hook. `story-and-format.md` |
 | "reference the manga in the storyboard and still have creative insights" | Page, keep, add, for every shot. `directing.md` |
