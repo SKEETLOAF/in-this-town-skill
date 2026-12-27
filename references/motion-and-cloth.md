@@ -64,6 +64,56 @@ counter-swing (30 degrees walking, 58 running, elbows 16 or 80), chest leans 4 d
 starts and stops. The body turns to face along the path. An `upper` pose can override arms and head (carrying something while
 walking).
 
+## Flow: why code animation looks choppy, and the cure
+Owner, on a fight whose staging they liked: "The way things move around losses smoothness and gets choppy rather than having burst or elasticity".
+Measured on screen, pixels per frame, four causes showed up. Look for them first:
+1. **Easing between every pair of keys.** Each key becomes a full stop. Run one monotone cubic (PCHIP) through all keys instead: it hits every
+   pose on its frame, keeps its speed through poses on the way, and slows only where the direction turns.
+2. **Solver noise.** A step-search arm solver lands a degree or two off, differently each frame. Tighten its last step and smooth the solved
+   angles with a small 1-2-1 filter; let the prop follow the hand.
+3. **Camera shake near the frame rate.** A shake that flips direction every frame reads as stutter. About one swing in five frames, dying fast.
+4. **Everything or nothing.** Thirty still frames, three fast, sixteen still. Holds must drift.
+
+Then add life, in this order:
+- **Shape of a hit**: slow build that is visible, 3 to 4 frame burst, overshoot 2 to 4 frames later, settle, then a slow drift until the next build.
+- **Springs on loose parts**: head, chest and the free arm follow the written pose on a second-order spring (3 to 5 Hz, damping about .5). Never on
+  the striking hand or on planted feet.
+- **Planted feet**: solve each standing leg so the foot stays on its spot from the frame it lands to the frame it leaves.
+- **Stretch and squash of the whole body**: 0.84 in a deep crouch, 1.17 as he leaves the ground, 0.80 two frames after landing, 1.05 on the way back.
+  Keep the volume. Short; it should be felt, not seen.
+- **A smear in the material of the story** (ink, water) behind him on the few frames that are really fast.
+- Characters move on every frame when the camera does. "On twos" only for drawn effects.
+
+Check with numbers: list how far head, hip and blade move per frame. A good line rises and falls in long waves; 34, 23, 34, 23 is shaking.
+
+## Swordplay: the body cuts, the arm holds on
+Owner, on a chain of cuts: "it moves too awkward for swordplay", "the arm kinda just flails". The arm had been keyed as an angle round the shoulder, in one flat
+plane, while the legs ran their own cycle. What fixed it:
+- **Write the fist and the blade in the frame of the turned chest**, not in the world. Then hips and chest carry the sword and the arm only opens and folds.
+- **Turn about 90 degrees per cut**, hips and chest together: sword side back before it, sword side through after it. Free arm goes the other way.
+- **Order**: foot, hips, chest, fist, tip. Before contact the blade trails behind the fist; it passes the fist at contact and runs on after it.
+- **Cut on a slant**, near side low to far side high or the reverse. A circle in one plane is a windmill.
+- **Time**: real continuous cutting is about .3 s of load, .2 of cut, .2 of hold. At 30 fps: 6 frames loaded, 4 of cut, 3 to 8 held. The held frames are what the eye reads.
+- **One long stride per cut**: push off, pass, land in a lunge, stay in it. No running cycle under a cut.
+- **The edge faces the way the blade travels.** Compute it from the tip's path, read backwards in time, so the wrist has turned before the cut starts.
+- **In the air**: tucked he spins fast, opened he hangs. The blade is cocked over the shoulder before it comes down.
+- **A held finish keeps the blade in profile.** Pointed at the lens it disappears.
+- **Film it from the sword side, throw the bodies away from the lens.** From the front, the people he cuts stand between him and the camera; from his
+  sword side they come from the far side and leave the frame. Swing round to the front only for the last pose.
+- **Dark figures in a dark room need a light band behind them**: paper screens, a doorway. Add it to the set before touching the lights.
+- **A hit-stop is three repeated frames on the contact**, added in the edit, so the shot itself never has to be rendered again.
+- **Block it bare first**: one body, one sword, flat shading, every frame. Under a minute, and all of the above shows. Men, ink and light come after it moves right.
+
+## Arms: treat the block as a forearm
+Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
+track too much." Block characters have no human shoulder. Good block animators let joints travel.
+- Keep where the hand is and how the forearm lies. Take about two thirds of the bend out of the elbow and turn the whole arm that much instead.
+- Slide the arm's top end off the socket so the hand still lands where it was. Limit the slide to about 0.8 stud, so it still reads as attached.
+- A raised or reaching arm leads out of the socket by about a quarter of a stud along its own direction.
+- What the angles cannot reach, the slide can: a sword hand gets up to 0.45 stud of extra reach.
+- Do this in one place, where a pose is applied. Every old pose and every solved hand then gains it for free.
+- Judge the silhouette, not the anatomy: one line of action, limbs clear of the body, a 2 to 4 frame snap, an overshoot, a hold that still moves.
+
 ## Hands without fingers, and props
 - A small iterative solver finds arm angles so the block hand lands on a point in the character's rest space (fist on hip, hand to mouth).
 - A held sword passes **through** the fist: guard tight against the front face of the block hand, pommel coming out behind. Never stuck

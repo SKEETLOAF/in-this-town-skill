@@ -2,16 +2,18 @@
 
 Use these six optional skills with the [Blender recap workflow](https://github.com/SKEETLOAF/in-this-town-skill/blob/main/SKILL.md). The original skill owns the story, character designs, cel look and production order. Choose the craft that can answer the question in front of you.
 
-**For a recap**, get the script approved first. Time the action to the recorded words, compose for a vertical 9:16 frame and get the stills approved before animating those shots. Follow the recap skill's background Blender workflow. Apply the game examples to staging and readability. Skip gameplay, Studio and input checks when producing a rendered video.
+**For a recap**, get the script approved first. Time the action to the recorded words and compose for a vertical 9:16 frame. Show stills or a short test of the hardest scene for approval before the full render. Follow the recap skill's background Blender workflow. Apply the game examples to staging and readability. Skip gameplay, Studio and input checks when producing a rendered video.
+
+For camera and story references, see the [companion guide](https://github.com/SKEETLOAF/in-this-town-skill/blob/main/companions/README.md). The recap skill takes priority when guidance differs. These six add-ons live separately from the companion copies.
 
 | Open | Try this on one shot |
 |---|---|
 | [Directing](Skills/craft-directing/SKILL.md) | “The narrator says the lift is empty. Let the viewer notice the rope move before the deckhand does. Keep the line exactly as written.” |
 | [Modeling](Skills/craft-modeling/SKILL.md) | “Check the winch silhouette in the vertical crop. Can we see the rope path and the character's grip at phone size?” |
 | [Animation](Skills/craft-animation/SKILL.md) | “Time the first tug to the recorded word. Make the second one pull the wrist before the shoulder. Check the sleeve after the arm stops.” |
-| [VFX](Skills/craft-vfx/SKILL.md) | “Compare spray on and off. Keep the wet glint if it helps us count the tugs without losing the face.” |
+| [VFX](Skills/craft-vfx/SKILL.md) | “Compare spray on and off. Can we count the two tugs from the way water leaves the rope without losing the face?” |
 | [Cutscenes](Skills/craft-cutscenes/SKILL.md) | “Check the cut from the glove to the reaction. Match the rope direction and keep the knock audible across the cut.” |
-| [UI and UX](Skills/craft-ui-ux/SKILL.md) | “Review the caption placement with the platform controls visible. Keep the words clear of the eyes and rope.” |
+| [UI and UX](Skills/craft-ui-ux/SKILL.md) | “Keep the captions centered at 68.5% down the frame. If they cover the eyes or rope, reframe the shot. Check again with the platform controls visible.” |
 
 ## Use the skills
 

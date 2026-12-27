@@ -1,93 +1,143 @@
-# Story and format
+# Story, script and format
 
-## Format numbers
-These are the targets the owner works to. Most come from the shared baseline of the short-story format, not from our own finished
-videos, because there are none yet. The last column says what our files actually show.
-
-| Item | Target | Shown in our files |
-|---|---|---|
-| Frame | 1080x1920, 30 fps | yes, every render script |
-| Clock | the voice track; every event is anchored to a spoken word | word times exist for one test narration |
-| Shot length | median about 1.4 s | no: the two test shots are 3.4 s and 2.34 s hero shots |
-| Field of view | 55 to 70 degrees | no: the test shots use 38 and 46 (vertical). Not settled, see below |
-| Hook | a face large on screen by 1.5 s | not tested |
-| Captions | 1 to 3 words at a time, about 68 to 69 percent down the frame | no caption code exists yet |
-| Safe box | x 120 to 900, y 240 to 1260 (pixels, origin top left) | not checked by any script yet |
-| Loudness | about -15 LUFS | no audio mix exists yet |
-| Approval | script first, then stills, then the render | followed for stills and one clip |
-
-Field of view: the 55 to 70 figure describes a wide "player camera" travelling through a place. The two approved-looking stills were
-composed as illustration-like hero frames with a longer lens. Which one the episodes use is an open question for the owner; do not
-assume either.
-
-Safe box in practice: keep faces, hands holding props, and anything the sentence is about inside x 120 to 900 and y 240 to 1260. The
-bottom third below y 1260 belongs to captions and the platform's interface.
+One part has been scripted, voiced, animated, captioned and mixed (106.5 s). A second has its main fight finished and approved, and its script in revision. What follows is what those two taught.
+Lines marked *in test* have not been judged by the owner yet.
 
 ## What a recap is here
-The owner reads a work (so far the trials used characters from *Kagurabachi* and one character from a picture the owner supplied) and
-the short retells a part of it in the "In this town..." voice: a narrator states a strange fact of the world as if it were normal,
-then tells what happened to one person because of it.
+A character from inside the story tells it to us as if the strange thing about their world were normal. It is told, not re-enacted: the
+viewer should feel a person is talking to them the whole way, with pictures that prove what is said. There are two kinds, the owner's own
+D&D campaign and media they have read. Both must be true to the source.
 
-A shape that fits a recap (this is a proposal, not something the owner has approved on a real script):
-1. **The rule of that world**, first line, said flatly. One sentence the viewer can see.
-2. **The person** it lands on, with one concrete detail.
-3. **What it cost them**, small then large.
-4. **What they decided.** A recap ends on a decision or a reveal from the source, not on an invented twist.
-5. **The line that makes someone want the next part.**
+**The style is the voice, not the first line.** "In this town" states the place as rules, flatly:
+- It is in the first or second line of every part. A sequel may open by finishing the last part's open line, and then state the town's rule.
+- It comes back rarely: about once near the start and once near the end of three minutes, each time with a new rule. Never twice in the same scene.
+  When a second rule would follow the first, show it and say nothing: "Some people printed flyers about it.", then a shoe comes down on one.
+- Between the rules sit asides to the viewer and lines said inside the story.
 
-Rules for the script file:
-- One sentence per line. Every sentence must be showable; if nothing can be seen, rewrite it.
-- Names and exact numbers beat vague words. Write numbers as words so text-to-speech and captions agree.
-- Do not add story the source does not have. Do not add gear or characters because one reference shows them.
-- Estimate length before recording. The one test narration (a public-domain folk tale, used only to test timing) is 71 words in
-  23.1 s, about 3.1 words per second with a slow synthetic voice. A human read is usually faster; measure, do not assume.
+## Getting the story right
+1. **Read the part itself.** Summaries, wikis and memory miss details and invent others. The drawn page wins.
+2. **Play it back** as a plain list of what happened, in order, with who was there. The owner corrects the list before any writing.
+3. **Mark gaps** as questions to the owner. Never fill them by guessing.
+4. **Every script line points to the list.** A joke, an opinion or a conclusion may be ours; mark it as ours. Events may not.
+5. **Explain a power where the source explains it.** Until then, show it working and let the viewer wonder.
+   An explaining line (who the father was, what the swords are) plays over a movement that began in the shot before: the falling sword
+   becomes the falling hammer. When the script changes, check the finished shots against it again.
+6. **Story only.** No rules, dice, levels or stats.
 
-Checkpoint: show the owner the script, the estimated length, and the list of characters and places it needs. Build after their yes.
+## The script
+**Shape that worked for a part**
+1. The hook, then the town's rule. In a sequel the hook answers the last part's final line.
+2. What the rule costs people, so the lead has a reason to go there. Then the person beside them, through one concrete habit.
+3. Ordinary life, light, with the world explained in passing in two or three plain lines.
+4. The thing the climax needs, planted while life is still calm.
+5. The turn. What it meant to the narrator, then what it cost.
+6. An open line that the next part answers. Not a closing joke.
+
+**The first five seconds** are planned on their own, words and picture together, before the rest:
+- **The very first frame already shows the thing going wrong**, clear and moving. No white, no black, no calm moment before it. A fade that joins the
+  loop belongs to the end of the film. A face or eye fills the screen within 1.5 s.
+- The first line is a statement only this person could make. The second one twists it.
+- By second five there is a question the viewer has and nobody has answered.
+- *In test:* a first line that puts the viewer inside ("you"), instead of one that starts with a stranger's name or facts.
+- State a time jump right after the hook, plainly, counted from the event the viewer knows.
+- A provoking question works, best when it is a line the character really says in the source: fans recognise it, newcomers are challenged, and it
+  pays off when the scene arrives.
+- **Loop it.** The last line and picture lead into the first. Example: his eye goes out in the dark on the last word; the same eye, same size,
+  same place, opens on the first.
+A detail that does not feed the hook or its scene's main idea is cut, however good the joke.
+
+**Who speaks**
+- The narrator is that part's lead and carries it to the last line. The ending is never handed to a stretch of dialogue.
+- **Other people are reported.** "He asked if I could live with that. I said I didn't know." The narrator passes on what was said and adds what
+  he thinks of it. That is what makes it a recap and not a scene with subtitles.
+- A second voice drops in once or twice in a part, one line each, where hearing it is worth more than being told. The approved first part had one
+  voice; a second script with four voices and 52 lines was sent back.
+- The narrator speaks inside the scene only for lines that are events themselves: calling a sword's name, a dry word on entering.
+- In the script file, lines with no name are the narrator's. Name only the others.
+- A new person gets who they are to the narrator and one habit before they do anything in the plot.
+- When a voice is new, its owner is on screen from the first word.
+
+**Nudges: let the viewer catch something**
+Two to five small remarks per part that reward attention. The narrator says them in passing and moves on; nobody explains.
+- *A detail*: "You've seen that hat before."
+- *A reading of a person*: "He jokes around a lot. So when he stops, you notice."
+- *A contradiction he admits*: he repeats his father's rule about swords, then, "And yeah, I know what I was holding."
+- *A callback that has turned*: "guess who feeds them" as a joke in one part, "guess who feeds them now" after a fight in the next.
+- *A look*: "They're monsters," says the boss. "He was looking right at me when he said it."
+Rules: true to the source, one sentence, opinion marked as ours in the source list, and never a theory the story has not earned.
+
+**Line by line**
+- One sentence per line; something to look at for each. If nothing can be seen, rewrite it.
+- The narrator comments, not describes. The picture already shows the shirt; the line is what they think of the shirt.
+- A joke lands harder as a pair: say it once, then turn it.
+- Check every "it", "he" and "they" against the line before. Moving a sentence often breaks one.
+- Read aloud. A comma is a pause to a voice; numbers are words.
+
+**Length.** 180 seconds is the ceiling, not a target. About three words a second with silences. Time the silent action too. If it does not
+fit unhurried, split the part; do not speed the reading up.
+
+## Keeping it fresh
+The owner's standing aim: better, more immersive, more impressive, and closer to the recap style each time, "without redundancy or
+staleness". Check before the script goes to the owner, and again on the edit:
+- **Say it or show it, once.** If the picture proves a line, cut the line or make it an opinion. If a line has told us, the shot shows
+  what the line left out.
+- **Each shot changes something.** Write the sentence the viewer would say ("they have lost their nerve"). Two shots with the same
+  sentence become one.
+- **No trick twice in a part.** One white-out, one match cut, one run at the lens, one leap. A second leap was cut from a fight because the first
+  had already done its job.
+- **Never the same opening twice in a series.** Keep the phrase; change what it does (a boast, a warning, a joke, a price).
+- **Loud needs quiet.** After every big beat the next one is small: a drop of water, a bird, a friend listening.
+- **Threads, not repeats.** One object or sound that changes meaning each time it comes back holds a part together better than any
+  transition. (Orbs of water: first wonder, then what the cuts leave behind, then one drifting out of a dark door.)
+- **Compare with the last part.** Name one thing this part does that the last could not.
+
+## Homage
+People who know the work should feel seen; people who do not should lose nothing. Put a few real things in every part: a line the character says, a
+panel's composition, an object (a fish on a stick, a hilt over a shoulder, a certain hat). Re-read the pages before staging each place; memory
+turned a bridge into a gate once.
+
+## Cohesion
+- Every jump between ideas gets a bridge in words **and** picture. A chain that works: "thirty-eight months since that day" over the memory, "it left me
+  this scar" as the young face becomes the older one, the mirror, "so every morning", he turns away, a train window, "this morning, I finally had a
+  lead", and the camera leaves the train and comes down into the street on "In this town".
+- Open on what was lost, but do not name it. "That day" and "I lost everything" make a new viewer ask and a reader remember. Name it a few lines later.
+- Each cut hands over something: a direction of movement, a shape, a colour, a sound or a question.
+- One map per place. Decide where the door, the hero and the others are, and keep the camera on one side of that line.
+- The way a place sounds changes when the story does. A room can go under water when a power opens, and come back dry when we leave.
+- Motifs belong to someone. Give the hero's power one material, one shape and one sound, and nobody else may use them.
+
+## Format numbers
+| Item | Value | State |
+|---|---|---|
+| Frame | 1080x1920, 30 fps | used |
+| Length | up to 180 s | owner's ceiling |
+| Hook | a readable face large on screen in the first 1.5 s | used |
+| Captions | manga lettering that pops with the word, one fixed centred spot 68.5 percent down, 1 to 3 words | approved |
+| Lens | about 30 to 50 degrees vertical for people; wide (over 70) only for a reason | used |
+| Shot length | talking parts about 1.4 to 3 s; a fight shot may hold one camera for 3 to 4 s | in test |
+| Loudness | -15 to -16 LUFS, peaks under -1 dB | used |
+| Safe box | faces and key props inside x 120 to 900, y 240 to 1260 | used |
+
+If a caption covers eyes or a prop, reframe the shot. The words never move.
 
 ## Voice and word times
-The voice is recorded or synthesised first. Everything else reads a word list:
-
-```json
-[["In", 0.09, 0.201, false], ["this", 0.201, 0.381, false], ["town", 0.381, 0.921, true]]
-```
-
-Each entry is word, start, end, and whether the sentence ends there. For the test, an operating-system speech synthesiser wrote the
-audio and reported the position of each word as it spoke; ends were taken from the next start. Any tool that yields word starts works
-(a forced aligner on a human recording is the likely final route; not chosen yet).
-
-Uses of the list:
-- **Shot boundaries** fall on word starts, usually the first word of a sentence or the word that names what appears.
-- **Lip sync**: `Actor.say(words)` turns each word into mouth shapes spread across its duration (`faces-and-eyes.md`).
-- **Acting beats**: a pose change lands on the stressed word, so its wind-up starts about 0.1 s earlier (`motion-and-cloth.md`).
-- **Captions**: groups of 1 to 3 words, shown from the first word's start to the last word's end.
+The owner records or generates the voice. **The recording is the script**: where it differs from the page, follow the recording. Get a start
+and end for every word and hang everything on that list: shot boundaries on word starts, a pose change on the stressed word (its wind-up
+about 0.1 s earlier), mouth shapes across the word, captions from first start to last end. A system voice is a timing guide only and never
+stays in a final. Give each line a mood note and a silence length.
 
 ## Shot files
-One Python file per shot. Each exposes a duration in seconds and a build function that receives the scene and the first and last
-frame. A runner imports the file, starts a clean scene, calls build, and renders the frames it was asked for.
-
-```python
-"""Shot c01: the hero in the night river, blade low."""
-DUR = 3.4
-def build(scene, f0, f1):
-    look(scene, shade=(.34, .38, .62), rim=(.50, .80, 1.05), rim_dir=(.80, .75, .10))
-    cam = camera(start, aim, fov=38, roll=15)        # keyed at f0 and f1
-    hero = get_character('hero'); actor = Actor(hero)
-    actor.key(-1, pose_a); actor.go(.80, pose_b, dur=.46, over=.05, antic=.08)
-    actor.idle(1.75, DUR + .6, amp=.55)
-    bake_follow_through(hero, f0, f1, wind=(.016, .010, .002))   # always last
-```
-
-Conventions that kept shots cheap to change:
-- Frames are local to the shot and start at 1. Times in the acting calls are seconds from the start of the shot.
-- Key a pose slightly before time zero so the shot opens in motion, and let idle run past the end so it never freezes on a cut.
-- Approve the still first, then animate so the move **ends** on that exact frame.
-- Camera moves are two keys with linear interpolation; a slow push of a few tenths of a stud is enough for a hero frame.
-- Bake cloth and hair after all acting is keyed, never before.
+One function per shot: it receives the scene and a clip, places people, keys them and sets the camera. Frames are local and start at 1.
+Key a pose just before frame 1 and let idle run past the end, so nothing opens or closes frozen. Cloth and hair are baked last. An edit
+list says which scene frame each film frame shows.
 
 ## Checklist: story stage
+- [ ] The town's rule is in the first two lines, and the refrain returns with something new.
+- [ ] Every event is in the source; every invented opinion is marked.
+- [ ] The first five seconds have their own plan: movement, a face, an open question. Frame 1, looked at alone, shows trouble.
+- [ ] Every sentence brings something new to see that happens on screen; no shot only explains.
+- [ ] The last line is part of the story, never a question to collect comments.
+- [ ] The narrator has the last line, and it is open.
+- [ ] The freshness list above was run, and something was cut because of it.
+- [ ] The estimated length includes the silent action and is under 180 s.
 - [ ] The owner approved the script before anything was built.
-- [ ] Every sentence has something to look at.
-- [ ] Word times exist and were checked by ear at three places (start, middle, end).
-- [ ] The first 1.5 s puts a readable face large on screen.
-- [ ] No shot is planned longer than about 3 s without a visible change.
-- [ ] Faces and key props sit inside the safe box in every planned still.

@@ -1,0 +1,131 @@
+# Directing: from pages to shots
+
+How a scene is planned, criticised and staged. Built on four versions of one hall fight. The owner passed the fourth: "there's always room for
+polish but I think this can do enough for now". The earlier ones failed for the reasons given here.
+
+## The process
+1. **Study the panels.** For each: who faces whom, where the camera is, what the one idea is. Pick the few that carry the scene and invent the links.
+   Do not go panel by panel.
+2. **Say why the last version failed**, if there was one, before writing the next. Never patch an old or rejected clip into a new cut.
+3. **Write the direction** with the strongest model at high effort. Per shot: purpose in one sentence, staging with positions, one camera
+   move, a table of frames, each contact (who, where, frame), what hands over to the next shot, sound.
+4. **Have a second reader attack it**, one who did not write it. Ask for arithmetic: field of view against positions, what hides what, speeds,
+   which beats are too short to read, where a viewer swipes away. Ask for at most twelve changes with exact numbers.
+5. **The owner's word beats both.** A plan that is clever and not what they described is wrong.
+6. **Block before polish.** Render two dozen small frames per shot on one sheet. Fix staging there; it costs a minute.
+7. **Then full size**, drawn layer, sound, frame-by-frame check.
+
+Test each shot with: *what does the viewer say?* One sentence. If it takes two, it is two shots; if none, delete it.
+
+## Action that lands
+- **Every flashy move has a target, a contact and a result.** Without a hit, hang time is floating. With one, it is the best moment of the scene.
+- **A hit and what it does stay in one shot, from one camera.**
+- **Five parts to a big cut**: ready, contact, freeze, part, fall. Proven lengths at 30 fps: coil 24 frames, stroke 3, freeze 7 to 16,
+  parting 10, falling 20, stillness 10. The impact frames fall on the *parting*, not on the swing.
+- **Point the camera along the cut.** Halves that separate toward and away from the lens cannot be seen to separate.
+- **The line comes first, then the force.** A thin line through each target during the freeze tells the eye what is about to happen.
+- **Weight is preparation and recovery.** A crouch before the spring, boards that dip on landing, a body that stays down a moment.
+- **Every move starts from the end of the one before.** Write a fight as one line of swings, a figure of eight: up, down, up. Where one cut ends is already the
+  wind-up for the next. A flip is never a jump of its own: it is a rising cut that landed on somebody and kept going.
+- **Nobody walks between two cuts.** He explodes off the last pose and the travel has hits inside it. He surges and cuts, surges and cuts: about 3 units
+  a frame between cuts, half that while the blade is in somebody. One cut every 8 frames at 30 fps, three men to a cut (near, middle, far). A cut every 6 frames
+  from a man running at a constant speed looks like flailing. How the body does it: `motion-and-cloth.md`, Swordplay.
+- **Thrown men leave the way he came.** Give them little forward speed, or they ride along with the camera and hide him. Never toward the lens
+  during a wind-up. Marks made at speed are thin and gone in 3 frames.
+- **A burst of speed is over before the eye catches it**: a held coil, then gone in 2 to 4 frames, with only his trail and the men already hit left to see.
+  A slow leap at the lens is not speed.
+- **A power that wraps a body keeps moving**: it whirls round him and gathers until he goes. Standing still inside it looks stale.
+- **The way out of a big moment is caused by the character**: a push into the eyes, or the coat and the power's trail sweeping the picture. Not a cut to black.
+- Give targets room. Overlapping men read as one shape, and the nearest one hides the rest.
+- After the action, one still beat. Nobody else standing.
+
+Example that came straight from the owner's description: he bursts through the crowd cutting, slides in low, cuts one man open from below,
+and that swing carries him up and over. He hangs upside down while one downward slash passes through all of them, everything holds, they part, he drops and lands.
+
+## A hit in colour leaves a mark
+A blade that passes and a body that flies is only half a hit. In normal colour every man the blade touches gets both, on the same frame:
+- **A gash.** Flat black, tapered, along the blade's own path across the clothes. It is fixed to the body and stays on it.
+- **A spurt.** Five to ten solid tapered streaks out of that gash, already long on the hit frame, thrown the way the blade was going, with a few drops off the
+  tips. They let go of him and close up in about half a second. Loose dots or streams that build up slowly read as dust.
+Black ink only, no red, no flesh. The body stays whole; parting belongs to the silhouettes below. A man thrown by a wave and not by the blade gets neither.
+
+## The split is black and white
+From the impact until the bodies are gone the picture is flat silhouettes: two frames white on black, then black on white. Cut bodies never appear in
+normal colour. Same shot, same camera, so it reads as one event.
+- Swap every material for a flat one at render time. Keep the outline hull in the ground colour, so overlapping figures are separated by a
+  thin line. Hide pillars and props.
+- Open a clear gap between the halves quickly, then let gravity take over.
+- Show **both** halves. The top flies, the lower half stands a moment before it folds. If one half is missing the cut does not read.
+- Never squash bodies flat on the floor; it looks funny. When a half lands it becomes liquid: slumps in a few big merged shapes, throws a few round
+  drops, and is gone in about ten frames. Few big shapes, or it turns to gravel.
+- Give colour a reason to return: the hero flicks the blade clean, and the world comes back on that frame.
+- Use the inverted look rarely: the few heaviest hits of a scene.
+
+## A name and a draw
+A power's first call is a sequence, not a pose. The page cuts it like film, and so should we:
+1. **The hilt at the lens.** Low camera, wide lens, face behind it, eyes shut. The hand lands on the grip; the eyes open on that hit.
+2. **A strip.** Black above and below, only collar and mouth. The name. Drops of water cross the black.
+3. **The steel, close.** The seal breaks with a click, the blade creeps, the material of the power wells up off it. A held breath. Then it goes in
+   three frames.
+4. **The full figure**, arriving with an overshoot.
+One medium shot that tries to hold all four has no size, no secret and no release.
+
+## A killing blow as an ending
+1. Close on the face, nearly black, only the eyes lit. The line begins.
+2. The camera falls back and down in one long move and becomes the victim's eyes: his own lapels at the bottom of the frame.
+3. The blade goes up slowly, then he coils and carries it out to the side while the line ends. Sound drops away for a few frames.
+4. Four frames of strike: one wide flat sweep at neck height, across the victim's eyes. **A finishing cut is an arc, not a stab.**
+   The mark is swept from the real blade: take points along the steel on every frame, join them in the space in front of the lens, and only then
+   project. It starts at the guard, leaves the frame where the blade does, and the same path stays for three thinning frames on black. A crescent
+   drawn by hand on top never matches the hand that swings.
+5. White on black, from the side, almost stopped. The arc still hangs in the air, the head leaves along it, he holds the long follow-through, and the
+   spray opens like a fan. Shapes only: no colour, no wound. The drops hit the lens and run together until the frame is white. Keep the camera's orbit
+   short, or the body in front hides him.
+6. The white is the next scene's light.
+
+## Memories
+Give each about a second and a half, at normal speed, and let the narration run over them. Pass from one to the next like ripples in water. Enter and
+leave through something that matches: white light that turns out to be fire, a pupil, a mark on the skin.
+**From a face to the same face older:** do not dissolve two whole faces, it gives two heads at once. Go in on the one thing both share (here the cut on
+the cheek) until it nearly fills the frame, dissolve there with that thing in the same spot at the same size, then pull back from the older face. A memory can also return inside the
+present: one change, once. **Count the transitions in a row.** Memories, then a face growing older, is already a lot;
+after that the mirror is only a mirror and the next scene is a plain cut, best on the same pose. Three-frame flashes only announce that there are memories.
+
+## A step back in time in the middle of a fight
+Leave and come back on the same grip. The blade comes down and the next frame is the father's hammer coming down in the same arc. He lifts the finished
+sword out of the water, steam shuts the picture, and it opens on the son holding his sword in the same hands at the same slant, sliding it home. No
+caption has to say "years later". A list (six famous swords) gets one device, repeated: a blade passes the lens, the next sword is behind it, about
+half a second each, each with its own colour. The last one passed is the one in his hand.
+
+## From a person to a place
+Do not cut from a face to a town. Start on the face, slip to the other side of the glass while the framing stays the same, pull straight back until the
+train is small on its bridge, and sink into the street as "In this town" is said. The people the line is about walk in from below. Let an object from the
+next line (a flyer) fly into the lens and fall away in the next shot.
+
+## Liquid powers
+A spirit is a material first and an animal second.
+- One merged body with round veils; pattern lines only inside the shape. No loose strands, no points.
+- It swims by kick and glide and never stops moving.
+- It stays behind the action. One liquid shape touches the hero at a time, and nothing crosses the face.
+- A clear white gap round the hero's head keeps the picture from looking jammed.
+- A cut leaves a curved sheet that thins and becomes a few orbs hanging on the same curve. They can fall later and become something.
+- Build: metaballs re-meshed every frame for bodies and drops; soft sheets with rounded, lobed hems for veils; a dragged rope for the veil's path.
+- The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
+
+## Cuts and places
+- Let movement or material carry the cut: water covers the lens and tears open on the next shot; a drop of ink goes to black and runs down
+  off the next one; the hero runs through the lens and his colours slide away on a quiet sky.
+- One drawn wipe per cut, made of the same stuff as the scene.
+- Time jumps are match cuts: same head, size and angle.
+- After violence, cut to something that does not care: birds on a wire.
+
+## Drawn layer
+Export where blade, hands and props sit on screen for each frame, then draw from those points. Draw only what the camera cannot film: a band
+of ink across a hall, a line, a wipe, captions. New drawing every second frame, camera on every frame. No stars, speed lines or glints as decoration.
+
+## Checklist: direction
+- [ ] Each shot has one sentence, one camera move, and hands something over.
+- [ ] Every contact names who, where and which frame, and on that frame nothing hides it.
+- [ ] Key poses are recognisable as black shapes at thumbnail size.
+- [ ] Someone other than the writer attacked it, and it changed.
+- [ ] Nothing in it repeats a trick already used in this part.

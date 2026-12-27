@@ -29,8 +29,12 @@ Never use the owner's open Blender session. All work runs in background processe
    jobs that all try to build the same character waste the gain.
 3. **Split frames across processes.** Three processes for a clip, four for sheets. Each builds the same scene and renders its own
    frame range.
+   **Several scenes at once.** When the stills are approved, one planner writes a shot list (frames, line, movement, still) and one brief; one agent
+   animates each scene in its own file; the planner reviews, polishes and joins. Start this only on the owner's yes, asked for each job. All
+   agents together stay under the machine's limit of render processes.
 4. **Stills at half size.** A 50 percent still answers framing and pose questions.
 5. **Frame step for motion checks.** Render every 12th frame first; render everything only when that looks right.
+   Flat things lying on each other (print on paper) need a clear height difference, or they flicker once the camera moves; look at them in single frames.
 6. **Filter the log.** Pipe Blender's output through a filter that keeps errors and your own marker lines.
 7. **Give every process a timeout** (about 100 s for a still, longer for clips), so a hung build cannot block the batch.
 8. **Preview outside Blender** whenever the maths can run in numpy (eye cards, muscle maps, shirt prints).
@@ -114,8 +118,18 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] Lip sync checked on three words; mouth closed on m, b, p.
 - [ ] No purple cast (glow blended in planar RGB).
 - [ ] Shot changes fall on word starts.
-- [ ] Captions (when they exist) are 1 to 3 words, about 68 to 69 percent down, inside the safe box, in sync.
-- [ ] Loudness (when a mix exists) is about -15 LUFS.
+- [ ] Captions are 1 to 3 words, in the one fixed spot, in sync, and cover no eyes.
+- [ ] The lists in `directing.md` and `sound.md` pass.
+- [ ] No shot repeats another shot's job.
+- [ ] For each key frame, everything the direction promises was named and pointed at (both halves, every man, the prop in the fist).
+- [ ] The speed list has no shaking and no dead holds (`motion-and-cloth.md`, "Flow").
+
+### Before the owner sees a whole film
+- [ ] One edit list names every frame of the film; it reports how many are missing (must be none) and the exact length.
+- [ ] Every caption is really drawn: compare a frame in the middle of each line with the same frame before captions. Frames made before a fix keep
+      the old fault, so remake every shot the fix touches.
+- [ ] No freeze, no black gap that was not planned, no single-frame flash. Each big jump inside a shot was looked at and is a move, not a fault.
+- [ ] One contact sheet of the whole film, a picture about every two seconds, read from start to end without sound: the story is clear.
 
 ### After the owner responds
 - [ ] Their words are in `corrections-log.md` today, with the rule they become.
@@ -123,19 +137,9 @@ The character sheet uses rig yaw of -10, -38 and 160 degrees for the three body 
 - [ ] The same frame is shown again after the fix.
 
 ## Open / not settled yet
-- **Eye library**: test run. Bare, natural, winged, doll and feather lashes are approved; the redrawn lashes, the lid shapes, the
-  masculine set and the pupils have not been signed off. Existing characters keep their eyes until the owner picks.
-- **Hair motion**: works in one test clip (sprint, stop, gust); not signed off.
-- **Fitted clothes**: direction given, first version built, not signed off.
-- **Cape follow-through settings**: retuned with a back plane and tested in one clip; not signed off.
-- **Field of view**: target 55 to 70, test shots use 38 and 46. Needs an owner decision.
-- **Shot length**: target median about 1.4 s; nothing has been cut to that rhythm yet.
-- **Captions, safe-box check, loudness, music, sound effects**: no code exists.
-- **Voice**: only a synthetic timing test. The final voice and how word times will be obtained are not chosen.
-- **First recap story**: not chosen. No script has been through the approval gate.
-- **Stock background cast and the talking-face test**: made before the flat cel style was approved; not re-rendered in it.
-- **Drawn nose types**: a nose-type sheet was sent by the owner; only the wedge-and-dot and one grown man's nose exist.
-- **Uniform scale on two trial characters**: should be replaced by the height option that keeps the head size.
-- **Muscle definition**: built for future use; the owner said muscles are not the focus.
-- **Whether the Blender kit is published**: undecided.
-- **Licence for this repository**: not chosen.
+- **Eye library**: bare, natural, winged, doll and feather lashes are approved; lid shapes, the masculine set and the pupils are not.
+- **Fitted clothes** and **cape follow-through settings**: in use, never formally signed off.
+- **Sliding arms, liquid creatures, the water acoustic**: in the approved fight, not yet used elsewhere.
+- **Supporting cast's hair**: rebuilt to the hero's method after a rejection; waiting for the owner.
+- **Voices of the supporting cast**: described, not recorded.
+- **Whether the Blender kit is published**, and a **licence** for this repository: undecided.
