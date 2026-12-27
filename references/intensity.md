@@ -10,10 +10,10 @@ Read this before animating any beat. Nobody should have to ask for a smear, a cl
 |---|---|---|---|---|---|---|
 | 0 still | talk, grief, waiting | small: eyes move first, a late blink | breath, hair, cloth only | locked, eye level | long holds | room tone |
 | 1 walk | travel, a decision | brows a little lower | weight and overlap, no smear | slow push | even | steps, cloth |
-| 2 drive | a run, a drawn weapon | focused: lids lower, mouth flat | frayed edges on the fastest limb | follows, lower and closer | faster steps, one short hold | wind on the coat |
+| 2 drive | a run, a drawn weapon | focused: lids lower, mouth flat | weight and stride, no smear | follows, lower and closer | faster steps, one short hold | wind on the coat |
 | 3 threat | the coil before a strike | eyes narrow, pupils small, face falls into shadow | lowest pose, everything stops, one part still moves | cut in on the eyes, or an inset strip of them | the longest hold in the scene | sound drops away |
 | 4 strike | the hit itself | teeth, or a shout if someone else is in danger | limb and coat turn to ink; the weapon is a crescent | low, tilted, wide; it lags, then catches up | 1 to 3 frames of travel | floor streaks, flecks, one hard sound |
-| 5 peak | once in a part | the same face, held | the whole body is ink, only face and blade hand stay sharp | hit and result in one frame | near-stop: 2 or 3 frames of pure black and white, then a held frame | silence, then the sound |
+| 5 peak | once in a part | the same face, held | the whole body is ink, only face and blade hand stay sharp | hit and result in one frame | near-stop: 2 or 3 ink frames, every one a new moment of the move | silence, then the sound |
 | after | always | back to 0: a breath, eyes close and open | cloth and hair arrive late | settles, stays | result happens *after* a pause | the late sound (it falls, it drips) |
 
 **A character's own ladder.** Decide it once from the source. A cold lead shows level 3 with an eye, not a scream, so his one shout means something. A loud character starts at 3 and is frightening when he goes quiet.
@@ -23,6 +23,10 @@ Read this before animating any beat. Nobody should have to ask for a smear, a cl
 - Does it feel weak? Fix the pose before it (lower, longer), then the reaction after it. Add effects last.
 - Does an effect have a source, a direction, something it pushes, and an end? If not, leave it out.
 - Is the face visible at the peak? If not, move the camera, not the face.
+
+**Earn it.** Owner: "if you just have smears on quick but normal movement, it looks messy, and unnecessarily overanimated". A smear says "faster than you can follow". Running is not that. Give ordinary speed dust, cloth and thin floor streaks, and save smears and ink for the blow the scene was built for.
+
+**An impact is a burst, not a freeze.** Owner, on repeated still frames: "that static freeze feel". During the ink frames the bodies keep moving, the camera is thrown back, and black and white swap. Order that works: flash, two ink frames, a dark struggle with sparks, one black frame with a crack of light, then the break with the biggest shapes, then colour with the target already flying.
 
 **How the smear works.** Every point of the body may lag behind along the path it really travelled; the trailing side lags most, in torn strands. It is geometry in the scene, so what is behind
 the body stays behind it. Never paint a smear on the finished frame: paint cannot know what is hidden. Strength is the lag in frames: about 0.8 a frayed edge, 1.6 a limb, 3 limb and coat,

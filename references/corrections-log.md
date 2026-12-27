@@ -151,7 +151,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 |---|---|
 | "Leave it in the black and white though for the slash impact, like when the silhouettes split rather than showing them normal and in split" | Silhouettes from the impact until the bodies are gone. `directing.md` |
 | "He like zips through, and springs into the air to perform a slash down onto them from above, before landing ... So he should kind of hover as he does the downward slash" | A hover is right when the cut happens during it. Replaces "hang time is short". `directing.md` |
-| "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms" | Arms slide off the socket. `motion-and-cloth.md` |
+| "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms" | Later corrected: pinned shoulder and real elbow by default. `motion-and-cloth.md` |
 | "the sounds are a bit rough, maybe not the sword stuff but the [power] and other environment sounds are eh" | Powers sound like their material and have weight. `sound.md` |
 | "be sure to update our in this town skill as we improve and things pass or update and evolve"; "It won't just update with fighting but the scripting, cohesion, the overall process ... without redundancy or staleness" | Guides are revised as a whole, old rules merged or removed. `SKILL.md` hard rule 10, `story-and-format.md` "Keeping it fresh" |
 
@@ -216,6 +216,16 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The kid ... is super deep for no reason" | Check the pitch of every word, the last one first. `voice-acting.md` |
 | "Just use the [original] speech and we'll replace it later" | Three repairs of one line is the limit. Put the recording back untouched and wait for a new take. |
 | "One thing to note, [the lead] is left handed" (after posting) | Check the sword hand and the sheath's hip on the source panels before posing anyone. `characters.md` |
+
+## Fight test and next script (2026-12-26)
+| Owner | Rule |
+|---|---|
+| "when using things halfway, it looks awkward" | Pinned shoulder with a real elbow, or a fully stylised rig. Never between. `motion-and-cloth.md` |
+| "the blade twists in his hand to an awkward hold after slashing down" | One grip from raise to finish. `motion-and-cloth.md` |
+| "You also overdid the smear frames" | Ordinary running gets no smear. `intensity.md` |
+| "that static freeze feel" | The hit keeps moving through its ink frames. `intensity.md` |
+| "Why'd he Mario jump lol" | Low, forward leap with both hands on the hilt. `motion-and-cloth.md` |
+| "the script doesn't work, we need to make an analysis of the chapter" | Analysis first, then the script. `story-and-format.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

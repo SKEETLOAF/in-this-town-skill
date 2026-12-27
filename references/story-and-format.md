@@ -26,6 +26,13 @@ D&D campaign and media they have read. Both must be true to the source.
 6. **Story only.** No rules, dice, levels or stats.
 
 ## The script
+**Analysis first, one page, before any line is written.** Owner, on a script that listed the chapter's facts in order: "we need to make an analysis of the chapter and recap the chapter in an entertaining yet accurate manner. Shouldn't overwhelm the user or bore the watchers with exposition".
+- What the chapter is about, in one sentence. The one question that pulls a viewer through it, and where it is asked again.
+- What is new here, and what earlier parts already told. Known things get one line or none; a retold past gets the new angle only.
+- Small details most readers miss. They carry the humour and the feeling.
+- A table from each line to its page, to check accuracy.
+- Then write linked sentences, each caused by the one before, and alternate heavy and light.
+
 **Shape that worked for a part**
 1. The hook, then the town's rule. In a sequel the hook answers the last part's final line.
 2. What the rule costs people, so the lead has a reason to go there. Then the person beside them, through one concrete habit.

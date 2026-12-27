@@ -103,7 +103,12 @@ Owner, on a run into a strike whose look they loved: "The steps are small and fe
 - **Effects need a cause.** Ink frames only on real contact; the target is shoved on the very next frame, then slides, tips and falls late.
 - **Review with every effect off first.** If it does not work bare, no smear will save it.
 
-*In test:* the owner has not judged the rebuilt move yet.
+- **A sword leap goes low and forward.** Both hands reach the hilt before the feet leave the floor, body on a diagonal, heels trailing. Upright, one knee up and a fist by the head made the owner ask "Why'd he Mario jump lol".
+- **Body before blade in the crouch:** cut to the side view on the last footstep, so the crouch, the push and the leap are one readable shot.
+- **Contact, struggle, break.** Steel meets steel and is pushed for about 7 frames, both bodies travelling, before the guard gives way. The struggle is what makes the break feel strong.
+- **A thrown body folds round the hit**, opens in the air, lands feet or back first and lets the legs fall late. A straight body falling flat is a plank.
+
+*In test:* the owner has not judged this version yet.
 
 ## Swordplay: the body cuts, the arm holds on
 Owner, on a chain of cuts: "it moves too awkward for swordplay", "the arm kinda just flails". The arm had been keyed as an angle round the shoulder, in one flat
@@ -123,15 +128,14 @@ plane, while the legs ran their own cycle. What fixed it:
 - **A hit-stop is three repeated frames on the contact**, added in the edit, so the shot itself never has to be rendered again.
 - **Block it bare first**: one body, one sword, flat shading, every frame. Under a minute, and all of the above shows. Men, ink and light come after it moves right.
 
-## Arms: treat the block as a forearm
-Owner: "The arms feel a bit too stiff to the shoulder constraint, try to treat the arms more like forearms rather than full arms, but don't lose
-track too much." Block characters have no human shoulder. Good block animators let joints travel.
-- Keep where the hand is and how the forearm lies. Take about two thirds of the bend out of the elbow and turn the whole arm that much instead.
-- Slide the arm's top end off the socket so the hand still lands where it was. Limit the slide to about 0.8 stud, so it still reads as attached.
-- A raised or reaching arm leads out of the socket by about a quarter of a stud along its own direction.
-- What the angles cannot reach, the slide can: a sword hand gets up to 0.45 stud of extra reach.
-- Do this in one place, where a pose is applied. Every old pose and every solved hand then gains it for free.
-- Judge the silhouette, not the anatomy: one line of action, limbs clear of the body, a 2 to 4 frame snap, an overshoot, a hold that still moves.
+## Arms: pinned shoulder, real elbow
+Owner, first: "treat the arms more like forearms". Then, on a rig that slid every shoulder a little and straightened every elbow: "when using things halfway, it looks awkward ... You either needa follow and keep the shoulders there while using the bends in arms, or ... follow a more stylistic R6 animation style."
+- **Default: the shoulder stays in its socket and the elbow bends.** Solve the hand, then let shoulder angle and elbow share it.
+- **Loosen it only for a wide swing or two hands on one hilt**, and then by a leaning-in shoulder, under .4 stud. Never a gap between arm and body.
+- **Never half of each.** One global "slide the arm" setting changes every pose in the film. Make it a choice per shot.
+- **Both arms work.** The free arm pumps in a run, joins the hilt for a heavy cut, and lets go late in the recovery.
+- **One grip per cut.** Choose how the blade sits in the fist and keep it from raise to finish; only the wrist turns. An edge recomputed on every frame twists the sword in the hand (measured: 75 degrees in one frame).
+- Judge the silhouette: one line of action, limbs clear of the body, a hold that still moves.
 
 ## Hands without fingers, and props
 - A small iterative solver finds arm angles so the block hand lands on a point in the character's rest space (fist on hip, hand to mouth).

@@ -128,7 +128,7 @@ The full per-stage checklists are in `references/rendering-and-checks.md`.
 - [references/faces-and-eyes.md](references/faces-and-eyes.md) - the live drawn face, expressions, mouth shapes, the eye library
 - [references/hair.md](references/hair.md) - sheet hair, the house method, hair motion
 - [references/intensity.md](references/intensity.md) - read before animating a beat: which face, smear, camera, timing and effect its intensity asks for
-- [references/motion-and-cloth.md](references/motion-and-cloth.md) - poses, acting timing, walk, speech, sliding arms, cape and coat follow-through
+- [references/motion-and-cloth.md](references/motion-and-cloth.md) - poses, acting timing, walk, speech, arms, sword leaps and cuts, cape and coat follow-through
 - [references/characters.md](references/characters.md) - turning references into a character; the four trials as worked lessons
 - [references/rendering-and-checks.md](references/rendering-and-checks.md) - scripts, speed tricks, review checklists, open list
 - [references/corrections-log.md](references/corrections-log.md) - dated owner corrections and the rule each became
