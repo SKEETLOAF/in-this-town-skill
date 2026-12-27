@@ -32,6 +32,8 @@ Never use the owner's open Blender session. All work runs in background processe
    **Several scenes at once.** When the stills are approved, one planner writes a shot list (frames, line, movement, still) and one brief; one agent
    animates each scene in its own file; the planner reviews, polishes and joins. Start this only on the owner's yes, asked for each job. All
    agents together stay under the machine's limit of render processes.
+   **Full size is the exception: one process at a time.** On a machine with 16 GB or less and a nearly full system drive, two or three full-size renders make the page file
+   grow until the drive is full, and frames come out empty or cut short. Check the free space, then check that every JPEG ends in FF D9.
 4. **Stills at half size.** A 50 percent still answers framing and pose questions.
 5. **Frame step for motion checks.** Render every 12th frame first; render everything only when that looks right.
    Flat things lying on each other (print on paper) need a clear height difference, or they flicker once the camera moves; look at them in single frames.

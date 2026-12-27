@@ -18,6 +18,14 @@ polish but I think this can do enough for now". The earlier ones failed for the 
 
 Test each shot with: *what does the viewer say?* One sentence. If it takes two, it is two shots; if none, delete it.
 
+## A motion picture, not a slideshow
+The owner's words for a scene of one shot per script line, each starting and ending at rest. What replaces it:
+- **Group lines into takes.** One event is one take, as long as the camera has a reason to travel. Eight lines became four takes.
+- **Cut in the middle of a move**, and never start or end a shot on a held pose. Each action's settle is the next one's wind-up.
+- **No setup twice.** No two shots show the same thing from nearly the same place, and an action done three times is played three ways: he stares at the blade, looks behind him, then slips.
+- **Someone who waits still acts.** A frozen child's eyes jump and blink; a man who talks calmly moves another person out of the way while he does.
+- **Panels give the key images.** The movement between them is ours to invent; where a power comes from and what it looks like is not.
+
 ## Action that lands
 - **Every flashy move has a target, a contact and a result.** Without a hit, hang time is floating. With one, it is the best moment of the scene.
 - **A hit and what it does stay in one shot, from one camera.**
@@ -62,6 +70,11 @@ normal colour. Same shot, same camera, so it reads as one event.
   drops, and is gone in about ten frames. Few big shapes, or it turns to gravel.
 - Give colour a reason to return: the hero flicks the blade clean, and the world comes back on that frame.
 - Use the inverted look rarely: the few heaviest hits of a scene.
+
+## A wound you do not draw
+For the worst instant of a violent event the owner asked for the inverted look instead of graphic gore. The frame goes black, bodies and the thing that
+breaks out are white shapes with thin black lines, long white drops fly out straight, one two-frame flash runs the other way round, and colour returns on
+the aftermath. About half a second, poses held two frames. It needs no inside and no wound, so nothing has to be drawn well enough to look at. One device per moment: no second ink flash after it.
 
 ## A name and a draw
 A power's first call is a sequence, not a pose. The page cuts it like film, and so should we:
@@ -118,6 +131,12 @@ A spirit is a material first and an animal second.
 - A cut leaves a curved sheet that thins and becomes a few orbs hanging on the same curve. They can fall later and become something.
 - Build: metaballs re-meshed every frame for bodies and drops; soft sheets with rounded, lobed hems for veils; a dragged rope for the veil's path.
 - The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
+
+## A named power gets its own look
+Take it from the page and ask what it does to the *world*, not to the person using it. A teleport drawn with broken slices is a glitch in reality: no smoke, no swirl.
+- It starts small where the user touches it (the fingertips), then the room breaks along with the bodies.
+- Slices are held two frames and then jump. Smooth movement would make it a wipe.
+- Build it from two renders of the same shot, the room without people and the people alone, cut into rounded slices afterwards. The gaps show another light: the place they are going to.
 
 ## The camera in a fight
 Two failures mark the edges. A new angle every half second makes viewers sick and looks like a soap opera; one still camera leaves a fast fighter tiny and slow. Between them: few angles, and a camera that rides with him.

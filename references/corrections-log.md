@@ -140,7 +140,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "it doesn't match the panel reference well, he was facing them not facing away" | With a panel given, first match who faces whom and where each figure stands, then restyle. |
 | On the caption test: "Nice, we just need a better, more human sounding voice" | Manga lettering that pops with the word is approved. A system voice is only a timing guide; never leave it in a final. |
 | "it should not have a comma before too" | Read lines aloud for false pauses; a comma is a pause to a voice model. |
-| "our max time for shorts is 3 mins, so 180 seconds is fine" | 180 seconds is the ceiling, replacing 90. It is room for pauses, not a target length. |
+| "I think the optimal goal should be 2 mins but the limit is 3 mins" | Plan for 120 s; 180 s is the limit. `story-and-format.md` |
 | "Kunishige had the sword backwards I think" | In a raise behind the shoulder, one fixed edge direction flips the blade. Give the edge its own direction in every key pose: forward and up when raised, leading the motion on the way down. Check the wind-up at high zoom, not only the strike. |
 | "I want the end scene of today Chihiro to come in quicker so that his new voice comes in as he speaks" | When a new voice speaks, its owner is on screen from the first word and mouths the line. |
 | "He should bring it from the other shoulder, the choreography needs a touch of polish" | Raise at the shoulder nearest the camera so the face and both hands read. Guard, lift, held beat, passing step, one stroke, settle, stillness, and only then the cut thing falls. The finished blade rests clear of what it cut. |
@@ -233,6 +233,14 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "[the phrase] doesn't need to be said twice and should have a good hook" | Once, as the hook. `story-and-format.md` |
 | "reference the manga in the storyboard and still have creative insights" | Page, keep, add, for every shot. `directing.md` |
 | "a bit of redundancy and feels repetitive of the other recaps" | Compare with posted scripts; find whose chapter it is. `story-and-format.md` |
+
+## Scene test for the next recap (2026-12-27)
+| What the owner said | What it changed |
+|---|---|
+| "The animations doesn't transition to and from actions and kinda repeats things and slowly does it too ... everything moves kinda blandly" / "It should be like a motion picture, not a slideshow" | Takes instead of one shot per line. `directing.md` |
+| "try to use the manga as a reference and guide, but don't stagnate or allow repetitive scenes" | Panels are key images; the movement between them is ours. `directing.md` |
+| "sorcery is too special to represent like that" / "teleports and does a glitch effect in reality" | A named power gets its own look, taken from the page. `directing.md` |
+| "An inverted style ... so you don't have to be too good with graphic gore and still capture the intensity" | The worst instant in negative. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

@@ -92,7 +92,7 @@ Rules: true to the source, one sentence, opinion marked as ours in the source li
 - **Name people by what they are to the story.** "A strange man" became "their sorcerer", because the viewer has been told about one.
 - **Nothing after a peak explains or jokes about it.** A dry line about lucky goldfish followed the last sword's name; the owner cut it. The quiet picture does that job.
 
-**Length.** 180 seconds is the ceiling, not a target. About three words a second with silences. Time the silent action too. If it does not
+**Length.** Aim for 120 seconds; 180 is the hard limit, for a chapter that would lose something. About three words a second with silences. Time the silent action too. If it does not
 fit unhurried, split the part; do not speed the reading up.
 
 ## Keeping it fresh
@@ -129,7 +129,7 @@ turned a bridge into a gate once.
 | Item | Value | State |
 |---|---|---|
 | Frame | 1080x1920, 30 fps | used |
-| Length | up to 180 s | owner's ceiling |
+| Length | about 120 s, never over 180 s | owner's goal and limit |
 | Hook | a readable face large on screen in the first 1.5 s | used |
 | Captions | manga lettering that pops with the word, one fixed centred spot 68.5 percent down, 1 to 3 words | approved |
 | Lens | about 30 to 50 degrees vertical for people; wide (over 70) only for a reason | used |
@@ -152,5 +152,5 @@ list says which scene frame each film frame shows.
 - [ ] The last line is part of the story, never a question to collect comments.
 - [ ] The narrator has the last line, and it is open.
 - [ ] The freshness list above was run, and something was cut because of it.
-- [ ] The estimated length includes the silent action and is under 180 s.
+- [ ] The estimated length includes the silent action, is near 120 s and never over 180 s.
 - [ ] The owner approved the script before anything was built.
