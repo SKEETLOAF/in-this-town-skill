@@ -128,6 +128,15 @@ plane, while the legs ran their own cycle. What fixed it:
 - **A hit-stop is three repeated frames on the contact**, added in the edit, so the shot itself never has to be rendered again.
 - **Block it bare first**: one body, one sword, flat shading, every frame. Under a minute, and all of the above shows. Men, ink and light come after it moves right.
 
+### One-armed cut
+Learned from hand-drawn sword fights and checked against them:
+- **Gather slowly, release at once.** The last stride hangs and slows for about nine frames while the chest leans back and turns away. The cut itself is two frames.
+- **The free arm works.** It reaches at the target during the gather, pulls in as the chest turns, and is thrown back when the blade lands.
+- **Drive from the heel.** The hips speed up from heel to contact; the steel stops them, not an ease-out.
+- **Let it cost something.** Five frames of blade against blade: the front knee sinks, the other man's feet slide, sparks fall through the poses. Then it breaks and his own weight carries him one step on.
+- **Finish in one line.** Shoulder, forearm and blade point the same way in the held pose. Forearm and blade within about 25 degrees, or near 60 and more; between those the hilt pokes through a thick forearm. A blade hidden behind the body has no silhouette.
+- **The world answers.** Dust where the heel lands, scrapes under feet that are pushed, coat and hair a few frames late.
+
 ## Arms: pinned shoulder, real elbow
 Owner, first: "treat the arms more like forearms". Then, on a rig that slid every shoulder a little and straightened every elbow: "when using things halfway, it looks awkward ... You either needa follow and keep the shoulders there while using the bends in arms, or ... follow a more stylistic R6 animation style."
 - **Default: the shoulder stays in its socket and the elbow bends.** Solve the hand, then let shoulder angle and elbow share it.

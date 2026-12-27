@@ -119,13 +119,14 @@ A spirit is a material first and an animal second.
 - The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
 
 ## The camera in a fight
-The same animation, shot side-on from a distance, looked like a test. Shot like this it looked like a scene:
-- Stay close, mostly waist up, and travel with the runner. Small foot-landing dips sell his weight.
-- Change angle every .4 to 1 s and change the job each time: the target's boot with a small figure coming; beside the runner; the floor as he passes; over his shoulder at the target; under the leap; beside the locked blades; in the path of the man thrown.
-- Hide each cut in something crossing the lens or at the top of a movement. Keep the direction of travel readable through all of them.
-- Let the thrown body pass the lens and uncover the one who threw it.
-- After the hit, one slow low push to the face. It is the only long shot.
-- At the contact both people must be in frame. Check that frame first; a wider lens is cheaper than a new pose.
+The body carries the energy. The camera is where the viewer stands, and a viewer thrown from angle to angle feels sick, however well each cut is hidden.
+- One idea per action: a still camera, or one slow turn onto the place where they meet. No cuts inside a blow. Finished sword exchanges were measured at nine hits in two seconds from one nearly still view.
+- Size comes from the fighter. Let him run out of the depth toward the lens instead of flying the lens to him.
+- Choose the spot by the contact frame: both people, both faces if possible, the sword arm open from wind-up to finish, blades crossing against empty background. Render that frame from three spots and compare.
+- About 45 degrees off his line keeps both depth and a clear side view. Straight behind the target hides the blow; square from the side goes flat.
+- Turn on one continuous curve that keeps the runner at one side of the frame and leaves the space ahead of him open. Never start, stop and start again.
+- One small knock when something breaks. No roll, no zoom, no handheld drift.
+- Change the angle when the story turns, not when the picture needs energy.
 
 ## Cuts and places
 - Let movement or material carry the cut: water covers the lens and tears open on the next shot; a drop of ink goes to black and runs down
@@ -136,7 +137,7 @@ The same animation, shot side-on from a distance, looked like a test. Shot like 
 
 ## Drawn layer
 Export where blade, hands and props sit on screen for each frame, then draw from those points. Draw only what the camera cannot film: a band
-of ink across a hall, a line, a wipe, captions. New drawing every second frame, camera on every frame. No stars, speed lines or glints as decoration.
+of ink across a hall, a line, a wipe, captions. New drawing every second frame, camera on every frame. No stars, speed lines or glints as decoration; a glint may run once along a blade held at the top of a wind-up.
 
 ## Checklist: direction
 - [ ] Each shot has one sentence, one camera move, and hands something over.

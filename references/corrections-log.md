@@ -226,7 +226,7 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "that static freeze feel" | The hit keeps moving through its ink frames. `intensity.md` |
 | "Why'd he Mario jump lol" | Low, forward leap with both hands on the hilt. `motion-and-cloth.md` |
 | "the script doesn't work, we need to make an analysis of the chapter" | Analysis first, then the script. `story-and-format.md` |
-| "the camera work could be better for cinematography and immersion" | Close, moving, a new job per angle. `directing.md` |
+| "the camera work could be better for cinematography and immersion", then "jumps WAYY too much ... motion sick" | A better spot, not more moves: one calm view per action. `directing.md` |
 | "[the phrase] doesn't need to be said twice and should have a good hook" | Once, as the hook. `story-and-format.md` |
 | "reference the manga in the storyboard and still have creative insights" | Page, keep, add, for every shot. `directing.md` |
 | "a bit of redundancy and feels repetitive of the other recaps" | Compare with posted scripts; find whose chapter it is. `story-and-format.md` |
@@ -244,3 +244,4 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 9. **Adding instead of replacing**: a second leap, a second rule, an old clip in a new cut.
 10. **Inventing a prop for the effect**: a black pool under a landing that the source never had. Reopen the pages of every key moment and list its beats before staging it.
 11. **Turning everything up**: a restrained person given a new emotion on every line. Set one base, then mark only the changes.
+| "he could use one arm in this swing ... effort and responsiveness with the environment" | One-armed cut: the free arm aims, then balances; floor, steel and cloth answer. `motion-and-cloth.md` |
