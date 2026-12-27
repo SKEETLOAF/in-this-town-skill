@@ -56,6 +56,7 @@ normal colour. Same shot, same camera, so it reads as one event.
 - Swap every material for a flat one at render time. Keep the outline hull in the ground colour, so overlapping figures are separated by a
   thin line. Hide pillars and props.
 - Open a clear gap between the halves quickly, then let gravity take over.
+- **Make the line visible first.** A thin white gap across the black figure for a few frames, then the slide, sideways along the cut and never toward the lens, or the top hides the legs. Hands hang loose and away from the body, and the arms go with the top.
 - Show **both** halves. The top flies, the lower half stands a moment before it folds. If one half is missing the cut does not read.
 - Never squash bodies flat on the floor; it looks funny. When a half lands it becomes liquid: slumps in a few big merged shapes, throws a few round
   drops, and is gone in about ten frames. Few big shapes, or it turns to gravel.
@@ -124,6 +125,7 @@ Two failures mark the edges. A new angle every half second makes viewers sick an
 - **Let him beat it.** Give the camera his path with the jolts smoothed out. When he surges he gains on the lens and grows; when he brakes it comes to him. Never reverse it, roll it, or zoom.
 - **Leave room behind him** for what he drags along (coat, blade, magic). A runner pressed against the back edge loses his trail.
 - **Two cuts are plenty for four seconds.** Each new angle must show what the last could not: the ride (speed), low past his sword hip (the loaded blade, the target at the end of the line), the hit (both people, then what is left). Cut on an action: the coil finished, the blow landing.
+- **For the blow itself the camera may ride the swing.** Instead of cutting, leave from behind his sword hip as he launches and go round with the blade, through the hit and across his front, in about sixteen frames. Keep it safe to watch: level horizon, no zoom, the contact point held in frame, about 25 degrees a frame at most, something in the set to sweep past on every side it looks. Nearly stop time for four frames while the steel is in him, so the eye catches up. Everywhere else the camera stays calm.
 - **Keep each person on the same side of the frame** across the cuts.
 - **The strip of his eyes** lies over the coil, when his body hides his face, and leaves with the cut.
 - Hit and result in one angle. One small knock when something breaks.
