@@ -10,9 +10,9 @@ viewer should feel a person is talking to them the whole way, with pictures that
 D&D campaign and media they have read. Both must be true to the source.
 
 **The style is the voice, not the first line.** "In this town" states the place as rules, flatly:
-- It is in the first or second line of every part. A sequel may open by finishing the last part's open line, and then state the town's rule.
-- It comes back rarely: about once near the start and once near the end of three minutes, each time with a new rule. Never twice in the same scene.
-  When a second rule would follow the first, show it and say nothing: "Some people printed flyers about it.", then a shoe comes down on one.
+- Say it exactly once per part, as the hook, with one strange or dangerous fact in the same sentence. The next line puts the lead inside that danger.
+- The last line makes the first one land again without repeating it, so the short loops.
+- A second rule is shown, not said: "Some people printed flyers about it.", then a shoe comes down on one.
 - Between the rules sit asides to the viewer and lines said inside the story.
 
 ## Getting the story right
@@ -29,6 +29,8 @@ D&D campaign and media they have read. Both must be true to the source.
 **Analysis first, one page, before any line is written.** Owner, on a script that listed the chapter's facts in order: "we need to make an analysis of the chapter and recap the chapter in an entertaining yet accurate manner. Shouldn't overwhelm the user or bore the watchers with exposition".
 - What the chapter is about, in one sentence. The one question that pulls a viewer through it, and where it is asked again.
 - What is new here, and what earlier parts already told. Known things get one line or none; a retold past gets the new angle only.
+- Put the posted scripts beside the draft. Search for shared runs of four words, then compare the shapes: same promise, same list of losses, same dry button, same last line. Facts a viewer already has go into the picture.
+- If the chapter keeps circling known ground, ask whose chapter it is. A side character's view of the same day is new; the lead's is not.
 - Small details most readers miss. They carry the humour and the feeling.
 - A table from each line to its page, to check accuracy.
 - Then write linked sentences, each caused by the one before, and alternate heavy and light.

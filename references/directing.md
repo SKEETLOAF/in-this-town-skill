@@ -5,7 +5,8 @@ polish but I think this can do enough for now". The earlier ones failed for the 
 
 ## The process
 1. **Study the panels.** For each: who faces whom, where the camera is, what the one idea is. Pick the few that carry the scene and invent the links.
-   Do not go panel by panel.
+   Do not go panel by panel. In the board, every shot names its page, what it keeps from the panel, and what we add. A shot with only the first is a copy;
+   one with only the second has left the story.
 2. **Say why the last version failed**, if there was one, before writing the next. Never patch an old or rejected clip into a new cut.
 3. **Write the direction** with the strongest model at high effort. Per shot: purpose in one sentence, staging with positions, one camera
    move, a table of frames, each contact (who, where, frame), what hands over to the next shot, sound.
@@ -116,6 +117,15 @@ A spirit is a material first and an animal second.
 - A cut leaves a curved sheet that thins and becomes a few orbs hanging on the same curve. They can fall later and become something.
 - Build: metaballs re-meshed every frame for bodies and drops; soft sheets with rounded, lobed hems for veils; a dragged rope for the veil's path.
 - The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
+
+## The camera in a fight
+The same animation, shot side-on from a distance, looked like a test. Shot like this it looked like a scene:
+- Stay close, mostly waist up, and travel with the runner. Small foot-landing dips sell his weight.
+- Change angle every .4 to 1 s and change the job each time: the target's boot with a small figure coming; beside the runner; the floor as he passes; over his shoulder at the target; under the leap; beside the locked blades; in the path of the man thrown.
+- Hide each cut in something crossing the lens or at the top of a movement. Keep the direction of travel readable through all of them.
+- Let the thrown body pass the lens and uncover the one who threw it.
+- After the hit, one slow low push to the face. It is the only long shot.
+- At the contact both people must be in frame. Check that frame first; a wider lens is cheaper than a new pose.
 
 ## Cuts and places
 - Let movement or material carry the cut: water covers the lens and tears open on the next shot; a drop of ink goes to black and runs down
