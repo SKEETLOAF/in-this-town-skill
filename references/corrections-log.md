@@ -249,7 +249,10 @@ Reading the log as a whole, the same few mistakes recur. Check for them first:
 11. **Turning everything up**: a restrained person given a new emotion on every line. Set one base, then mark only the changes.
 | "he could use one arm in this swing ... effort and responsiveness with the environment" | One-armed cut: the free arm aims, then balances; floor, steel and cloth answer. `motion-and-cloth.md` |
 | "the slide could be less braking and more like that fast paced glide ... the run is like a toy story run and hoppy" | Flat bounds with a level head, and a glide that keeps its speed. `motion-and-cloth.md` |
-| "the damage dealt to the enemy doesn't really show since nothing happens to them" | The blow drives, spins and marks him, then he comes apart. `motion-and-cloth.md`, `directing.md` |
-| "after action motions and character things ... the sheathing of his sword, the brandishing or repositioning" | The swordsman finishes: hold, flick, step up, sheathe, breathe. `motion-and-cloth.md` |
+| "the damage dealt to the enemy doesn't really show since nothing happens to them" | The blow changes him at once. `motion-and-cloth.md`, `directing.md` |
+| "after action motions and character things ... the sheathing of his sword, the brandishing or repositioning" | The swordsman finishes: hold, flick, ready stance. `motion-and-cloth.md` |
 | "What if the camera sort of followed the motion of the swing ... for the short burst of engagement" | For the blow only, the camera rides round with the blade. `directing.md` |
 | The owner's own change before posting part two: the last line and its hit moved to the front | A cold open that is the end of the last sentence. `story-and-format.md` |
+| "His body is still bouncing in a childish way with his head bobbing" | The torso and head ride on a rail; only the legs move. `motion-and-cloth.md` |
+| "why have his arm positioned that way rather than have his arm across the body, already with the blade stowed at the side from which his slash would traverse from" | Carry the blade loaded through the whole approach. `motion-and-cloth.md` |
+| "The sheathe and cut in half thing isn't the vibe ... better off just having the villain be rend by the cut and collapsing at once" | He falls when he is cut; no sheathing mid-fight. `motion-and-cloth.md`, `directing.md` |

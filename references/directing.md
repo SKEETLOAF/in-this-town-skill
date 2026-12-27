@@ -56,7 +56,7 @@ normal colour. Same shot, same camera, so it reads as one event.
 - Swap every material for a flat one at render time. Keep the outline hull in the ground colour, so overlapping figures are separated by a
   thin line. Hide pillars and props.
 - Open a clear gap between the halves quickly, then let gravity take over.
-- **Make the line visible first.** A thin white gap across the black figure for a few frames, then the slide, sideways along the cut, away from the hero and never toward the lens: two black shapes that touch become one blob. Drift the frame over as it starts, so both halves land in the picture. Hands hang loose and away from the body, and the arms go with the top.
+- **Part them at once** in a fast fight. Only a slow scene has time to show the line first (a thin white gap across the black figure). The slide goes sideways along the cut, away from the hero and never toward the lens: two black shapes that touch become one blob. Drift the frame over as it starts, so both halves land in the picture. Hands hang loose and away from the body, and the arms go with the top.
 - Show **both** halves. The top flies, the lower half stands a moment before it folds. If one half is missing the cut does not read.
 - Never squash bodies flat on the floor; it looks funny. When a half lands it becomes liquid: slumps in a few big merged shapes, throws a few round
   drops, and is gone in about ten frames. Few big shapes, or it turns to gravel.
