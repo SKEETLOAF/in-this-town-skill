@@ -24,7 +24,7 @@ were decoration and had no weight. What replaced them, for a water power:
 - **The room goes under water** when the power opens (a sub tone plus slowed water, all low) and snaps back to dry air when we leave.
 - The bright form uses the same sounds with the top opened up, so the two forms are one family.
 
-A glitch teleport: tiny dry grains (3 to 10 ms of cloth and metal), as many as there are blocks in the picture, round one soft knock of air. Going away, the air swells and is cut off; leave two frames of near silence before whatever lands there.
+A teleport drawn as a smear: one short sweep as long as the smear, panned the way it travels, ending in a soft knock of air. Tiny dry grains (3 to 10 ms of cloth and metal) only while the hand glitches. Going away, the air swells and is cut off; leave a few frames of near silence before whatever lands there.
 
 ## Checklist: sound
 - [ ] Peaks sit on their frames.

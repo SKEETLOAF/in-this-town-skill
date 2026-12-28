@@ -135,13 +135,15 @@ A spirit is a material first and an animal second.
 ## A named power gets its own look
 Take it from the page, then find the moment in official animation and step through it frame by frame before building. A page shows the shape of an effect, never its timing.
 
-**A teleport that glitches** (measured on a trailer, 24 frames a second):
-- He is there from one frame to the next: whole, in his final pose. No travel, no smoke, no fade.
-- Small flat blocks cling to his outline and hands, in his own colours, a little lighter. Hard edges, no ink round them, each about 1 to 1.5 % of his height tall and three to five times as wide. They sit on his edge, never inside him.
-- About 45 blocks on the first frame, thinning out over ten. Each block is born once, keeps its place on him and shrinks; blocks thrown anew on every frame flicker.
-- The room is never touched, and his face stays clear.
-- Leaving is the same backwards: a few blocks at the fingertips, then the outline. The body stays solid until its last frame, when only the edge is stepped; then an empty place and a few blocks hanging in the air. Breaking the whole body into pieces reads as dissolving. Let something land in that empty place.
-- Build it from three renders of the same frames: all, without him, only him. Thin lines read as television static; blocks do not.
+**A teleport drawn as boxes.** The boxes are the smear, not particles beside it.
+- Draw the body itself out along the line it travels, into flat rectangles in its own colours: solid at the front, stepped behind, a few thick bars at the end. No confetti on the outline, no body broken into pieces, no thin lines.
+- The face stays in one piece. Give every strip of the body the same start; only the tails differ in length.
+- Fast: he crosses the frame in two or three frames, stands whole by the third, and the tail is pulled back into him over three more. Going, the same: a small sign at the raised hand first (a few bars across the fingers, as the page has it), then one pull, up and away.
+- Choose the angle so the smear crosses the frame at a diagonal in front of the person he comes for. Straight at the lens it hides everything.
+- Cut the strips and boxes once per move and keep them. New ones on every frame flicker.
+- He passes behind whatever hangs in front of him, and the room is never touched.
+- When he is gone, leave the floor empty for three or four frames before the danger lands there. The miss is the proof that he was fast.
+- Build it from renders of the same frames: the people alone, the room without them, and the things nearer than they are. Carry the strips on below the edge of the picture, or a body cropped by the frame gets a flat cut end.
 
 ## A hero under attack
 A cold, skilled fighter is never thrown about, not even by an explosion. He gives ground by choice, face to the danger, blade first, and the attack keeps coming after him.
@@ -150,7 +152,8 @@ A cold, skilled fighter is never thrown about, not even by an explosion. He give
 - **Spent limbs draw back** for the next try. That keeps the attacker alive and the lens clear.
 - **Three-quarter angle, riding ahead of him.** Straight in front, the attack comes from behind the lens, blocks the picture, and wide parries land outside a tall frame.
 - His face: narrowed eyes, low brows, closed mouth; set teeth on the hardest blow only. Wide eyes and an open mouth belong to someone else.
-- Seen small in the distance later in the same take, he is still fighting.
+- Seen small in the distance later in the same take, he is still fighting **something**: an attacker for every swing, a contact on every swing, a place he is trying to reach, and a reason he does not get there. Swings with no opponent read as a loop left running.
+- Watching something terrible, he does not gape. A mouth moves for a line or a real reaction; shock shows in the eyes.
 
 ## A face in the steel
 A reflection used as an opening fills the blade: one eye, a lock of hair and a scar, wider than the flat of the sword. A small picture sliding along the metal reads as a sticker.

@@ -240,14 +240,17 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The animations doesn't transition to and from actions and kinda repeats things and slowly does it too ... everything moves kinda blandly" / "It should be like a motion picture, not a slideshow" | Takes instead of one shot per line. `directing.md` |
 | "try to use the manga as a reference and guide, but don't stagnate or allow repetitive scenes" | Panels are key images; the movement between them is ours. `directing.md` |
 | "sorcery is too special to represent like that" / "teleports and does a glitch effect in reality" | A named power gets its own look, taken from the page. `directing.md` |
-| "[the] teleport looks a whole lot funky, try to analyze the ... trailer" | Study a named power in moving footage first. Sliced bodies replaced by small blocks. `directing.md` |
+| "[the] teleport looks a whole lot funky, try to analyze the ... trailer" | Study a named power in moving footage first. `directing.md` |
 | "the transition should go down the blade rather than up and back down" | A camera that follows an object goes one way. `directing.md` |
 | "it looks like [he] has his arm up the guy's bum" | Check close poses from the final camera. `directing.md` |
 | "doesn't really dash back as far as you'd expect, I feel you made the room too small" | Throws measured in body lengths, sets built for them. `directing.md` |
 | "An inverted style ... so you don't have to be too good with graphic gore and still capture the intensity" | The worst instant in negative. `directing.md` |
 | "The blade transition is weak and the reflection feels small and not really smooth" | A face in the steel fills the blade and moves in one run. `directing.md` |
 | "[his] expression when the wood pops up isn't like him. He blocks/deflects the wood with his blade as he retreats and the wood continues to try and capture him" | A hero under attack: retreat by choice, blade first, cold face. `directing.md` |
-| "[the teleport] is better but it needs a smoother and slightly less dissolving look" | Blocks stay in place and live only on the outline; the body stays solid. `directing.md` |
+| "[the teleport] is better but it needs a smoother and slightly less dissolving look" | The body stays solid and nothing is redrawn at random from frame to frame. `directing.md` |
+| "[he] starts like gagging on air while the man is convulsing" | A mouth moves only for a line or a real reaction. `directing.md` |
+| "he's in the background just swinging his sword aimlessly" | A background fighter has attackers, contacts and a goal. `directing.md` |
+| "[the] glitch needs a solid revamp ... think of his boxes like shaped smears" | The boxes are the body itself, drawn out along its path. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
