@@ -240,6 +240,10 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "The animations doesn't transition to and from actions and kinda repeats things and slowly does it too ... everything moves kinda blandly" / "It should be like a motion picture, not a slideshow" | Takes instead of one shot per line. `directing.md` |
 | "try to use the manga as a reference and guide, but don't stagnate or allow repetitive scenes" | Panels are key images; the movement between them is ours. `directing.md` |
 | "sorcery is too special to represent like that" / "teleports and does a glitch effect in reality" | A named power gets its own look, taken from the page. `directing.md` |
+| "[the] teleport looks a whole lot funky, try to analyze the ... trailer" | Study a named power in moving footage first. Sliced bodies replaced by small blocks. `directing.md` |
+| "the transition should go down the blade rather than up and back down" | A camera that follows an object goes one way. `directing.md` |
+| "it looks like [he] has his arm up the guy's bum" | Check close poses from the final camera. `directing.md` |
+| "doesn't really dash back as far as you'd expect, I feel you made the room too small" | Throws measured in body lengths, sets built for them. `directing.md` |
 | "An inverted style ... so you don't have to be too good with graphic gore and still capture the intensity" | The worst instant in negative. `directing.md` |
 
 ## Patterns in the corrections

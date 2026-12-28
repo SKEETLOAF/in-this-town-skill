@@ -133,10 +133,15 @@ A spirit is a material first and an animal second.
 - The hero's colour is his alone. Lift everyone else to mid greys, or black ink cannot be read against them.
 
 ## A named power gets its own look
-Take it from the page and ask what it does to the *world*, not to the person using it. A teleport drawn with broken slices is a glitch in reality: no smoke, no swirl.
-- It starts small where the user touches it (the fingertips), then the room breaks along with the bodies.
-- Slices are held two frames and then jump. Smooth movement would make it a wipe.
-- Build it from two renders of the same shot, the room without people and the people alone, cut into rounded slices afterwards. The gaps show another light: the place they are going to.
+Take it from the page, then find the moment in official animation and step through it frame by frame before building. A page shows the shape of an effect, never its timing.
+
+**A teleport that glitches** (measured on a trailer, 24 frames a second):
+- He is there from one frame to the next: whole, in his final pose. No travel, no smoke, no fade.
+- Small flat blocks cling to his outline and hands, in his own colours, a little lighter. Hard edges, no ink round them, each about 1 to 1.5 % of his height tall and three to five times as wide. Some are bits of him pushed sideways, some are holes that show the room.
+- About 35 blocks on the first frame, 30, 18, 8, then a few flecks. It is over in six to ten frames.
+- The room is never touched, and his face stays clear.
+- Leaving is the same backwards: a few blocks at the fingertips, then the outline, three frames of loose blocks, an empty place. Let something land in that empty place.
+- Build it from three renders of the same frames: all, without him, only him. Thin lines read as television static; blocks do not.
 
 ## The camera in a fight
 Two failures mark the edges. A new angle every half second makes viewers sick and looks like a soap opera; one still camera leaves a fast fighter tiny and slow. Between them: few angles, and a camera that rides with him.
@@ -164,6 +169,9 @@ of ink across a hall, a line, a wipe, captions. New drawing every second frame, 
 
 ## Checklist: direction
 - [ ] Each shot has one sentence, one camera move, and hands something over.
+- [ ] A camera that follows an object goes along it once, in one direction. Whatever rides on it moves one way too.
+- [ ] Two people close together: from the final camera, what do the arms and sleeves look like they are doing?
+- [ ] A blast throws a body many body lengths. The set is long enough for that, and pillars or beams passing by show the distance.
 - [ ] Every contact names who, where and which frame, and on that frame nothing hides it.
 - [ ] Key poses are recognisable as black shapes at thumbnail size.
 - [ ] Someone other than the writer attacked it, and it changed.
