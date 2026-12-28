@@ -245,6 +245,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "it looks like [he] has his arm up the guy's bum" | Check close poses from the final camera. `directing.md` |
 | "doesn't really dash back as far as you'd expect, I feel you made the room too small" | Throws measured in body lengths, sets built for them. `directing.md` |
 | "An inverted style ... so you don't have to be too good with graphic gore and still capture the intensity" | The worst instant in negative. `directing.md` |
+| "The blade transition is weak and the reflection feels small and not really smooth" | A face in the steel fills the blade and moves in one run. `directing.md` |
+| "[his] expression when the wood pops up isn't like him. He blocks/deflects the wood with his blade as he retreats and the wood continues to try and capture him" | A hero under attack: retreat by choice, blade first, cold face. `directing.md` |
+| "[the teleport] is better but it needs a smoother and slightly less dissolving look" | Blocks stay in place and live only on the outline; the body stays solid. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:

@@ -137,11 +137,26 @@ Take it from the page, then find the moment in official animation and step throu
 
 **A teleport that glitches** (measured on a trailer, 24 frames a second):
 - He is there from one frame to the next: whole, in his final pose. No travel, no smoke, no fade.
-- Small flat blocks cling to his outline and hands, in his own colours, a little lighter. Hard edges, no ink round them, each about 1 to 1.5 % of his height tall and three to five times as wide. Some are bits of him pushed sideways, some are holes that show the room.
-- About 35 blocks on the first frame, 30, 18, 8, then a few flecks. It is over in six to ten frames.
+- Small flat blocks cling to his outline and hands, in his own colours, a little lighter. Hard edges, no ink round them, each about 1 to 1.5 % of his height tall and three to five times as wide. They sit on his edge, never inside him.
+- About 45 blocks on the first frame, thinning out over ten. Each block is born once, keeps its place on him and shrinks; blocks thrown anew on every frame flicker.
 - The room is never touched, and his face stays clear.
-- Leaving is the same backwards: a few blocks at the fingertips, then the outline, three frames of loose blocks, an empty place. Let something land in that empty place.
+- Leaving is the same backwards: a few blocks at the fingertips, then the outline. The body stays solid until its last frame, when only the edge is stepped; then an empty place and a few blocks hanging in the air. Breaking the whole body into pieces reads as dissolving. Let something land in that empty place.
 - Build it from three renders of the same frames: all, without him, only him. Thin lines read as television static; blocks do not.
+
+## A hero under attack
+A cold, skilled fighter is never thrown about, not even by an explosion. He gives ground by choice, face to the danger, blade first, and the attack keeps coming after him.
+- **Take the body from real sword clips, then aim the attack at the steel.** Read where the blade is on the contact frame and send the attacker's limb to that point on that frame. It is far easier than bending a swing towards a target, and nothing misses.
+- **Vary the answers:** turned aside low, turned over the shoulder, cut through, leapt over, turned again while still sliding. A turned limb kinks at the contact and runs on into the set; a cut one stops there while its end tumbles away.
+- **Spent limbs draw back** for the next try. That keeps the attacker alive and the lens clear.
+- **Three-quarter angle, riding ahead of him.** Straight in front, the attack comes from behind the lens, blocks the picture, and wide parries land outside a tall frame.
+- His face: narrowed eyes, low brows, closed mouth; set teeth on the hardest blow only. Wide eyes and an open mouth belong to someone else.
+- Seen small in the distance later in the same take, he is still fighting.
+
+## A face in the steel
+A reflection used as an opening fills the blade: one eye, a lock of hair and a scar, wider than the flat of the sword. A small picture sliding along the metal reads as a sticker.
+- Let the steel be the skin. Draw only what differs from it (hair, brow, lashes, eye), with the metal's own bands of light showing through, and let the face break slightly at the ridge.
+- The camera makes one run that only gets faster, and the face moves a little slower than the camera, so it leaves the picture once and never comes back. The lid can press down on the way.
+- Paint the bare steel smooth (a wavering temper line, long soft bands). Blocky light patterns that are fine at a distance flash past as stripes up close.
 
 ## The camera in a fight
 Two failures mark the edges. A new angle every half second makes viewers sick and looks like a soap opera; one still camera leaves a fast fighter tiny and slow. Between them: few angles, and a camera that rides with him.
