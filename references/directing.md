@@ -135,15 +135,15 @@ A spirit is a material first and an animal second.
 ## A named power gets its own look
 Take it from the page, then find the moment in official animation and step through it frame by frame before building. A page shows the shape of an effect, never its timing.
 
-**A teleport drawn as boxes.** The boxes are the smear, not particles beside it.
-- Draw the body itself out along the line it travels, into flat rectangles in its own colours: solid at the front, stepped behind, a few thick bars at the end. No confetti on the outline, no body broken into pieces, no thin lines.
-- The face stays in one piece. Give every strip of the body the same start; only the tails differ in length.
-- Fast: he crosses the frame in two or three frames, stands whole by the third, and the tail is pulled back into him over three more. Going, the same: a small sign at the raised hand first (a few bars across the fingers, as the page has it), then one pull, up and away.
-- Choose the angle so the smear crosses the frame at a diagonal in front of the person he comes for. Straight at the lens it hides everything.
-- Cut the strips and boxes once per move and keep them. New ones on every frame flicker.
-- He passes behind whatever hangs in front of him, and the room is never touched.
-- When he is gone, leave the floor empty for three or four frames before the danger lands there. The miss is the proof that he was fast.
-- Build it from renders of the same frames: the people alone, the room without them, and the things nearer than they are. Carry the strips on below the edge of the picture, or a body cropped by the frame gets a flat cut end.
+**A teleport drawn as a glitch.** Ask first what the power does. If it moves a body from one place to another with nothing in between, the body never travels on screen: no sweep in, no pull out, no rise. A smear along a path reads as flying off.
+- He tears sideways on the spot. Cut the body into slabs, let each jump left or right, and fill the gap it leaves with flat boxes in its own colours, thinner toward the end. The boxes are the smear, never particles beside him. Keep it all close to his outline (jumps of 4 to 12 % of the frame width): he must be readable as himself in every torn frame.
+- Work in steps that snap and hold for one or two frames. Going: a few bars across the raised hand, a small tear, **one frame whole again**, a big tear, the biggest tear, gone. The whole frame in the middle is what makes it a glitch and not a dissolve.
+- Coming: whole and in his final pose from the first torn frame, then two smaller tears and he stands.
+- The end is slabs of the real picture of him closing like shutters where they stood, over two frames. Loose thin bars there look like pixels.
+- Cut the slabs and boxes once per move and keep them. New ones on every frame flicker. Take box colours from a wide median of the render, or ink lines and backlight turn into stray white and black boxes.
+- He tears behind whatever hangs in front of him, and the room is never touched.
+- When he is gone, leave the floor empty for a few frames before the danger lands there. The miss is the proof that he was fast.
+- Build it from renders of the same frames: the people alone, the room without them, and the things nearer than they are.
 
 ## A hero under attack
 A cold, skilled fighter is never thrown about, not even by an explosion. He gives ground by choice, face to the danger, blade first, and the attack keeps coming after him.

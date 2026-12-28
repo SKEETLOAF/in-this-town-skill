@@ -24,7 +24,7 @@ were decoration and had no weight. What replaced them, for a water power:
 - **The room goes under water** when the power opens (a sub tone plus slowed water, all low) and snaps back to dry air when we leave.
 - The bright form uses the same sounds with the top opened up, so the two forms are one family.
 
-A teleport drawn as a smear: one short sweep as long as the smear, panned the way it travels, ending in a soft knock of air. Tiny dry grains (3 to 10 ms of cloth and metal) only while the hand glitches. Going away, the air swells and is cut off; leave a few frames of near silence before whatever lands there.
+A teleport drawn as a glitch: a skip, not a sweep. Take one sliver of cloth and air (about 1/60 s, nothing under 500 Hz so a phone can play it), repeat it unchanged while a tear is held, and cut it dead when he snaps back. Tiny dry grains (3 to 10 ms) while the hand glitches, a soft knock of air where he is or suddenly is not, then a few frames of near silence before whatever lands there.
 
 ## Checklist: sound
 - [ ] Peaks sit on their frames.

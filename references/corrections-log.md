@@ -250,7 +250,9 @@ lives. If later feedback changes a rule, add a new entry and mark the old one "s
 | "[the teleport] is better but it needs a smoother and slightly less dissolving look" | The body stays solid and nothing is redrawn at random from frame to frame. `directing.md` |
 | "[he] starts like gagging on air while the man is convulsing" | A mouth moves only for a line or a real reaction. `directing.md` |
 | "he's in the background just swinging his sword aimlessly" | A background fighter has attackers, contacts and a goal. `directing.md` |
-| "[the] glitch needs a solid revamp ... think of his boxes like shaped smears" | The boxes are the body itself, drawn out along its path. `directing.md` |
+| "[the] glitch needs a solid revamp ... think of his boxes like shaped smears" | The boxes are the body itself, not particles beside it. `directing.md` |
+| "now he doesn't do the glitch teleport, he sort of pixelates and then flies off" | A teleport never travels. He tears on the spot in steps and is gone. `directing.md` |
+| "Try to not stretch the glitch too far" | The torn pieces stay close to the outline. `directing.md` |
 
 ## Patterns in the corrections
 Reading the log as a whole, the same few mistakes recur. Check for them first:
